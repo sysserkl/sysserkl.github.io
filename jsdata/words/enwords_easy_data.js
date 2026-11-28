@@ -306,6 +306,7 @@ buglike
 buildable
 Bulgaria
 burdenless
+Burlington
 bushlike
 businessmen
 businessperson
@@ -352,6 +353,7 @@ cell biology
 cellblock
 cell phone
 cellphone
+cellular phone
 centigrade
 centimetre
 centre of gravity
@@ -684,6 +686,7 @@ experimentalism
 experimentally
 experimentation
 explosive device
+export-oriented
 ex-servicewoman
 extended family
 extragalactic
@@ -816,7 +819,10 @@ giftware
 girlhood
 globalize
 globetrotter
+globin
+gnu
 goal-directed
+goal-oriented
 goatskin
 good-humoredly
 goodhumoredly
@@ -900,6 +906,7 @@ hellscape
 helmsmen
 helpline
 Helsinki
+hemoglobin
 Hendricks
 Hepburn
 herbal tea
@@ -986,6 +993,7 @@ impostor
 imprisonable
 impulsiveness
 inaccurately
+inadequacy
 in all probability
 in all weathers
 inaudible
@@ -1004,6 +1012,7 @@ industrialization
 industrywide
 inescapability
 inexpensively
+inexpressibly
 infallibility
 infantryman
 infantrymen
@@ -1099,6 +1108,7 @@ kilopascal
 kindergartener
 kind-hearted
 kindhearted
+kingmaker
 Kingsley
 knives
 knowledge-intensive
@@ -1190,6 +1200,7 @@ Maoism
 Mariana Islands
 Marianna
 Mario
+market-oriented
 market share
 Marvin
 massless
@@ -1212,6 +1223,8 @@ merperson
 meta-ethical
 metaethical
 Micawber
+Michele
+Michelle
 microaggression
 microbiologist
 microbiology
@@ -1252,6 +1265,7 @@ misspell
 misspelt
 mistranslate
 misunderstood
+mobile phone
 mobsmen
 modernisation
 mojito
@@ -1470,6 +1484,10 @@ oxcart
 packability
 packable
 Paddington
+paedophile
+paedophilia
+paedophiliac
+paedophilic
 palaeobiologic
 palaeobiological
 palaeobiology
@@ -2112,6 +2130,7 @@ Tunguska
 Tupperware
 Turing
 Turing machine
+Turkophobe
 twenty-eight
 twenty-eighth
 twenty-fifth
@@ -2337,6 +2356,7 @@ Webb
 wedding ring
 Welchman
 Wellesley
+Wellington
 well kept
 well-known
 well-lighted
@@ -2410,13 +2430,13 @@ zooarchaeological
 zooarchaeology
 zoologist
 Zuma
-paedophile
-paedophilia
-Turkophobe
-Wellington
-paedophiliac
-paedophilic
-mobile phone
-cellular phone
+neoclassic
+reschedule
+roboticide
+stablecoin
+stable door
+hair gel
+Donbass
+
 
 `.trim().split('\n');

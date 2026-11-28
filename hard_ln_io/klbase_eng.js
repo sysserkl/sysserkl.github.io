@@ -1275,7 +1275,7 @@ function translator_sites_b(){
     ['https://www.doubao.com/chat/','豆包'],
     ['https://wenxin.baidu.com/','文心'],
     ['https://chat.deepseek.com/','DeepSeek'],
-
+    ['https://ima.qq.com/','ima'],
     ];
     
     for (let blxl=0,lent=list_t.length;blxl<lent;blxl++){

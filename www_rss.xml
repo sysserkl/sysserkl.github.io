@@ -8,189 +8,350 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Fri, 27 Nov 2026 08:36:19 +0800</lastBuildDate>
-<item><title>System76 释出 Pop!_OS 26.04 LTS - Solidot</title><link>https://www.solidot.org/story?sid=85997</link></item>
-<item><title>FCC 批准 SpaceX 发射 100 万颗轨道数据中心卫星 - Solidot</title><link>https://www.solidot.org/story?sid=85998</link></item>
-<item><title>图库平台充斥着生成式 AI 图像 - Solidot</title><link>https://www.solidot.org/story?sid=85999</link></item>
-<item><title>艾滋病疫苗终于触手可及 - Solidot</title><link>https://www.solidot.org/story?sid=86000</link></item>
-<item><title>地球连续六天气温比工业化前水平高 2C - Solidot</title><link>https://www.solidot.org/story?sid=86001</link></item>
-<item><title>基因编辑猪肾在人体内正常工作一年 - Solidot</title><link>https://www.solidot.org/story?sid=86003</link></item>
-<item><title>已故网络工程师 Dave Täht 获得 Jonathan B. Postel 服务奖 - Solidot</title><link>https://www.solidot.org/story?sid=86004</link></item>
-<item><title>英国人性生活频率大幅下降 - Solidot</title><link>https://www.solidot.org/story?sid=86005</link></item>
-<item><title>今天的老年人相比上一代人记忆力衰退放缓 - Solidot</title><link>https://www.solidot.org/story?sid=86006</link></item>
-<item><title>欧几里得望远镜发现最遥远类星体 - Solidot</title><link>https://www.solidot.org/story?sid=85996</link></item>
-<item><title>1Password 源代码以及部分客户数据泄漏 - Solidot</title><link>https://www.solidot.org/story?sid=85995</link></item>
-<item><title>纽约时报警告摄影师不要升级到内置 AI 功能的 Photoshop - Solidot</title><link>https://www.solidot.org/story?sid=85994</link></item>
-<item><title>NYT Warns Photographers Not To Update Photoshop Over AI Features - Slashdot</title><link>https://news.slashdot.org/story/26/11/26/041231/nyt-warns-photographers-not-to-update-photoshop-over-ai-features</link></item>
-<item><title>S&amp;P Warns Nvidia&amp;#39;s Board May Be Compromised - Slashdot</title><link>https://news.slashdot.org/story/26/11/25/2340213/sp-warns-nvidias-board-may-be-compromised</link></item>
-<item><title>Australia Passes Tough Legislation Requiring Big Tech to Preempt Foreseeable Harms - Slashdot</title><link>https://yro.slashdot.org/story/26/11/25/2326240/australia-passes-tough-legislation-requiring-big-tech-to-preempt-foreseeable-harms</link></item>
-<item><title>Anthropic Created a Honeypot To Lure AI Agents Into Misbehaving - Slashdot</title><link>https://slashdot.org/story/26/11/25/2251246/anthropic-created-a-honeypot-to-lure-ai-agents-into-misbehaving</link></item>
-<item><title>New York Bans AI Toys For 5 Years - Slashdot</title><link>https://slashdot.org/story/26/11/25/0455230/new-york-bans-ai-toys-for-5-years</link></item>
-<item><title>Physicists Send an Unblockable Message Using Gravity - Slashdot</title><link>https://science.slashdot.org/story/26/11/25/2217235/physicists-send-an-unblockable-message-using-gravity</link></item>
-<item><title>SpaceX Wins FCC Approval To Deploy 1 Million Orbital Data Center Satellites - Slashdot</title><link>https://tech.slashdot.org/story/26/11/25/1936200/spacex-wins-fcc-approval-to-deploy-1-million-orbital-data-center-satellites</link></item>
-<item><title>World Has Six Consecutive Days 2C Above Preindustrial Levels For First Time - Slashdot</title><link>https://news.slashdot.org/story/26/11/25/2227252/world-has-six-consecutive-days-2c-above-preindustrial-levels-for-first-time</link></item>
-<item><title>Slow Ubuntu security response times - Lobsters</title><link>https://www.openwall.com/lists/oss-security/2026/11/25/9</link></item>
-<item><title>Garage v2.6.0 released with web admin, v1.x EoL &amp; other news - Lobsters</title><link>https://garagehq.deuxfleurs.fr/blog/2026-11-webadmin-release/</link></item>
-<item><title>How WinHelp files work - Lobsters</title><link>https://quin.fyi/posts/how-winhelp-files-work.html</link></item>
-<item><title>Taking Email Back - Lobsters</title><link>http://www.linux-magazine.com/Online/Features/Taking-Email-Back</link></item>
-<item><title>Entering the Geminispace - Lobsters</title><link>https://jmmv.dev/2026/11/entering-the-geminispace.html</link></item>
-<item><title>In defense of lock poisoning in Rust (2025) - Lobsters</title><link>https://sunshowers.io/posts/on-poisoning/</link></item>
-<item><title>Scott Aaronson on recent complexity theory AI achievements - Lobsters</title><link>https://scottaaronson.blog/?p=10379</link></item>
-<item><title>The need for a formally verifiable mainstream programming language - Lobsters</title><link>https://blainehansen.me/post/mainstream-verifiable-language/</link></item>
-<item><title>Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M) - Lobsters</title><link>https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366</link></item>
-<item><title>Typed indexes in Zig - Lobsters</title><link>https://lvignoli.eu/posts/2026-11-16-typed-indexes-in-zig/</link></item>
-<item><title>Ansible Fails waiting for privilege escalation on Ubuntu 26 - Lobsters</title><link>https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/</link></item>
-<item><title>Browser tabs as a container runtime - Lobsters</title><link>https://fzakaria.com/2026/11/25/browser-tabs-as-a-container-runtime</link></item>
-<item><title>Make the Plan a Value - Lobsters</title><link>https://jackkelly.name/blog/archives/2026/11/26/make_the_plan_a_value</link></item>
-<item><title>The beauty of CSS mixins - Lobsters</title><link>https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/</link></item>
-<item><title>UI style guides - Lobsters</title><link>https://aresluna.org/ui-style-guides/</link></item>
-<item><title>Optimizing Rustc&amp;#39;s next trait solver - Lobsters</title><link>https://donsz.nl/blog/optimizing-rustcs-next-trait-solver</link></item>
-<item><title>Understanding &amp;quot;You are not expected to understand this.&amp;quot; - Lobsters</title><link>https://www.taniwha.com/~paul/not.html</link></item>
-<item><title>Qualcomm’s Oryon 3 Reaches the Top - Lobsters</title><link>https://chipsandcheese.com/p/qualcomms-oryon-3-reaches-the-top</link></item>
-<item><title>I Booted From My Tape Backup From 2002 - Lobsters</title><link>https://changelog.complete.org/archives/45268-i-booted-from-my-tape-backup-from-2002</link></item>
-<item><title>Ambiguous Errors Are the Mind Killer - Lobsters</title><link>https://amit.prasad.me/blog/ambiguous-errors</link></item>
-<item><title>London Meetup - 13th December 2026 - Lobsters</title><link>https://lobste.rs/s/l8cjcz/london_meetup_13th_december_2026</link></item>
-<item><title>Marginalia Search, Money, C++, Rust, AI, stuff - Lobsters</title><link>https://www.marginalia.nu/log/a_141_marginalia_update/</link></item>
-<item><title>Update on a security incident involving 1Password’s backend systems - Lobsters</title><link>https://1password.com/blog/update-on-nov-2026-security-incident</link></item>
-<item><title>SSH is a GUI framework - Lobsters</title><link>https://zydra.sh/articles/ssh-is-a-gui-framework/</link></item>
-<item><title>Hints and hazards: pg_plan_advice in PG19 - Lobsters</title><link>https://clickhouse.com/blog/pg-plan-advice-postgresql-19</link></item>
-<item><title>True Love or Just Passion? Kierkegaard Had Some Thoughts - Science 2.0</title><link>https://www.science20.com/the_conversation/20261123/true_love_or_just_passion_kierkegaard_had_some_thoughts-300180</link></item>
-<item><title>EWG Activists Demand Homeopathic Cookware - Science 2.0</title><link>https://www.science20.com/science_20/20261119/ewg_activists_demand_homeopathic_cookware-300178</link></item>
-<item><title>Insurers Hope You&amp;#39;ll Spend More If You Worry About Climate Change - Science 2.0</title><link>https://www.science20.com/science_20/20261118/insurers_hope_youll_spend_more_if_you_worry_about_climate_change-300177</link></item>
-<item><title>Risks Of Marijuana Use and Suicide Ideation - Science 2.0</title><link>https://www.science20.com/science_20/20261117/risks_of_marijuana_use_and_suicide_ideation-300176</link></item>
-<item><title>You Feel Colder As You Age: The Science Reason Why - Science 2.0</title><link>https://www.science20.com/news_articles/20261116/you_feel_colder_as_you_age_the_science_reason_why-300175</link></item>
-<item><title>The Backlash Against Climate Environmentalism Would Be Assuaged By Language - Science 2.0</title><link>https://www.science20.com/the_conversation/20261115/the_backlash_against_climate_environmentalism_would_be_assuaged_by</link></item>
-<item><title>CDC Declares Sierra Nevada Graziers Raw Milk E. Coli Outbreak Over - Science 2.0</title><link>https://www.science20.com/science_20/20261113/cdc_declares_sierra_nevada_graziers_raw_milk_e_coli_outbreak_over-300173</link></item>
-<item><title>The XI USERN Congress - Science 2.0</title><link>https://www.science20.com/a_quantum_diaries_survivor/20261113/the_xi_usern_congress-300172</link></item>
-<item><title>Monsters Of Ohio: Come For The Rabbit, Stay For The Whiskey In The Jar - Science 2.0</title><link>https://www.science20.com/science_20/20261111/monsters_of_ohio_come_for_the_rabbit_stay_for_the_whiskey_in_the_jar-300171</link></item>
-<item><title>Activists Claim Rerouting Ships To Avoid Whales Is Too Much Pollution - Science Says No - Science 2.0</title><link>https://www.science20.com/science_20/20261111/activists_claim_rerouting_ships_to_avoid_whales_is_too_much_pollution_science</link></item>
-<item><title>Earth&amp;#39;s &amp;#39;Tectonic Engine&amp;#39; Had To Turn On For Modern Life - This May Be When - Science 2.0</title><link>https://www.science20.com/news_articles/20261111/earths_tectonic_engine_had_to_turn_on_for_modern_life_this_may_be_when</link></item>
-<item><title>Forbidden Behavior In Singles Gets A Physics Study - Science 2.0</title><link>https://www.science20.com/news_articles/20261110/forbidden_behavior_in_singles_gets_a_physics_study-300167</link></item>
-<item><title>Global Warming and The Reawakening of Anthrax Spores - Science 2.0</title><link>https://www.science20.com/scientist/20261109/global_warming_and_the_reawakening_of_anthrax_spores-300165</link></item>
-<item><title>Marginalizing Music Mysticism In How Judges Score Singers - Science 2.0</title><link>https://www.science20.com/science_20/20261109/marginalizing_music_mysticism_in_how_judges_score_singers-300163</link></item>
-<item><title>Does Learning New Skills Really Keep Your Brain Young? What Research Shows - Science 2.0</title><link>https://www.science20.com/mark_pierce/20261108/does_learning_new_skills_really_keep_your_brain_young_what_research_shows</link></item>
-<item><title>States Boost Innovation By Increasing Trade Secret Protection - Science 2.0</title><link>https://www.science20.com/news_articles/20261104/states_boost_innovation_by_increasing_trade_secret_protection-300160</link></item>
-<item><title>Ebola: Therapy and Vaccines - Science 2.0</title><link>https://www.science20.com/scientist/20261101/ebola_therapy_and_vaccines-300158</link></item>
-<item><title>Disappearing Tattoos: Business During Light, Party At Night - Science 2.0</title><link>https://www.science20.com/the_conversation/20261101/disappearing_tattoos_business_during_light_party_at_night-300156</link></item>
-<item><title>If You Want To Stop Objectifying Women, Try Electro-Shock - Science 2.0</title><link>https://www.science20.com/science_20/20261031/if_you_want_to_stop_objectifying_women_try_electro_shock-300157</link></item>
-<item><title>Hauntology: Why We Can&amp;#39;t Escape The Past - Science 2.0</title><link>https://www.science20.com/the_conversation/20261031/hauntology_why_we_cant_escape_the_past-300155</link></item>
-<item><title>vivo X500 Series Is Here, and Its Pro Max Model Comes With a 200MP Telephoto Camera - Fossbytes</title><link>https://fossbytes.com/vivo-x500-series-is-here-and-its-pro-max-model-comes-with-a-200mp-telephoto-camera/</link></item>
-<item><title>Genspark Launches SecondBrain VoicePad, a Customizable AI Voice Gadget for Desks - Fossbytes</title><link>https://fossbytes.com/genspark-voicepad-a-customizable-ai-voice-gadget-for-desks/</link></item>
-<item><title>5 Best Business Laptops for MSMEs in India: Features and Key Benefits - Fossbytes</title><link>https://fossbytes.com/5-best-business-laptops-for-msmes-in-india-features-and-key-benefits/</link></item>
-<item><title>ASUS ExpertBook P3 (2026) Review: More Than Just an Office Laptop - Fossbytes</title><link>https://fossbytes.com/asus-expertbook-p3-2026-review/</link></item>
-<item><title>OPPO Enco X4 Review: Bye Bye Airpods - Fossbytes</title><link>https://fossbytes.com/oppo-enco-x4-review-bye-bye-airpods/</link></item>
-<item><title>Oppo K14 Plus Review: The Mid-Range Phone I’d Buy for Battery Life - Fossbytes</title><link>https://fossbytes.com/oppo-k14-plus-review/</link></item>
-<item><title>vivo S2 FE Review: I Didn’t Have to Worry About Battery Life - Fossbytes</title><link>https://fossbytes.com/vivo-s2-fe-review/</link></item>
-<item><title>HP OmniBook X 14 (2026) Review: No-Nonsense Ultrabook Goodness - Fossbytes</title><link>https://fossbytes.com/hp-omnibook-x-14-2026-review/</link></item>
-<item><title>OPPO ColorOS 17 November Update Adds Flexible Image Export and Enhanced OSee - Fossbytes</title><link>https://fossbytes.com/oppo-coloros-17-november-update-adds-flexible-image-export-and-enhanced-osee/</link></item>
-<item><title>How to Change the Voice on Apple Maps - Fossbytes</title><link>https://fossbytes.com/how-to-change-the-voice-on-apple-maps/</link></item>
-<item><title>How to Update Your Home Address in Google Maps: A Step-by-Step Guide - Fossbytes</title><link>https://fossbytes.com/how-to-update-your-home-address-in-google-maps-a-step-by-step-guide/</link></item>
-<item><title>How To Connect a PS5 Controller to Windows PC - Fossbytes</title><link>https://fossbytes.com/how-to-connect-a-ps5-controller-to-windows-pc/</link></item>
-<item><title>PlayStation Plus December 2026 Games - GameSpot</title><link>https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-december-2026/</link></item>
-<item><title>Best GTA 6 Car To Register First - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-best-car-moses-registration/</link></item>
-<item><title>GTA 6 Radio Stations - GameSpot</title><link>https://www.gamespot.com/articles/all-gta-6-radio-stations-and-songs/</link></item>
-<item><title>The Game Awards Nominees - GameSpot</title><link>https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/</link></item>
-<item><title>10EssentialGrand Theft Auto 6 Sets The Bar For Open Worlds Impossibly High1 WK AGOTamoor Hussain - GameSpot</title><link>https://www.gamespot.com/reviews/grand-theft-auto-6-review/</link></item>
-<item><title>The Zelda: Ocarina Of Time Remake Shows That A Masterpiece Is Ageless3 WKS AGOSteve Watts9Superb - GameSpot</title><link>https://www.gamespot.com/reviews/the-zelda-ocarina-of-time-remake-shows-that-a-masterpiece-is-ageless/</link></item>
-<item><title>Godzilla: Destroy All Monsters Melee Remastered Is A Faithful, If Flawed, Remaster3 WKS AGOKurt Indovina7Good - GameSpot</title><link>https://www.gamespot.com/reviews/godzilla-destroy-all-monsters-melee-remastered-is-a-faithful-if-flawed-remaster/</link></item>
-<item><title>Ace Combat 8 Is Utterly Absurd–And Better Off For It4 WKS AGORichard Wakeling8Great - GameSpot</title><link>https://www.gamespot.com/reviews/ace-combat-8-is-utterly-absurd-and-better-off-for-it/</link></item>
-<item><title>Phantom Blade Zero’s Combat Is So Good, You Won’t Care The Story Makes No Sense1 MO AGO108GREAT - GameSpot</title><link>https://www.gamespot.com/reviews/phantom-blade-zeros-combat-is-so-good-you-wont-care-the-story-makes-no-sense/</link></item>
-<item><title>CoD: Modern Warfare 4 Has A Thrilling Campaign, Exciting DMZ, And Strong Multiplayer1 MO AGO58GREAT - GameSpot</title><link>https://www.gamespot.com/reviews/call-of-duty-modern-warfare-4-campaign-review/</link></item>
-<item><title>This Character-Action Zombie Game Stumbles Into Its Own Way1 MO AGO26FAIR - GameSpot</title><link>https://www.gamespot.com/reviews/this-character-action-zombie-game-stumbles-into-its-own-way/</link></item>
-<item><title>Nintendo Switch Sports Resort Is The Best Entry In The Series1 MO AGO39SUPERB - GameSpot</title><link>https://www.gamespot.com/reviews/nintendo-switch-sports-resort-is-the-best-entry-in-the-series-2/</link></item>
-<item><title>Final Fantasy Resonance Saves A Great Story From Live-Service Oblivion1 MO AGO47GOOD - GameSpot</title><link>https://www.gamespot.com/reviews/final-fantasy-resonance-saves-a-great-story-from-live-service-oblivion/</link></item>
-<item><title>The Live-Action Street Fighter Movie Curse Has Yet To Be Broken1 MO AGO45MEDIOCRE - GameSpot</title><link>https://www.gamespot.com/reviews/the-live-action-street-fighter-movie-curse-has-yet-to-be-broken/</link></item>
-<item><title>Castlevania: Belmont’s Curse Is The Series At Its Best1 MO AGO1210ESSENTIAL - GameSpot</title><link>https://www.gamespot.com/reviews/castlevania-belmonts-curse-is-the-series-at-its-best/</link></item>
-<item><title>Valor Mortis Is A First-Person Soulslike That Tries Too Much2 MOS AGO36FAIR - GameSpot</title><link>https://www.gamespot.com/reviews/valor-mortis-is-a-first-person-soulslike-that-tries-too-much/</link></item>
-<item><title>Dragon’s Dogma 2: Dark Arisen Is Great, But At a Cost2 MOS AGO58GREAT - GameSpot</title><link>https://www.gamespot.com/reviews/dragons-dogma-2-dark-arisen-is-great-but-at-a-cost/</link></item>
-<item><title>Gears Of War: E-Day’s Campaign Is Buried In The Past2 MOS AGO57GOOD - GameSpot</title><link>https://www.gamespot.com/reviews/gears-of-war-e-days-campaign-is-buried-in-the-past/</link></item>
-<item><title>Clive Barker’s Hellraiser: Revival Is The Best Entry In The Franchise Since The Original Film2 MOS AGO108GREAT - GameSpot</title><link>https://www.gamespot.com/reviews/clive-barkers-hellraiser-revival-is-the-best-entry-in-the-franchise-since-the-original-film/</link></item>
-<item><title>Order Of The Sinking Star Sometimes Has Too Much Of A Great Thing2 MOS AGO28GREAT - GameSpot</title><link>https://www.gamespot.com/reviews/order-of-the-sinking-star-is-enormous-for-better-and-worse/</link></item>
-<item><title>I Can’t Believe A Silly Star Wars Racing Roguelite Is One Of My Favorite Games This Year2 MOS AGO29SUPERB - GameSpot</title><link>https://www.gamespot.com/reviews/i-cannot-believe-silly-star-wars-racing-roguelite-is-one-of-my-favorite-games-in-2026/</link></item>
-<item><title>End Of Abyss Commits A Metroidvania Cardinal Sin2 MOS AGO36FAIR - GameSpot</title><link>https://www.gamespot.com/reviews/end-of-abyss-review/</link></item>
-<item><title>Minecraft Dungeons 2 Is More Ambitious, More Interesting, And More Flawed2 MOS AGO17GOOD - GameSpot</title><link>https://www.gamespot.com/reviews/minecraft-dungeons-2-is-more-ambitious-more-interesting-and-more-flawed/</link></item>
-<item><title>The Biggest New Game Releases Of November 2026 - GameSpot</title><link>https://www.gamespot.com/articles/the-biggest-new-game-releases-of-november-2026/</link></item>
-<item><title>The Games We Couldn’t Stop Playing In October 2026 - GameSpot</title><link>https://www.gamespot.com/articles/the-games-we-couldnt-stop-playing-in-october-2026/</link></item>
-<item><title>GTA 6 Has Aliens, And Here’s How To Find Them7 DAYS AGODarryn Bonthuys - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-has-aliens-and-heres-how-to-find-them/</link></item>
-<item><title>How To Save Guns And Weapons You Find In GTA 67 DAYS AGOJoey Carr - GameSpot</title><link>https://www.gamespot.com/articles/how-to-save-weapons-you-find-in-gta-6/</link></item>
-<item><title>GTA 6: Don’t Finish Chapter 2 Before Doing These Things3 DAYS AGODarryn Bonthuys - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-dont-finish-chapter-2-before-doing-these-things/</link></item>
-<item><title>GTA 6 Missing Persons Guide – How To Find Gellhorn’s Tourists4 DAYS AGOJason Rodriguez - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-gellhorns-missing-tourists-missing-person-guide/</link></item>
-<item><title>All Tenebrae Lux Puzzle Solutions In GTA 66 DAYS AGOJason Rodriguez - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-tenebrae-lux-puzzle-solutions-guide/</link></item>
-<item><title>How To Unlock Hurricanes In GTA 62 DAYS AGOCheri Faulkner - GameSpot</title><link>https://www.gamespot.com/articles/how-to-unlock-hurricanes-in-gta-6/</link></item>
-<item><title>Phantom Blade Zero - GameSpot</title><link>https://www.gamespot.com/articles/phantom-blade-zero-guides-hub/</link></item>
-<item><title>The Blood of Dawnwalker - GameSpot</title><link>https://www.gamespot.com/articles/the-blood-of-dawnwalker-guides-hub/</link></item>
-<item><title>Lina Ghotmeh: archaeology of the future - Aeon</title><link>https://aeon.co/videos/a-lebanese-architects-mission-to-build-structures-that-heal</link></item>
-<item><title>The pretendian wars - Aeon</title><link>https://aeon.co/essays/falsely-claiming-indigenous-identity-is-a-grave-form-of-theft</link></item>
-<item><title>Perfumes That Deliver Main Character Energy - ELLE</title><link>https://www.elle.com/beauty/makeup-skin-care/a74509506/best-perfumes-to-feel-like-the-main-character/</link></item>
-<item><title>The Best Hairstyles for Women Over 50 - ELLE</title><link>https://www.elle.com/beauty/hair/g68810646/how-to-style-hair-for-women-over-50/</link></item>
-<item><title>Why Messy Fashion Is Back - ELLE</title><link>https://www.elle.com/fashion/trend-reports/a74506769/luxury-fashion-distressed-trend-2026/</link></item>
-<item><title>The Best Engagement Nails to Try - ELLE</title><link>https://www.elle.com/beauty/makeup-skin-care/a74482099/best-engagement-nails/</link></item>
-<item><title>How to Style Knee-High Boots With Jeans - ELLE</title><link>https://www.elle.com/fashion/shopping/a74483184/how-to-style-knee-high-boots-with-jeans-outfits/</link></item>
-<item><title>The Best Black Friday Deals on Fashion, Beauty, Tech, and Home, According to ELLE Editors - ELLE</title><link>https://www.elle.com/fashion/shopping/a74360754/elle-editors-picks-black-friday-cyber-monday-deals-2026/</link></item>
-<item><title>Rihanna Shares Rare Footage of Her Kids RZA, Riot, and Rocki on Set - ELLE</title><link>https://www.elle.com/culture/celebrities/a74532092/rihanna-kids-rza-riot-rocki-holiday-campaign-shoot-video/</link></item>
-<item><title>The Best Thing to Buy This Black Friday? Diamonds - ELLE</title><link>https://www.elle.com/fashion/shopping/a74509329/brilliant-earth-black-friday-cyber-monday-sale-2026/</link></item>
-<item><title>The Best Black Friday Fragrance Deals to Shop in 2026 - ELLE</title><link>https://www.elle.com/beauty/a74520819/black-friday-fragrance-deals-2026/</link></item>
-<item><title>The Best Cluster Lashes to Shop Now - ELLE</title><link>https://www.elle.com/beauty/makeup-skin-care/a74523304/best-cluster-lashes/</link></item>
-<item><title>The Chicest Luxury Barrettes to Gift or Wear - ELLE</title><link>https://www.elle.com/beauty/a74511002/best-luxury-hair-barrettes/</link></item>
-<item><title>The Best Pregnancy-Safe Sunscreens - ELLE</title><link>https://www.elle.com/beauty/a74426318/best-pregnancy-safe-sunscreens/</link></item>
-<item><title>Under-$10 Holiday Makeup MVPs From SHEGLAM - ELLE</title><link>https://www.elle.com/beauty/a74522484/under-10-holiday-makeup-mvps-that-bring-the-sparkle/</link></item>
-<item><title>Carrie Ann Inaba on the ‘Healing’ Power of Dance - ELLE</title><link>https://www.elle.com/culture/movies-tv/a74517068/carrie-ann-inaba-dancing-with-the-stars-career-interview/</link></item>
-<item><title>7 Sneaker Outfits to Copy This Fall and Winter - ELLE</title><link>https://www.elle.com/fashion/shopping/a74376648/best-fall-winter-sneaker-outfits-women/</link></item>
-<item><title>The Launch: November’s Must-Know Fashion News - ELLE</title><link>https://www.elle.com/fashion/shopping/a74336986/best-fashion-launches-november-2026/</link></item>
-<item><title>Satin Outfits That Feel Winter-Ready - ELLE</title><link>https://www.elle.com/fashion/shopping/a74493982/how-to-style-satin-outfits/</link></item>
-<item><title>The Care Crisis Affects Everyone. Moms Are Done Waiting. - ELLE</title><link>https://www.elle.com/culture/career-politics/a74502780/care-crisis-moms-demand-change/</link></item>
-<item><title>Alex Prager Has Hollywood Dreams - ELLE</title><link>https://www.elle.com/culture/art-design/a74391892/alex-prager-crystal-bridges/</link></item>
-<item><title>Inside Fashion’s Growing Love Affair With Film - ELLE</title><link>https://www.elle.com/fashion/a74508149/luxury-fashion-brands-filmmaking/</link></item>
-<item><title>How Martina Mondadori Hosts a Memorable Gathering - ELLE</title><link>https://www.elle.com/culture/art-design/a74265009/martina-mondadori-hosting-tips/</link></item>
-<item><title>Mark Colle’s Unexpected Flower Philosophy - ELLE</title><link>https://www.elle.com/culture/art-design/a74415265/mark-colle-florist-interview/</link></item>
-<item><title>Meet ELLE’s 2026 Women in Hollywood: Florence Pugh, Inde Navarrette, Penélope Cruz, and More - ELLE</title><link>https://www.elle.com/culture/movies-tv/a74454561/elle-2026-women-in-hollywood-florence-pugh-inde-navarrette-penelope-cruz/</link></item>
-<item><title>Is the Bandage Dress Back? - ELLE</title><link>https://www.elle.com/fashion/a74034766/bandage-dress-trend-comeback-2026/</link></item>
-<item><title>Lafayette 148’s Emily Smith on Finding Her Uniform - ELLE</title><link>https://www.elle.com/fashion/personal-style/a74348916/emily-smith-lafayette148-interview/</link></item>
-<item><title>Allison Ellsworth’s Next Move After Poppi’s Sale - ELLE</title><link>https://www.elle.com/culture/travel-food/a74337774/allison-ellsworth-jetty-founder-interview/</link></item>
-<item><title>How an Accident Led Mihwa Kim to Start Biodance - ELLE</title><link>https://www.elle.com/beauty/makeup-skin-care/a74276874/mihwa-kim-biodance-founder-interview-2026/</link></item>
-<item><title>Erin French on Building The Lost Kitchen - ELLE</title><link>https://www.elle.com/culture/travel-food/a74070642/erin-french-the-lost-kitchen-seize-the-supper-interview-2026/</link></item>
-<item><title>The Opera Coat’s Chinese Design Influence - ELLE</title><link>https://www.elle.com/fashion/trend-reports/a74275105/opera-coat-chinese-influence/</link></item>
-<item><title>Shorts and Tights Are Winter’s Coolest Pairing - ELLE</title><link>https://www.elle.com/fashion/shopping/a74472871/how-to-style-shorts-with-tights-outfits/</link></item>
-<item><title>21 Gifts for the Jewelry Lover in Your Life - ELLE</title><link>https://www.elle.com/fashion/shopping/a74361845/best-gifts-for-jewelry-lovers-2026/</link></item>
-<item><title>What Is Smart Aging? - ELLE</title><link>https://www.elle.com/beauty/a74426274/smart-aging-explained/</link></item>
-<item><title>Wide-Leg Jeans and Boots Are a Perfect Match - ELLE</title><link>https://www.elle.com/fashion/shopping/a74444117/how-to-style-boots-with-wide-leg-jeans-outfits/</link></item>
-<item><title>Reformation’s Entire Site Is 25 Percent Off - ELLE</title><link>https://www.elle.com/fashion/shopping/a74520685/reformation-black-friday-sale-2026/</link></item>
-<item><title>The Secrets Behind Brittany Snow’s Press-Tour Glow - ELLE</title><link>https://www.elle.com/beauty/makeup-skin-care/a74509001/the-secrets-behind-brittany-snows-press-tour-glow/</link></item>
-<item><title>The Best Beauty Products to Gift From Target - ELLE</title><link>https://www.elle.com/beauty/a74390356/the-best-beauty-gifts-from-target-according-to-an-elle-editor/</link></item>
-<item><title>What to Buy at Shopbop’s Black Friday Sale - ELLE</title><link>https://www.elle.com/fashion/shopping/a74520250/shopbop-black-friday-sale-2026/</link></item>
-<item><title>Ariana Grande Teases New Tour Film and Documentary - ELLE</title><link>https://www.elle.com/culture/music/a74510689/ariana-grande-eternal-sunshine-tour-film-everything-to-know/</link></item>
-<item><title>The 21 Best Party Bags This Season - ELLE</title><link>https://www.elle.com/fashion/shopping/a73762164/best-party-bags/</link></item>
-<item><title>How to Shop for the Right Ceramide Moisturizer - ELLE</title><link>https://www.elle.com/beauty/a74378872/best-ceramide-moisturizers/</link></item>
-<item><title>Happy Thanksgiving - FlowingData</title><link>https://flowingdata.com/2026/11/26/happy-thanksgiving-2026/</link></item>
-<item><title>Takedown Notice Hits 102,000 Wand-Enhancer Repositories on GitHub - TorrentFreak</title><link>https://torrentfreak.com/takedown-notice-hits-102000-wand-enhancer-repositories-on-github/</link></item>
-<item><title>New York bill would tax prediction markets at 10% as court lets Kalshi keep operating - ReadWrite</title><link>https://readwrite.com/new-york-bill-would-tax-prediction-markets-at-10-as-court-lets-kalshi-keep-operating/</link></item>
-<item><title>ReadWrite Editor - ReadWrite</title><link>https://readwrite.com/author/readwrite-editor/</link></item>
-<item><title>Wyoming council backs felony sweepstakes casino ban that reaches payment and hosting suppliers - ReadWrite</title><link>https://readwrite.com/wyoming-council-backs-felony-sweepstakes-casino-ban-that-reaches-payment-and-hosting-suppliers/</link></item>
-<item><title>MGM Resorts and BetMGM quit National Council on Problem Gambling over Kalshi membership - ReadWrite</title><link>https://readwrite.com/mgm-resorts-and-betmgm-quit-national-council-on-problem-gambling-over-kalshi-membership/</link></item>
-<item><title>CFTC loses second bid to shield Kalshi as New York judge weighs order with national reach - ReadWrite</title><link>https://readwrite.com/cftc-loses-second-bid-to-shield-kalshi-as-new-york-judge-weighs-order-with-national-reach/</link></item>
-<item><title>Senate passes DEATH BETS Act to ban death and war prediction contracts in law - ReadWrite</title><link>https://readwrite.com/senate-passes-death-bets-act-to-ban-death-and-war-prediction-contracts-in-law/</link></item>
-<item><title>Connecticut online casinos set $65.7 million record in first month at 20% tax rate - ReadWrite</title><link>https://readwrite.com/connecticut-online-casinos-set-65-7-million-record-in-first-month-at-20-tax-rate/</link></item>
-<item><title>Utah sues Stake four days after the site added the state to its blocked list - ReadWrite</title><link>https://readwrite.com/utah-sues-stake-four-days-after-the-site-added-the-state-to-its-blocked-list/</link></item>
-<item><title>Michigan online casino revenue rises 16.7% in October as US iGaming growth slows - ReadWrite</title><link>https://readwrite.com/michigan-online-casino-revenue-rises-16-7-in-october-as-us-igaming-growth-slows/</link></item>
-<item><title>Online casinos power Pennsylvania’s record $634.4 million October as sports handle slips - ReadWrite</title><link>https://readwrite.com/online-casinos-power-pennsylvanias-record-634-4-million-october-as-sports-handle-slips/</link></item>
-<item><title>Maine Eyes Early 2027 Tribal iGaming Launch as Problem-Gambling Funding Draws Scrutiny - ReadWrite</title><link>https://readwrite.com/maine-eyes-early-2027-tribal-igaming-launch-as-problem-gambling-funding-draws-scrutiny/</link></item>
-<item><title>CFTC and Justice Department sue Arkansas and Louisiana over event-contract crackdowns - ReadWrite</title><link>https://readwrite.com/cftc-and-justice-department-sue-arkansas-and-louisiana-over-event-contract-crackdowns/</link></item>
-<item><title>DC online casino and sweepstakes ban bill gets Nov. 18 committee vote before Dec. 15 cutoff - ReadWrite</title><link>https://readwrite.com/dc-online-casino-and-sweepstakes-ban-bill-gets-nov-18-committee-vote-before-dec-15-cutoff/</link></item>
-<item><title>Michigan clears Soaring Eagle to swap GAN for White Hat Gaming’s platform - ReadWrite</title><link>https://readwrite.com/michigan-clears-soaring-eagle-to-swap-gan-for-white-hat-gamings-platform/</link></item>
-<item><title>West Virginia online casinos set October record in bet365’s second full month - ReadWrite</title><link>https://readwrite.com/west-virginia-online-casinos-set-october-record-in-bet365s-second-full-month/</link></item>
-<item><title>MotorCity Casino Gains 15.6% as MGM and Greektown Slip in Detroit’s October Revenue - ReadWrite</title><link>https://readwrite.com/motorcity-casino-gains-15-6-as-mgm-and-greektown-slip-in-detroits-october-revenue/</link></item>
-<item><title>Bally’s US online revenue up 25.6%, but its 10-Q runs late for a third quarter in a row - ReadWrite</title><link>https://readwrite.com/ballys-us-online-revenue-up-25-6-but-its-10-q-runs-late-for-a-third-quarter-in-a-row/</link></item>
-<item><title>Geren reopens Texas casino fight, but his amendment still needs 21 Republican-led Senate votes - ReadWrite</title><link>https://readwrite.com/geren-reopens-texas-casino-fight-but-his-amendment-still-needs-21-republican-led-senate-votes/</link></item>
-<item><title>Second Circuit denies Kalshi and Coinbase interim relief against New York and Connecticut - ReadWrite</title><link>https://readwrite.com/second-circuit-denies-kalshi-and-coinbase-interim-relief-against-new-york-and-connecticut/</link></item>
-<item><title>PENN’s Interactive revenue rise rests on partner taxes as gaming revenue slips 2.1% - ReadWrite</title><link>https://readwrite.com/penns-interactive-revenue-rise-rests-on-partner-taxes-as-gaming-revenue-slips-2-1/</link></item>
-<item><title>FanDuel US profit falls 94% to $3 million as Flutter spends on FanDuel Predicts - ReadWrite</title><link>https://readwrite.com/fanduel-us-profit-falls-94-to-3-million-as-flutter-spends-on-fanduel-predicts/</link></item>
-<item><title>Arkansas sues VGW and Kalshi, citing $66 million in VGW taxable sales in one year - ReadWrite</title><link>https://readwrite.com/arkansas-sues-vgw-and-kalshi-citing-66-million-in-vgw-taxable-sales-in-one-year/</link></item>
-<item><title>All three northeast Indiana counties reject casino, leaving HEA 1038 license with no host - ReadWrite</title><link>https://readwrite.com/all-three-northeast-indiana-counties-reject-casino-leaving-hea-1038-license-with-no-host/</link></item>
-<item><title>Nebraska voters appear to reject online sports betting despite nearly $22.5 million campaign - ReadWrite</title><link>https://readwrite.com/nebraska-voters-appear-to-reject-online-sports-betting-despite-nearly-22-5-million-campaign/</link></item>
-<item><title>‘Far too much failure’: UN deputy chief’s final call to end violence against women - UN</title><link>https://news.un.org/en/story/2026/11/1168868</link></item>
-<item><title>Decades of gains against AIDS could unravel as HIV funding dries up - UN</title><link>https://news.un.org/en/story/2026/11/1168869</link></item>
-<item><title>Five women killed every hour by partners or family members - UN</title><link>https://news.un.org/en/story/2026/11/1168863</link></item>
-<item><title>Feridun Hadi Sinirlioğlu - UN</title><link>https://webtv.un.org/en/asset/k13/k13tszooit</link></item>
-<item><title>Lana Zaki Nusseibeh - UN</title><link>https://webtv.un.org/en/asset/k18/k18l0okbc1</link></item>
-<item><title>this episode, - UN</title><link>https://www.un.org/en/awake-at-night/s14-izumi-nakamitsu-the-survival-of-humankind-is-at-stake</link></item>
+<lastBuildDate>Sat, 28 Nov 2026 20:56:51 +0800</lastBuildDate>
+<item><title>Become a NASA Astronaut - NASA</title><link>https://www.nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps/</link></item>
+<item><title>Catching Ransomware: Introducing encrypts-files and Stricter MITRE ATT&amp;CK T1486 - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/11/catching-ransomware-introducing.html</link></item>
+<item><title>Process trees in Livehunt: YARA rules that know who launched what - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/process-trees-in-livehunt-yara-rules.html</link></item>
+<item><title>Sizing the PHP exposure window for CVE-2026-109618 and CVE-2026-109619 with VirusTotal - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/sizing-php-exposure-window-for-cve-2026.html</link></item>
+<item><title>How Some Malicious AI Skills Hide Instructions from Reviewers - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/how-some-malicious-ai-skills-hide.html</link></item>
+<item><title>Introducing macOS Mirage: Next-Generation Apple Silicon Dynamic Analysis and Sigma Detections - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/introducing-macos-mirage.html.html</link></item>
+<item><title>From Automation to Infection (Part III): Naming, Measuring, and Detecting Malicious AI Agent Skills - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/from-automation-to-infection-part-iii.html</link></item>
+<item><title>Internet Scanning in VirusTotal: hunting infrastructure by what it exposes - VirusTotal Blog</title><link>https://blog.virustotal.com/2026/10/internet-scanning-in-vt.html</link></item>
+<item><title>Inside Harry’s plan to win back favour – inspired by an unlikely royal - inews.co.uk</title><link>https://inews.co.uk/news/inside-harrys-plan-win-back-favour-unlikely-royal-inspiration-4925959</link></item>
+<item><title>&amp;#39;I don&amp;#39;t know if I can live through this again&amp;#39;: Cabinet anxiety over EU referendum 2.0 - inews.co.uk</title><link>https://inews.co.uk/news/politics/cabinet-anxiety-eu-referendum-brexit-4933938</link></item>
+<item><title>Burnham takes 10-point poll lead over Tories – as Reform slips to third - inews.co.uk</title><link>https://inews.co.uk/news/politics/burnham-10-point-poll-lead-tories-reform-third-4931182</link></item>
+<item><title>Support for rejoining EU falls after Burnham restarts Brexit debate - inews.co.uk</title><link>https://inews.co.uk/news/politics/support-eu-falls-burnham-restarts-brexit-debate-4936037</link></item>
+<item><title>The fakeaways you&amp;#39;re not making – but should be - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/food-and-drink/fakeaways-not-making-but-should-be-4912924</link></item>
+<item><title>The new dos and don’ts of grandparenting at Christmas (and how to agree them now) - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/new-dos-donts-grandparenting-christmas-4910486</link></item>
+<item><title>I&amp;#39;m a GP – seven things to stop feeling guilty about for your health - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/gp-stop-feeling-guilty-health-4893855</link></item>
+<item><title>An expert guide to winter-proofing your vegetable garden - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/expert-guide-winter-proofing-vegetable-garden-4893860</link></item>
+<item><title>Kate’s film is about healing. But there’s a message in it for Harry and Meghan - inews.co.uk</title><link>https://inews.co.uk/opinion/kates-film-healing-message-harry-and-meghan-4929871</link></item>
+<item><title>I’m 79 and saw punk shake up Britain. Today’s young need their own revolution - inews.co.uk</title><link>https://inews.co.uk/opinion/punk-young-britain-need-revolution-4937329</link></item>
+<item><title>Georgia Harrison: My sex education was ‘condom on banana’. It’s not enough - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/relationships/georgia-harrison-sex-education-condom-banana-not-enough-4931081</link></item>
+<item><title>I live in Iceland. My five unusual wellbeing tips for winter - inews.co.uk</title><link>https://inews.co.uk/news/world/i-live-iceland-five-unusual-wellbeing-tips-winter-4932198</link></item>
+<item><title>The staggering interview that showed how easily Putin is exploiting Trump’s son-in-law - inews.co.uk</title><link>https://inews.co.uk/news/world/staggering-interview-putin-exploiting-trumps-son-in-law-4935436</link></item>
+<item><title>Trump could be sinking into a scandal bigger than Watergate - inews.co.uk</title><link>https://inews.co.uk/opinion/trump-sinking-into-scandal-bigger-than-watergate-4924321</link></item>
+<item><title>History shows us what comes after Trump – he won’t like it one bit - inews.co.uk</title><link>https://inews.co.uk/opinion/what-comes-after-trump-he-wont-like-it-4929915</link></item>
+<item><title>Inside Burnham’s £4bn Manchester new town… a ghost estate of boarded-up streets - inews.co.uk</title><link>https://inews.co.uk/news/inside-burnhams-manchester-new-town-ghost-estate-4908237</link></item>
+<item><title>How the UK’s inheritance tax compares to G7 countries - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/money/how-the-uks-inheritance-tax-compares-to-g7-countries-4887854</link></item>
+<item><title>Sex offender Huw Edwards has proved himself an arch manipulator… again - inews.co.uk</title><link>https://inews.co.uk/opinion/sex-offender-huw-edwards-arch-manipulator-4935427</link></item>
+<item><title>‘Beware of attractive women’: Russian honeytrap warning for UK defence workers - inews.co.uk</title><link>https://inews.co.uk/news/russia-honeytrap-warning-uk-defence-4927059</link></item>
+<item><title>The Reform squabbling that threatens Farage’s Brexit comeback - inews.co.uk</title><link>https://inews.co.uk/news/politics/tensions-reform-risk-farages-big-brexit-comeback-4926036</link></item>
+<item><title>Senior Tory who campaigned against gambling tax accepted free tickets to Ascot - inews.co.uk</title><link>https://inews.co.uk/news/politics/tory-campaigned-gambling-taxes-gifts-betting-industry-4890911</link></item>
+<item><title>Ex-Labour adviser arrested for &amp;#39;breaching Official Secrets Act&amp;#39; in China spy probe - inews.co.uk</title><link>https://inews.co.uk/news/politics/labour-adviser-arrested-official-secrets-act-china-spy-probe-4934847</link></item>
+<item><title>The Star Wars-style weapon designed to keep Ukrainians safe from drones - inews.co.uk</title><link>https://inews.co.uk/news/world/star-wars-style-weapon-keeping-ukrainians-safe-4938781</link></item>
+<item><title>The British expats voting in an election that could change Gibraltar’s future - inews.co.uk</title><link>https://inews.co.uk/news/world/british-expats-voting-election-gibraltar-4930201</link></item>
+<item><title>The impact of GPS jamming on flights – and when it can be dangerous - inews.co.uk</title><link>https://inews.co.uk/news/world/impact-gps-jamming-flights-when-dangerous-4935466</link></item>
+<item><title>Man City can ‘win’ parts of appeal – but legal experts doubt a great escape - inews.co.uk</title><link>https://inews.co.uk/sport/football/man-city-appeal-legal-experts-4936178</link></item>
+<item><title>How Saracens tough love and 7kg of muscle transformed Ben Earl - inews.co.uk</title><link>https://inews.co.uk/sport/rugby-union/ben-earl-england-transformation-4929551</link></item>
+<item><title>‘They’re desperate’: Insiders expect Man Utd to struggle in January window - inews.co.uk</title><link>https://inews.co.uk/sport/football/insiders-man-utd-transfer-struggle-4927202</link></item>
+<item><title>I’ve visited Silk Road countries for decades – these are their seven best tours - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/visited-silk-road-countries-decades-seven-best-tours-4912844</link></item>
+<item><title>My solo trip to Estonia was too exhilarating to feel lonely - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/solo-break-estonia-sleeping-bears-exhilarating-4916747</link></item>
+<item><title>I took a 1,400-mile train journey across Kazakhstan – it was a £73 bargain - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/1400-mile-train-journey-kazakhstan-73-bargain-4909556</link></item>
+<item><title>The PIP influencers selling £100 packages of benefits tips - inews.co.uk</title><link>https://inews.co.uk/news/the-pip-influencers-taking-cash-for-benefits-tips-4927866</link></item>
+<item><title>The hidden extra cost of losing PIP benefits - inews.co.uk</title><link>https://inews.co.uk/news/politics/hidden-cost-losing-pip-benefits-4929504</link></item>
+<item><title>All the people who could lose PIP cash under new reforms - inews.co.uk</title><link>https://inews.co.uk/news/politics/who-could-lose-pip-cash-4925232</link></item>
+<item><title>The three biggest obstacles to the UK rejoining the EU - inews.co.uk</title><link>https://inews.co.uk/news/politics/three-biggest-obstacles-uk-rejoining-eu-4926015</link></item>
+<item><title>Revealed: The EU’s Brexit deal ultimatum to lock UK into youth visa scheme - inews.co.uk</title><link>https://inews.co.uk/news/politics/revealed-eu-brexit-deal-ultimatum-lock-uk-youth-visas-4934255</link></item>
+<item><title>The joy of watching Burnham be loudly right about Brexit - inews.co.uk</title><link>https://inews.co.uk/opinion/joy-of-watching-burnham-be-right-about-brexit-4921260</link></item>
+<item><title>The worst part of being single and childfree at Christmas is not what you think - inews.co.uk</title><link>https://inews.co.uk/opinion/single-childfree-pity-4920077</link></item>
+<item><title>Amanda Barrie - inews.co.uk</title><link>https://inews.co.uk/author/amanda-barrie</link></item>
+<item><title>Amanda Barrie: I miss being able to ring someone without making an appointment - inews.co.uk</title><link>https://inews.co.uk/opinion/amanda-barrie-miss-able-to-ring-without-appointment-4915493</link></item>
+<item><title>I know the mothers terrified by PIP reform. Politicians pick on them for a reason - inews.co.uk</title><link>https://inews.co.uk/opinion/i-know-the-mothers-terrified-by-pip-reform-politicians-pick-on-them-for-a-reason-4924323</link></item>
+<item><title>Britain is getting smaller, older and poorer… and Labour is celebrating it - inews.co.uk</title><link>https://inews.co.uk/opinion/britain-older-smaller-poorer-labour-celebrating-4933008</link></item>
+<item><title>The £610bn cash trap and why preparation, not panic, is key - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/money/barclays-budget-ready-preparation-not-panic-key-strong-4838081</link></item>
+<item><title>Ruth Davidson: Why property has become a taboo topic - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/money/property-and-mortgages/ruth-davidson-why-property-has-become-a-taboo-topic-4912140</link></item>
+<item><title>I have £200 in a stocks and shares ISA but it’s losing money. Should I add more? - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/money/saving-and-banking/200-stocks-shares-isa-should-i-add-more-4924056</link></item>
+<item><title>I installed solar panels and insulation – now my energy bill is down to just £20 - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/installed-solar-panels-insulation-energy-bill-down-20-4932674</link></item>
+<item><title>‘He left us in ruin’: How to protect yourself if you have a joint bank account - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/protect-yourself-joint-bank-account-4932398</link></item>
+<item><title>I’m a Brit in Tokyo – this is how far ahead Japanese preppers are - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/brit-tokyo-japanese-preppers-4929930</link></item>
+<item><title>Apply to The i Paper&amp;#39;s Talent Scheme to become our next apprentice – earn while you learn - inews.co.uk</title><link>https://inews.co.uk/news/apply-i-paper-journalism-apprenticeship-scheme-4832883</link></item>
+<item><title>The country whose military reservists are the envy of Europe - inews.co.uk</title><link>https://inews.co.uk/news/country-military-reservists-envy-of-europe-4935900</link></item>
+<item><title>Two reasons Trump&amp;#39;s &amp;#39;strange&amp;#39; Putin friendship is alarming Europe - inews.co.uk</title><link>https://inews.co.uk/news/world/two-reasons-trumps-strange-putin-friendship-alarming-europe-4934998</link></item>
+<item><title>Putin’s desperation risks creating warlords in Russia. And it could destroy him - inews.co.uk</title><link>https://inews.co.uk/news/world/putin-desperation-risks-creating-warlords-russia-destroy-him-4924622</link></item>
+<item><title>Celebrity photographer Rankin: ‘The end of the 90s was a car crash’ - inews.co.uk</title><link>https://inews.co.uk/culture/arts/celebrity-photographer-rankin-end-90s-car-crash-4924643</link></item>
+<item><title>Phoebe Bridgers’ controversial concert rule left me uneasy – but it was a revelation - inews.co.uk</title><link>https://inews.co.uk/culture/music/phoebe-bridgers-controversial-concert-rule-uneasy-revelation-4932528</link></item>
+<item><title>Take That: &amp;#39;If Jason wanted to come back, we&amp;#39;d say no&amp;#39; - inews.co.uk</title><link>https://inews.co.uk/culture/take-that-jason-wants-back-say-no-4910017</link></item>
+<item><title>I went in search of Somerset’s best pubs – here are my seven favourites - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/went-search-somersets-best-pubs-seven-favourites-4916751</link></item>
+<item><title>The genteel market town that’s Scotland’s answer to the Cotswolds – without the crowds - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/scotlands-answer-cotswolds-without-crowds-4909524</link></item>
+<item><title>My 99-mile M1 road trip to Britain’s best and worst service stations - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/travel/m1-road-trip-best-worst-service-stations-4918880</link></item>
+<item><title>Lawrence Dallaglio: I lost my marriage, my dad and went bankrupt all at once - inews.co.uk</title><link>https://inews.co.uk/sport/rugby-union/lawrence-dallaglio-my-sporting-life-4926557</link></item>
+<item><title>Aaron Ramsey is taking Arteta’s advice – and now Oxford United are flying - inews.co.uk</title><link>https://inews.co.uk/sport/football/aaron-ramsey-interview-oxford-united-arteta-4925304</link></item>
+<item><title>I went to Huddersfield Town to learn about football’s most misunderstood job - inews.co.uk</title><link>https://inews.co.uk/sport/football/huddersfield-town-sporting-director-chris-markham-4930095</link></item>
+<item><title>Putin’s unscripted comment may have just let slip his real fears about Russia - inews.co.uk</title><link>https://inews.co.uk/news/world/putins-unscripted-comment-fears-russia-4923367</link></item>
+<item><title>I’m a doctor to the over-60s – eight easy ways to age well - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/doctor-over-60s-eight-easy-ways-age-well-4866885</link></item>
+<item><title>The four types of driver who should be tested before pensioners - inews.co.uk</title><link>https://inews.co.uk/opinion/four-type-driver-should-tested-before-pensioners-4932403</link></item>
+<item><title>I’m a foreign-born doctor – my dream of living in the UK is over because of a new law - inews.co.uk</title><link>https://inews.co.uk/news/foreign-doctor-dream-living-in-uk-over-4930441</link></item>
+<item><title>I’m a boiler expert – 13 common mistakes that cause higher energy bills - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/boiler-expert-13-common-mistakes-higher-energy-bills-4927841</link></item>
+<item><title>I left London for Somerset – and discovered the countryside’s cocaine problem - inews.co.uk</title><link>https://inews.co.uk/inews-lifestyle/left-london-somerset-discovered-countrysides-cocaine-problem-4918477</link></item>
+<item><title>经典雨崩梅里4天深度行 1780元 - 户外资料网</title><link>https://hd.8264.com/xianlu-190334</link></item>
+<item><title>玩家的选择 千元档卫星对讲 瞰联T6 - 户外资料网</title><link>https://bbs.8264.com/thread-5772659-1-1.html</link></item>
+<item><title>失落的地平线 完美亚丁三怙主转山 - 户外资料网</title><link>https://www.8264.com/viewnews-160478-page-1.html</link></item>
+<item><title>藏东南秘境他念他翁 一措再措真的太难 - 户外资料网</title><link>https://www.8264.com/viewnews-160477-page-1.html</link></item>
+<item><title>22天贡嘎山脊大环线简记，260公里17300米爬升 - 户外资料网</title><link>https://www.8264.com/viewnews-160475-page-1.html</link></item>
+<item><title>四人自驾北欧四国之旅45天 - 户外资料网</title><link>https://www.8264.com/viewnews-160240-page-1.html</link></item>
+<item><title>冬季攀登富士山回忆：极度危险，路遇滑坠一死一伤 - 户外资料网</title><link>https://www.8264.com/viewnews-160473-page-1.html</link></item>
+<item><title>从四川到天津赏秋：徒步古长城，感受五大道 - 户外资料网</title><link>https://www.8264.com/viewnews-160479-page-1.html</link></item>
+<item><title>婺源经典徒步线路：谭公岭、芙蓉岭古道穿越大环线 - 户外资料网</title><link>https://www.8264.com/viewnews-160476-page-1.html</link></item>
+<item><title>4人徒步船底顶进入保护区，每人罚款2万元 - 户外资料网</title><link>https://www.8264.com/viewnews-160470-page-1.html</link></item>
+<item><title>马村砖雕墓 华堂旧梦，事死如生 - 户外资料网</title><link>https://www.8264.com/viewnews-160474-page-1.html</link></item>
+<item><title>北京消协抽查80款冲锋衣，14款不合格 - 户外资料网</title><link>https://www.8264.com/viewnews-160472-page-1.html</link></item>
+<item><title>浙江乐清双龙谷：六旬驴友独行野谷，失温边缘获救 - 户外资料网</title><link>https://www.8264.com/viewnews-160471-page-1.html</link></item>
+<item><title>初见贡嘎，惊喜三连 贡嘎小环徒步行记 - 户外资料网</title><link>https://www.8264.com/viewnews-160458-page-1.html</link></item>
+<item><title>冰雪太行 冰蘑菇洞 通天峡蓝冰 中华雪松（4日行程） - 户外资料网</title><link>https://hd.8264.com/xianlu-190313</link></item>
+<item><title>西藏萨普神山 孜珠寺 炯拉措 焫茸冰川越野车团（7日行程） - 户外资料网</title><link>https://hd.8264.com/xianlu-189935</link></item>
+<item><title>奥太娜基地版2日雪山徒步|人生第一座雪山（2日行程） - 户外资料网</title><link>https://hd.8264.com/xianlu-190337</link></item>
+<item><title>请教下我的V刹应该怎么调 - 户外资料网</title><link>https://www.8264.com/wenda/82080.html</link></item>
+<item><title>关于装备购买途径的问题. - 户外资料网</title><link>https://www.8264.com/wenda/82072.html</link></item>
+<item><title>虚心求教一些参数问题.希照顾。 - 户外资料网</title><link>https://www.8264.com/wenda/82071.html</link></item>
+<item><title>第一次骑山地车的新手 问几个问题 - 户外资料网</title><link>https://www.8264.com/wenda/82104.html</link></item>
+<item><title>山地车后变速器出现声音怎么调呢？ - 户外资料网</title><link>https://www.8264.com/wenda/82084.html</link></item>
+<item><title>Friday Night Memes For The Dirty-Minded - theCHIVE</title><link>https://thechive.com/funny/friday-night-dirty-memes-funny-thechive/?utm_postid=5342924&amp;utm_editor=5342924_ryder</link></item>
+<item><title>The Crappiest Design Award Goes To… - theCHIVE</title><link>https://thechive.com/funny/crappy-design/?utm_postid=5343437&amp;utm_editor=5343437_luka</link></item>
+<item><title>Movie Tropes &amp; Clichés We Never Ever Get Tired Of - theCHIVE</title><link>https://thechive.com/entertainment/movies/classic-movie-tropes-cliches/?utm_postid=5342312&amp;utm_editor=5342312_ty</link></item>
+<item><title>Visual Advice On How To Take The Edge Off - theCHIVE</title><link>https://thechive.com/humanity/life-hacks-random/visual-advice-how-to-edge-off-memes-thechive/?utm_postid=5342807&amp;utm_editor=5342807_ryder</link></item>
+<item><title>“Entourage”Is Still Loaded With Absolute Banger One-Liners - theCHIVE</title><link>https://thechive.com/entertainment/entourage-one-liners-hit-hard/?utm_postid=5341089&amp;utm_editor=5341089_trevor</link></item>
+<item><title>What Is This? A Gallery For Ants?? - theCHIVE</title><link>https://thechive.com/funny/gallery-for-ants/?utm_postid=5343350&amp;utm_editor=5343350_luka</link></item>
+<item><title>The Food In These Photos Isn’t The Only Thing That Will Make Your Mouth Water - theCHIVE</title><link>https://thechive.com/lifestyle/food-and-drink/food-photos-travel-awesome-funny-thechive/?utm_postid=5342962&amp;utm_editor=5342962_ryder</link></item>
+<item><title>So… I Need To Go To Brazil - theCHIVE</title><link>https://thechive.com/humanity/travel/so-i-need-to-go-to-brazil/?utm_postid=5342885&amp;utm_editor=5342885_hendy</link></item>
+<item><title>Welcome The Weekend In With Dogs! - theCHIVE</title><link>https://thechive.com/humanity/weekend-dogs-funny-memes-photos-thechive/?utm_postid=5343651&amp;utm_editor=5343651_ryder</link></item>
+<item><title>Boy… That Escalated Quickly - theCHIVE</title><link>https://thechive.com/funny/boy-that-escalated-quickly/?utm_postid=5342801&amp;utm_editor=5342801_hendy</link></item>
+<item><title>Bizarre Thanksgiving Traditions From Around The World - theCHIVE</title><link>https://thechive.com/humanity/travel/bizarre-thanksgiving-traditions-from-around-the-world/?utm_postid=5329215&amp;utm_editor=5329215_melissa</link></item>
+<item><title>How Did Black Friday Become a Thing? - theCHIVE</title><link>https://thechive.com/humanity/history-random/how-did-black-friday-become-a-thing/?utm_postid=5343064&amp;utm_editor=5343064_aaron</link></item>
+<item><title>Public Transit Really Is Hit Or Miss - theCHIVE</title><link>https://thechive.com/funny/funny-public-transit-pictures/?utm_postid=5342727&amp;utm_editor=5342727_hendy</link></item>
+<item><title>There’s Explaining; Then There’s Cutting To The Chase! - theCHIVE</title><link>https://thechive.com/funny/explaining-cut-chase-funny-memes-thechive/?utm_postid=5342730&amp;utm_editor=5342730_ryder</link></item>
+<item><title>Music Memes That Resonate With the Soul - theCHIVE</title><link>https://thechive.com/funny/music-memes-for-the-soul/?utm_postid=5342459&amp;utm_editor=5342459_aaron</link></item>
+<item><title>Random Memes I Refuse to Delete From My Computer (Part 43) - theCHIVE</title><link>https://thechive.com/funny/random-memes-refuse-to-delete-part-43/?utm_postid=5343311&amp;utm_editor=5343311_ty</link></item>
+<item><title>Dark At 5pm Again… - theCHIVE</title><link>https://thechive.com/funny/dark-5pm-daylight-savings-funny-memes-thechive/?utm_postid=5342680&amp;utm_editor=5342680_ryder</link></item>
+<item><title>How To Play Life On Easy Mode - theCHIVE</title><link>https://thechive.com/humanity/life-hacks-random/how-to-play-life-on-easy-mode/?utm_postid=5342138&amp;utm_editor=5342138_hendy</link></item>
+<item><title>One Dish… That’s the Whole Menu - theCHIVE</title><link>https://thechive.com/lifestyle/food-and-drink/one-dish-entire-menu-restaurant/?utm_postid=5339282&amp;utm_editor=5339282_hogan</link></item>
+<item><title>Unusual Thanksgiving Dishes From Across America - theCHIVE</title><link>https://thechive.com/lifestyle/food-and-drink/unusual-thanksgiving-dishes-from-across-america/?utm_postid=5329188&amp;utm_editor=5329188_melissa</link></item>
+<item><title>You Wanted Random Facts, You Got Random Facts! - theCHIVE</title><link>https://thechive.com/humanity/facts-random/useless-random-facts-to-enjoy-today/?utm_postid=5342678&amp;utm_editor=5342678_hendy</link></item>
+<item><title>Why Was Everything Bigger Back Then - theCHIVE</title><link>https://thechive.com/humanity/science-tech/everything-bigger-back-then/?utm_postid=5342291&amp;utm_editor=5342291_aaron</link></item>
+<item><title>Art That Takes You Places - theCHIVE</title><link>https://thechive.com/humanity/art/art-that-takes-you-places/?utm_postid=5342073&amp;utm_editor=5342073_hendy</link></item>
+<item><title>It’s A Terrible Time To Be A Turkey - theCHIVE</title><link>https://thechive.com/funny/its-a-terrible-time-to-be-a-turkey/?utm_postid=5337571&amp;utm_editor=5337571_spencer</link></item>
+<item><title>Delusion or Confidence? You Decide - theCHIVE</title><link>https://thechive.com/funny/wtf/delusion-or-confidence/?utm_postid=5341665&amp;utm_editor=5341665_aaron</link></item>
+<item><title>“GTA Vice City” Was a Wild Ride - theCHIVE</title><link>https://thechive.com/gaming/vice-city-wild-game/?utm_postid=5339305&amp;utm_editor=5339305_hogan</link></item>
+<item><title>Confusing Pictures: How Da Heck Is This Even Possible? - theCHIVE</title><link>https://thechive.com/funny/confusing-pictures-how-is-this-possible/?utm_postid=5341694&amp;utm_editor=5341694_aaron</link></item>
+<item><title>Thanksgiving Family Photos That Explain Why We Drink - theCHIVE</title><link>https://thechive.com/funny/thanksgiving-family-photo-fails/?utm_postid=5329752&amp;utm_editor=5329752_melissa</link></item>
+<item><title>Damn, That’s Beautiful – Machines Made With Soul - theCHIVE</title><link>https://thechive.com/humanity/beautiful/damn-beautiful-machines-soul-design-thechive/?utm_postid=5342154&amp;utm_editor=5342154_ryder</link></item>
+<item><title>A Very CHIVE Thanksgiving - theCHIVE</title><link>https://thechive.com/chive-charities/a-very-chive-thanksgiving/?utm_postid=5342580&amp;utm_editor=5342580_brian</link></item>
+<item><title>Whatever This Is… I Want In (Part II) - theCHIVE</title><link>https://thechive.com/humanity/whatever-this-is-i-want-in-part-ii/?utm_postid=5342016&amp;utm_editor=5342016_hendy</link></item>
+<item><title>Take These NFL Memes To The House! (Week 11) - theCHIVE</title><link>https://thechive.com/funny/nfl-memes-week-11/?utm_postid=5341634&amp;utm_editor=5341634_jake</link></item>
+<item><title>What’s Worse Than WTF Wednesday? Nothing Really - theCHIVE</title><link>https://thechive.com/funny/wtf-wednesday-is-here-for-the-laughs/?utm_postid=5341912&amp;utm_editor=5341912_hendy</link></item>
+<item><title>Remember When a 42-Year-Old Zamboni Driver Won an NHL Game? - theCHIVE</title><link>https://thechive.com/sports/david-ayres-zamboni-nhl-goalie-win/?utm_postid=5341936&amp;utm_editor=5341936_ty</link></item>
+<item><title>Some People Live For the ‘Pit - theCHIVE</title><link>https://thechive.com/entertainment/music-2/live-for-the-pit/?utm_postid=5341568&amp;utm_editor=5341568_aaron</link></item>
+<item><title>This Dude Walked for 28 Years Just to Get Home - theCHIVE</title><link>https://thechive.com/humanity/bushby-walked-28-years/?utm_postid=5341567&amp;utm_editor=5341567_trevor</link></item>
+<item><title>15 Popular Idioms And Their Origins! - theCHIVE</title><link>https://thechive.com/humanity/facts-random/15-popular-idioms/?utm_postid=5342122&amp;utm_editor=5342122_luka</link></item>
+<item><title>Unintentionally Hilarious Church Signs - theCHIVE</title><link>https://thechive.com/funny/unintentionally-hilarious-church-signs/?utm_postid=5295907&amp;utm_editor=5295907_spencer</link></item>
+<item><title>Wrong Ad, Wrong Place - theCHIVE</title><link>https://thechive.com/funny/bad-ad-placement-funny/?utm_postid=5341466&amp;utm_editor=5341466_alex</link></item>
+<item><title>Random Advice In The Strangest Places - theCHIVE</title><link>https://thechive.com/humanity/life-hacks-random/random-advice-strangest-places-thechive/?utm_postid=5341335&amp;utm_editor=5341335_ryder</link></item>
+<item><title>But What About Second LOTR Memes? - theCHIVE</title><link>https://thechive.com/funny/but-what-about-second-lotr-memes-2/?utm_postid=5341200&amp;utm_editor=5341200_hendy</link></item>
+<item><title>Meanwhile, In Russia… - theCHIVE</title><link>https://thechive.com/funny/meanwhile-in-russia-2/?utm_postid=5341431&amp;utm_editor=5341431_luka</link></item>
+<item><title>Hackers breach US Air Force flagship Cloud One computing platform - Defense News</title><link>https://www.defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/</link></item>
+<item><title>Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit - Defense News</title><link>https://www.defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit/</link></item>
+<item><title>France kicks off defense-industry pact to build up counter-drone efforts - Defense News</title><link>https://www.defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts/</link></item>
+<item><title>Design after dark - Wallpaper*</title><link>https://www.wallpaper.com/design-interiors/design-after-dark</link></item>
+<item><title>New CD players - Wallpaper*</title><link>https://www.wallpaper.com/tech/cool-cd-players-for-home</link></item>
+<item><title>Google Will Soon Share Android Developers&amp;#39; Addresses Publicly - Slashdot</title><link>https://yro.slashdot.org/story/26/11/28/0629213/google-will-soon-share-android-developers-addresses-publicly</link></item>
+<item><title>GTA VI: Console Shortages, Performance Showdowns, $1B More Sales, and Some Tech Issues - Slashdot</title><link>https://games.slashdot.org/story/26/11/28/0445221/gta-vi-console-shortages-performance-showdowns-1b-more-sales-and-some-tech-issues</link></item>
+<item><title>Will AI Bots Ever Catch on for Online Shopping? - Slashdot</title><link>https://tech.slashdot.org/story/26/11/28/024225/will-ai-bots-ever-catch-on-for-online-shopping</link></item>
+<item><title>Chinese Data Center Tied to Alice Huang Found Using Nvidia&amp;#39;s Powerful AI Chips - Slashdot</title><link>https://hardware.slashdot.org/story/26/11/28/0022257/chinese-data-center-tied-to-alice-huang-found-using-nvidias-powerful-ai-chips</link></item>
+<item><title>Mozilla Thanks Users For New Features in Firefox 161: Site-Specific VPN and Keyboard Shortcuts - Slashdot</title><link>https://news.slashdot.org/story/26/11/27/2025251/mozilla-thanks-users-for-new-features-in-firefox-161-site-specific-vpn-and-keyboard-shortcuts</link></item>
+<item><title>Nvidia Seeded Pirated Books and Shared Them With Adobe, Authors Allege - Slashdot</title><link>https://yro.slashdot.org/story/26/11/26/0449255/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege</link></item>
+<item><title>James T. Russell, Physicist Who Pioneered CD and DVD Technology, Dies At 95 - Slashdot</title><link>https://entertainment.slashdot.org/story/26/11/26/0437259/james-t-russell-physicist-who-pioneered-cd-and-dvd-technology-dies-at-95</link></item>
+<item><title>Scientists Used Seabirds To Track Hidden Ships - Slashdot</title><link>https://news.slashdot.org/story/26/11/26/0422228/scientists-used-seabirds-to-track-hidden-ships</link></item>
+<item><title>A Man In Denver Has Been Trapping Waymos - Slashdot</title><link>https://tech.slashdot.org/story/26/11/25/2259238/a-man-in-denver-has-been-trapping-waymos</link></item>
+<item><title>S&amp;amp;P Warns Nvidia&amp;#39;s Board May Be Compromised - Slashdot</title><link>https://news.slashdot.org/story/26/11/25/2340213/sp-warns-nvidias-board-may-be-compromised?sbsrc=md</link></item>
+<item><title>极端高温引发地表淡水急剧下降 - Solidot</title><link>https://www.solidot.org/story?sid=86007</link></item>
+<item><title>物理学家使用重力发送无法屏蔽的信息 - Solidot</title><link>https://www.solidot.org/story?sid=86008</link></item>
+<item><title>旅行者 1 号发回无法解读的信息 - Solidot</title><link>https://www.solidot.org/story?sid=86009</link></item>
+<item><title>IBM 停止签证担保，让 H-1B 持有者选择离职或离开美国 - Solidot</title><link>https://www.solidot.org/story?sid=86010</link></item>
+<item><title>一人户二人户占全国家庭构成的近六成 - Solidot</title><link>https://www.solidot.org/story?sid=86011</link></item>
+<item><title>欧盟委员会称浏览器竞争是 DMA 优先事项 - Solidot</title><link>https://www.solidot.org/story?sid=86012</link></item>
+<item><title>文明的历史是小麦的历史 - Solidot</title><link>https://www.solidot.org/story?sid=86013</link></item>
+<item><title>Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上 - Solidot</title><link>https://www.solidot.org/story?sid=86014</link></item>
+<item><title>Kimi 向科学家提供最高 2 万美元 API 免费额度 - Solidot</title><link>https://www.solidot.org/story?sid=86015</link></item>
+<item><title>The energy of thought - Aeon</title><link>https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something</link></item>
+<item><title>Stop Following the Money - Law &amp; Liberty</title><link>https://lawliberty.org/forum/stop-following-the-money/</link></item>
+<item><title>Wilderdark Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/wilderdark-review-538355.shtml</link></item>
+<item><title>Company of Heroes 3: Operation Torch DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/company-of-heroes-3-operation-torch-dlc-yay-or-nay-pc-538354.shtml</link></item>
+<item><title>KORRIDOR Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/korridor-review-538353.shtml</link></item>
+<item><title>Drova II – Torn Lands Preview (PC) - Softpedia</title><link>https://news.softpedia.com/news/drova-ii-torn-lands-preview-pc-538352.shtml</link></item>
+<item><title>Queen&amp;#39;s Domain Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/queen-039-s-domain-review-538351.shtml</link></item>
+<item><title>Australia Did It: End-of-the-World Railway Defense Business Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/australia-did-it-end-of-the-world-railway-defense-business-review-538350.shtml</link></item>
+<item><title>Godzilla: Destroy All Monsters Melee Remastered Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/godzilla-destroy-all-monsters-melee-remastered-review-538349.shtml</link></item>
+<item><title>Dog Man: Bark in Action Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/dog-man-bark-in-action-review-538348.shtml</link></item>
+<item><title>WARNO - Tropic Storm DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/warno-tropic-storm-dlc-yay-or-nay-pc-538347.shtml</link></item>
+<item><title>Anomalith Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/anomalith-review-538346.shtml</link></item>
+<item><title>Hearts of Iron IV: To the Bitter End DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/hearts-of-iron-iv-to-the-bitter-end-dlc-yay-or-nay-pc-538345.shtml</link></item>
+<item><title>Ranger’s Path: National Park Simulator Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/ranger-s-path-national-park-simulator-review-538344.shtml</link></item>
+<item><title>Crusader Kings III: Silk &amp; Silver DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/crusader-kings-iii-silk-silver-dlc-yay-or-nay-pc-538343.shtml</link></item>
+<item><title>Warhammer Survivors Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/warhammer-survivors-review-538342.shtml</link></item>
+<item><title>The Division 2 - Echoes of Central Park DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/the-division-2-echoes-of-central-park-dlc-yay-or-nay-pc-538341.shtml</link></item>
+<item><title>Grand Theft Auto VI Review (PS5) - Softpedia</title><link>https://www.softpedia.com/reviews/games/playstation-5/grand-theft-auto-vi-review-538340.shtml</link></item>
+<item><title>Annihilated Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/annihiliated-review-538339.shtml</link></item>
+<item><title>Dominus Gladiatus Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/dominus-gladiatus-review-538338.shtml</link></item>
+<item><title>Terrible Lizards Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/terrible-lizards-review-538337.shtml</link></item>
+<item><title>Golf 5 MAX Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/golf-5-max-review-538336.shtml</link></item>
+<item><title>9 Kings Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/9-kings-review-538335.shtml</link></item>
+<item><title>MARVEL Cosmic Invasion - The Siege of Castle Doom DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/marvel-cosmic-invasion-the-siege-of-castle-doom-dlc-yay-or-nay-pc-538334.shtml</link></item>
+<item><title>Football Manager 27 Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/football-manager-27-review-538333.shtml</link></item>
+<item><title>Ashes of the Singularity II Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/ashes-of-the-singularity-ii-review-538332.shtml</link></item>
+<item><title>Mycopunk Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/mycopunk-review-538331.shtml</link></item>
+<item><title>Remothered: Red Nun&amp;#39;s Legacy Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/remothered-red-nun-039-s-legacy-review-538330.shtml</link></item>
+<item><title>Victoria 3: State and Revolution DLC – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/victoria-3-state-and-revolution-dlc-yay-or-nay-pc-538329.shtml</link></item>
+<item><title>AstroScaper Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/astroscaper-review-538328.shtml</link></item>
+<item><title>Crimson Desert Enhanced: Charting the Unknown Expansion – Yay or Nay (PC) - Softpedia</title><link>https://news.softpedia.com/news/crimson-desert-enhanced-charting-the-unknown-expansion-yay-or-nay-pc-538327.shtml</link></item>
+<item><title>Outcast Tales Review (PC) - Softpedia</title><link>https://www.softpedia.com/reviews/games/pc/outcast-tales-review-538326.shtml</link></item>
+<item><title>I found 37 Black Friday tech deals still going strong, with deals from Apple, Sony, and Nintendo - Mashable</title><link>https://mashable.com/tech/black-friday-best-tech-live-deals-2026</link></item>
+<item><title>We found the 157 best Black Friday deals: Save up to 50% on popular new products - Mashable</title><link>https://mashable.com/tech/black-friday-best-live-deals-2026</link></item>
+<item><title>The best Black Friday iPad deals that are worth shopping: Our top picks include the Mini, Air, and Pro - Mashable</title><link>https://mashable.com/tech/black-friday-best-ipad-live-deals-2026</link></item>
+<item><title>Best Black Friday iPhone deals: How to get an iPhone 18 Pro or iPhone Duo for free - Mashable</title><link>https://mashable.com/tech/black-friday-best-iphone-live-deals-2026</link></item>
+<item><title>Black Friday 2026 live: Best deals, store hours, freebies, and real-time updates - Mashable</title><link>https://mashable.com/tech/black-friday-live-deal-updates-2026</link></item>
+<item><title>NYT Connections hints today: Clues, answers for November 28, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hint-answer-today-november-28-2026</link></item>
+<item><title>Black Friday streaming deals 2026: The best deals still live and what to expect - Mashable</title><link>https://mashable.com/entertainment/black-friday-best-streaming-live-deals-2026</link></item>
+<item><title>Macy’s Thanksgiving Parade start time Saturday, streaming options - Mashable</title><link>https://mashable.com/tech/macys-thanksgiving-parade-start-time-livestream-saturday</link></item>
+<item><title>NYT Connections hints today: Clues, answers for November 27, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hint-answer-today-november-27-2026</link></item>
+<item><title>Zelda Switch 2 restock: Live restock updates at Amazon, Walmart, Target, and Best Buy (Nov. 28) - Mashable</title><link>https://mashable.com/tech/zelda-switch-2-retailer-restock-tracker-live-now-where-to-buy</link></item>
+<item><title>Zelda Switch 2 restock: Live restock updates at Walmart, Target, and Best Buy (Nov. 28) - Mashable</title><link>https://mashable.com/tech/zelda-switch-2-retailers-restock-tracker-live-where-to-buy</link></item>
+<item><title>21 classic Black Friday deals that are live now - Mashable</title><link>https://mashable.com/tech/best-classic-black-friday-deals-2026</link></item>
+<item><title>The new iPad Mini OLED is a lot easier to recommend at its Black Friday price - Mashable</title><link>https://mashable.com/tech/black-friday-deal-2026-ipad-mini-oled</link></item>
+<item><title>Jess McKenna and Zach Reino on &amp;#39;MP3,&amp;#39; emo bands, and Dropout’s Cinematic Universe - Mashable</title><link>https://mashable.com/entertainment/mp3-dropout-jess-mckenna-zach-reino</link></item>
+<item><title>Hurdle hints and answers for November 28, 2026 - Mashable</title><link>https://mashable.com/entertainment/hurdle-hints-answers-november-28-2026</link></item>
+<item><title>Yellowjackets&amp;#39; Season 4 soundtrack: Every needle drop you need to know - Mashable</title><link>https://mashable.com/entertainment/yellowjackets-season-4-soundtrack-playlist</link></item>
+<item><title>&amp;#39;Yellowjackets&amp;#39; Season 4: What clues are hiding in the opening credits? - Mashable</title><link>https://mashable.com/entertainment/yellowjacket-season-4-opening-credits</link></item>
+<item><title>IShowSpeed says he&amp;#39;s going to livestream from space - Mashable</title><link>https://mashable.com/life/ishowspeed-says-he-will-livestream-from-space</link></item>
+<item><title>The &amp;#39;Chicken Shop Date&amp;#39; final episode is a tear-worthy therapy session with Esther Perel - Mashable</title><link>https://mashable.com/life/chicken-shop-date-final-episode-esther-perel-amelia-dimoldenberg</link></item>
+<item><title>The &amp;#39;H3 Podcast&amp;#39; is over - Mashable</title><link>https://mashable.com/life/the-h3-podcast-has-officially-come-to-an-end</link></item>
+<item><title>The best gifts for people who love to travel - Mashable</title><link>https://mashable.com/gifts/best-gifts-for-travelers</link></item>
+<item><title>The 75 best stocking stuffers of 2026: Small gift ideas to delight everyone you know - Mashable</title><link>https://mashable.com/life/75-best-stocking-stuffers-2026</link></item>
+<item><title>NYT Connections hints today: Meanings for each word for Nov. 28, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hints-meanings-november-28-2026</link></item>
+<item><title>Wordle today: Answer, hints for November 28, 2026 - Mashable</title><link>https://mashable.com/entertainment/wordle-today-answer-november-28-2026</link></item>
+<item><title>NYT Strands hints, answers for November 28, 2026 - Mashable</title><link>https://mashable.com/entertainment/strands-nyt-hint-november-28-2026</link></item>
+<item><title>Druski&amp;#39;s &amp;#39;Hot Ones&amp;#39; is a glasses-fogging Thanksgiving treat - Mashable</title><link>https://mashable.com/life/druski-hot-ones</link></item>
+<item><title>Marques Brownlee secretly built a new content studio and surprised fans with a first look - Mashable</title><link>https://mashable.com/life/marques-brownlee-new-studio-video-construction</link></item>
+<item><title>AMC is giving moviegoers a &amp;#39;Wrapped&amp;#39;. Here&amp;#39;s how to get yours. - Mashable</title><link>https://mashable.com/life/amc-stubs-thats-a-wrap-2026</link></item>
+<item><title>Can AI make Thanksgiving less painful? - Mashable</title><link>https://mashable.com/life/can-ai-improve-thanksgiving</link></item>
+<item><title>Tina Fey, Amy Poehler, and Seth Meyers talk their favorite Thanksgiving &amp;#39;SNL&amp;#39; sketches - Mashable</title><link>https://mashable.com/entertainment/amy-poehler-tina-fey-seth-meyers-thanksgiving</link></item>
+<item><title>Hunter Schafer&amp;#39;s &amp;#39;In Your Dreams&amp;#39; interview with Owen Thiele is a delight - Mashable</title><link>https://mashable.com/entertainment/owen-thiele-hunter-schafer</link></item>
+<item><title>Seth Meyers interviewed his kids again for Thanksgiving and it&amp;#39;s adorable chaos - Mashable</title><link>https://mashable.com/entertainment/seth-meyers-thanksgiving-kids-interview</link></item>
+<item><title>Rachel Bloom&amp;#39;s brilliant Netflix comedy special is streaming free on YouTube - Mashable</title><link>https://mashable.com/entertainment/rachel-bloom-comedy-special-youtube</link></item>
+<item><title>Home Depot Black Friday sale: Doorbusters, free tools, cheap appliances, and everything to know - Mashable</title><link>https://mashable.com/life/home-depot-black-friday-sale-2026-everything-to-know</link></item>
+<item><title>Kohl&amp;#39;s is giving away free Kohl&amp;#39;s Cash and Sephora coupons for Black Friday — how to claim this weekend - Mashable</title><link>https://mashable.com/life/kohls-free-cash-sephora-coupon-black-friday-2026</link></item>
+<item><title>Michaels is giving away Countdown to Craftsmas advent calendars for free on Black Friday: How to claim $10,000 grand prize - Mashable</title><link>https://mashable.com/life/michaels-countdown-to-craftsmas-advent-calendar-black-friday</link></item>
+<item><title>Home Depot Black Friday sale: Doorbusters, free tools, appliances on sale, and everything to know - Mashable</title><link>https://mashable.com/life/the-home-depot-black-friday-sale-2026-everything-to-know</link></item>
+<item><title>Apple Watch Series 12 review: Same design, better health tracking, and more listening in - Mashable</title><link>https://mashable.com/tech/apple-watch-series-12-review</link></item>
+<item><title>The Boox Picco made me love tiny e-readers - Mashable</title><link>https://mashable.com/tech/boox-picco-tiny-e-reader-review</link></item>
+<item><title>Review: The 2nd gen Bose Ultra Open earbuds are even better than the originals - Mashable</title><link>https://mashable.com/tech/bose-ultra-open-2nd-generation-review</link></item>
+<item><title>Subtle design changes make the 2026 Kindle Amazon&amp;#39;s best budget-friendly e-reader - Mashable</title><link>https://mashable.com/tech/amazon-kindle-e-reader-2026-review</link></item>
+<item><title>We tested the 8 best tablets of 2026: Compare iPad, Samsung, Lenovo, and more - Mashable</title><link>https://mashable.com/tech/best-tablets-2026-tested-apple-amazon-alexa-samsung-lenovo</link></item>
+<item><title>The best wireless earbuds we&amp;#39;ve ever tested (and continue to love) - Mashable</title><link>https://mashable.com/roundup/best-wireless-earbuds-expert-approved-2026</link></item>
+<item><title>New York is banning AI chatbot toys for kids. Here&amp;#39;s what the law covers. - Mashable</title><link>https://mashable.com/tech/new-york-ai-toy-ban</link></item>
+<item><title>Study: Meta settlement needs YouTube, TikTok to succeed - Mashable</title><link>https://mashable.com/tech/meta-settlement-restrictions-tiktok-youtube</link></item>
+<item><title>Child advocacy groups ask Amazon, eBay to stop selling AI toys - Mashable</title><link>https://mashable.com/tech/ai-toys-amazon-ebay-open-letter</link></item>
+<item><title>Google declined to take down Russell Brand&amp;#39;s &amp;#39;not guilty&amp;#39; prison message. Now it&amp;#39;s investigating. - Mashable</title><link>https://mashable.com/tech/youtube-google-russell-brand-prison-video</link></item>
+<item><title>Moon phase today: What the Moon will look like on November 28, 2026 - Mashable</title><link>https://mashable.com/science/moon-phase-today-nov-28-2026</link></item>
+<item><title>Moon phase today: What the Moon will look like on November 27, 2026 - Mashable</title><link>https://mashable.com/science/moon-phase-today-nov-27-2026</link></item>
+<item><title>Moon phase today: What the Moon will look like on November 26, 2026 - Mashable</title><link>https://mashable.com/science/moon-phase-today-nov-26-2026</link></item>
+<item><title>Centuries-old dust hints at a dying star&amp;#39;s last-minute chaos - Mashable</title><link>https://mashable.com/science/james-webb-space-telescope-cassiopeia-a-stardust</link></item>
+<item><title>The Magic: The Gathering Marvel Super Heroes Jumpstart Booster Box has never been cheaper: Save $15 on Black Friday - Mashable</title><link>https://mashable.com/life/nov-28-mtg-marvel-super-heroes-jumpstart-booster-box-black-friday-deal</link></item>
+<item><title>The rare Pokémon TCG Ascended Heroes Elite Trainer Box is at a record-low Black Friday price — save $75 - Mashable</title><link>https://mashable.com/life/nov-28-pokemon-tcg-ascended-heroes-elite-trainer-box-black-friday-deal</link></item>
+<item><title>The Apple Watch SE 3 is only $179 in Amazon&amp;#39;s Black Friday sale — save $70 this weekend - Mashable</title><link>https://mashable.com/tech/nov-28-apple-watch-se-3-black-friday-deal</link></item>
+<item><title>Save $100 on the Apple Watch Series 12 for Black Friday 2026, a record-low deal - Mashable</title><link>https://mashable.com/tech/black-friday-2026-apple-watch-series-12-deal</link></item>
+<item><title>What&amp;#39;s new to streaming this week? (Nov. 27, 2026) - Mashable</title><link>https://mashable.com/entertainment/new-to-streaming-nov-27</link></item>
+<item><title>Netflix&amp;#39;s best Christmas movies now streaming - Mashable</title><link>https://mashable.com/entertainment/best-christmas-movies-netflix-holiday</link></item>
+<item><title>What&amp;#39;s new to streaming this week? (Nov. 20, 2026) - Mashable</title><link>https://mashable.com/entertainment/new-to-streaming-november-20-2026</link></item>
+<item><title>The ultimate Christmas movie streaming list - Mashable</title><link>https://mashable.com/entertainment/best-christmas-movies-list</link></item>
+<item><title>Molly Ringwald, &amp;#39;Yellowjackets,&amp;#39; and a major change for Van - Mashable</title><link>https://mashable.com/entertainment/yellowjackets-van-mom-molly-ringwald</link></item>
+<item><title>Scam Roblox cheat codes are injecting malware into computers, reports reveal - Mashable</title><link>https://mashable.com/tech/scam-roblox-cheat-codes-injecting-malware-into-computers</link></item>
+<item><title>Are Amazon&amp;#39;s Cyber Monday deals better than Black Friday? Our shopping experts answer. - Mashable</title><link>https://mashable.com/tech/black-friday-vs-cyber-monday-which-is-better-amazon</link></item>
+<item><title>Druski on &amp;#39;Hot Ones&amp;#39;, Ariana Grande on &amp;#39;Las Culturistas&amp;#39;: 5 podcasts the internet loved this week (Nov. 27) - Mashable</title><link>https://mashable.com/entertainment/best-podcasts-druski-hot-ones-las-culturistas-ariana-grande-moments-nov</link></item>
+<item><title>Everything you need to know about Amazon&amp;#39;s Black Friday 2026 sale: Best deals, Cyber Monday price comparison, daily drops - Mashable</title><link>https://mashable.com/tech/amazon-black-friday-2026-everything-to-know-dates-best-deals-tbc</link></item>
+<item><title>Everything to know about Best Buy&amp;#39;s Black Friday sale: Best deals, doorbusters, store hours, ad highlights - Mashable</title><link>https://mashable.com/tech/best-buy-black-friday-2026-everything-to-know-best-deals-ad-highlights</link></item>
+<item><title>Everything you need to know about Walmart&amp;#39;s Black Friday 2026 sale: Store hours, best deals, ad highlights - Mashable</title><link>https://mashable.com/tech/walmart-black-friday-2026-everything-to-know-best-deals-ad-highlights</link></item>
+<item><title>Kohl&amp;#39;s is giving away free Kohl&amp;#39;s Cash and Sephora coupons on Black Friday — how to claim - Mashable</title><link>https://mashable.com/life/kohls-free-cash-sephora-coupons-black-friday-2026</link></item>
+<item><title>Wordle today: Answer, hints for November 27, 2026 - Mashable</title><link>https://mashable.com/entertainment/wordle-today-answer-november-27-2026</link></item>
+<item><title>NYT Connections hints today: Meanings for each word for Nov. 27, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hints-meanings-november-27-2026</link></item>
+<item><title>Denuvo Fails to Unmask Game Cracker ‘voices38’, Eyes Private Tracker and Crypto - TorrentFreak</title><link>https://torrentfreak.com/denuvo-fails-to-unmask-game-cracker-voices38-eyes-private-tracker-and-crypto/</link></item>
+<item><title>避开经典复排：为何选择这部非典型剧作回望谢克纳？ - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34553464</link></item>
+<item><title>马上评｜中国汽车行业到底需要什么样的“快” - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34582821</link></item>
+<item><title>宠物为什么需要回应玩家？——论《洛克王国：世界》中的“回应性在场” - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34556448</link></item>
+<item><title>专访阎崇年：明代为什么会有北京、南京两京制？ - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34581898</link></item>
+<item><title>撒马尔罕，一场丝路上的邂逅 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34547824</link></item>
+<item><title>民国上海吃喝指南｜五芳斋和中式糕团点心铺 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_33708753</link></item>
+<item><title>当知识唾手可得，真实的生命更值得记录——评《家传写作指南：从整理家史、认识自己到文本营造》 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34580798</link></item>
+<item><title>康子兴｜一声叹息：二十世纪英国史中的不列颠民族 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34538803</link></item>
+<item><title>第二届“历史与哲学论坛”推选2025-2026中国人文社会科学十大热点议题 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34580194</link></item>
+<item><title>展览｜伦勃朗笔下，游荡在街头的异乡人 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34559475</link></item>
+<item><title>Live: Black Friday Is Here. Shop Our Favorite Deals and Save Up to 60% on TVs, MacBooks, Headphones and More - CNET</title><link>https://www.cnet.com/news-live/black-friday-deals-live-blog-2026-11-27/</link></item>
+<item><title>Just in Time for Black Friday Sales, We’ve Gathered the Best Gifts of the Year in One Place - CNET</title><link>https://www.cnet.com/tech/gifts-of-the-year-2026/</link></item>
+<item><title>Grab the 203 Best Black Friday Deals of 2026 Across Laptops, TVs, Headphones and More Before Cyber Monday - CNET</title><link>https://www.cnet.com/deals/best-black-friday-deals-2026/</link></item>
+<item><title>4 Security Devices I Rely On for Front Porch and Delivery Protection - CNET</title><link>https://www.cnet.com/home/security/devices-i-rely-on-for-porch-security/</link></item>
+<item><title>Black Friday Has CNET Readers Grabbing iPhones, iPads, 3D Printers and Pokemon Cards Galore - CNET</title><link>https://www.cnet.com/news-live/cnet-readers-top-picks-black-friday/</link></item>
+<item><title>Bag a Free $15 Amazon Credit When You Spend $100 on Apple Gift Cards in Amazon’s Black Friday Sale - CNET</title><link>https://www.cnet.com/deals/apple-gift-card-black-friday-deal/</link></item>
+<item><title>Black Friday Streaming Deals Are Live: Save Up to 83% on HBO Max, Hulu, Peacock and More Subscriptions - CNET</title><link>https://www.cnet.com/news-live/live-black-friday-streaming-deals-2026/</link></item>
+<item><title>Black Friday iPhone Deals Are Still Live. Get Up to $1,200 Off iPhone Duo and 18 Pro Max - CNET</title><link>https://www.cnet.com/deals/black-friday-iphone-deals-2026/</link></item>
+<item><title>Save $100 on an Oura Ring 5 and Conquer Your Health Goals This Black Friday - CNET</title><link>https://www.cnet.com/health/fitness/oura-ring-5-black-friday-deal/</link></item>
+<item><title>If You’re Looking for Festive Holiday Movies and Specials, Check Peacock This December - CNET</title><link>https://www.cnet.com/culture/entertainment/if-youre-looking-for-festive-holiday-movies-and-specials-check-peacock-this-december/</link></item>
+<item><title>Apple Brings Its iPhone Broadcasting to Formula 1 at the Las Vegas Grand Prix - CNET</title><link>https://www.cnet.com/tech/apple-iphone-broadcasting-f1-las-vegas/</link></item>
+<item><title>This Portable Spot Cleaner From Bissell Is an Affordable Alternative to the Shark StainForce on Black Friday - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/shark-stainforce-bissell-little-green-black-friday-deals/</link></item>
+<item><title>Best Robot Vacuums: Our Newest Winner Is Made in the USA - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/best-robot-vacuums/</link></item>
+<item><title>Black Friday Porch Pirates Don’t Care About Your Doorbell Camera. Follow This Expert Plan Now - CNET</title><link>https://www.cnet.com/home/security/package-theft-advice/</link></item>
+<item><title>The Nex Playground’s $209 Black Friday Price Is Still Live Ahead of Cyber Monday - CNET</title><link>https://www.cnet.com/tech/gaming/nex-playground-game-system-deal/</link></item>
+<item><title>Samsung’s Previous-Gen Galaxy Watch 8 Is a Cyber Monday Bargain at Just $199 - CNET</title><link>https://www.cnet.com/tech/mobile/samsung-galaxy-watch-8-cyber-monday-deal/</link></item>
+<item><title>Vitamix’s First Portable Blender Is Pretty Nifty, With One Caveat - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/vitamix-first-portable-blender-pretty-nifty-one-caveat/</link></item>
+<item><title>Start Shopping Our 137 Best Amazon Cyber Monday Deals Across Headphones, TV and More Now - CNET</title><link>https://www.cnet.com/deals/amazon-black-friday-cyber-monday-deals-2026/</link></item>
+<item><title>These 65+ Epic Black Friday Lego Deals Won’t Stick Around for Long - CNET</title><link>https://www.cnet.com/deals/black-friday-lego-holiday-ad-deals-2026/</link></item>
+<item><title>The Clock Is Ticking on Best Buy’s Black Friday Deals. Shop a 50-Inch TV for $200 and Much More - CNET</title><link>https://www.cnet.com/deals/best-black-friday-best-buy-deals-2026/</link></item>
+<item><title>Pokemon TCG Drops to $50: Shop the Best Black Friday Pokemon Card and Toy Deals - CNET</title><link>https://www.cnet.com/deals/best-black-friday-pokemon-tcg-deals-2026/</link></item>
+<item><title>A 43-Inch TV for $89 and 35% Off an Alienware Gaming Laptop? These 75+ Walmart Black Friday Deals Are Still Here - CNET</title><link>https://www.cnet.com/deals/walmart-black-friday-deals-2026/</link></item>
+<item><title>The Best Smart Holiday Lights of 2026: Tested Indoors and Outside - CNET</title><link>https://www.cnet.com/home/smart-home/the-best-smart-string-lights-for-any-holiday/</link></item>
+<item><title>Best Black Friday Phone Deals: Put a Galaxy S26, Google Pixel or iPhone in Your Pocket for Hundreds Off - CNET</title><link>https://www.cnet.com/deals/best-black-friday-phone-deals-2026/</link></item>
+<item><title>You Still Need Batteries for Your Stuff, and Black Friday Is the Time to Stock Up on All Sizes for Up to 33% Off - CNET</title><link>https://www.cnet.com/tech/you-still-need-batteries-for-your-stuff-and-black-friday-is-the-time-to-stock-up-on-all-sizes-for-up-to-33-off/</link></item>
+<item><title>Save Up to 57% on OLED TVs With Best Buy’s Black Friday Sale - CNET</title><link>https://www.cnet.com/tech/home-entertainment/best-buy-black-friday-oled-tv-deals/</link></item>
+<item><title>iPhone Duo, One Month Later: I’m Not Ready to End the Love Affair - CNET</title><link>https://www.cnet.com/tech/mobile/iphone-duo-one-month-review/</link></item>
+<item><title>Phones Cost More Than Ever. Here’s How to Make Yours Last Longer - CNET</title><link>https://www.cnet.com/tech/mobile/how-to-make-your-phone-last-years-longer-and-save-yourself-a-fortune-2/</link></item>
+<item><title>I Put Xiaomi’s 18 Pro Max Camera to the Test and I Love the Results - CNET</title><link>https://www.cnet.com/tech/mobile/i-put-xiaomis-18-pro-max-camera-to-the-test-and-love-the-results-2/</link></item>
+<item><title>Mobile Accessories - CNET</title><link>https://www.cnet.com/tech/mobile/mobile-accessories/</link></item>
+<item><title>Online Services - CNET</title><link>https://www.cnet.com/tech/services-and-software/online/online-services/</link></item>
+<item><title>Making an Emoji Is a Lot More Work Than You Realize - CNET</title><link>https://www.cnet.com/tech/services-and-software/emoji-creation-process/</link></item>
+<item><title>‘Marshals’ Season 2 Release Schedule: When to Watch New Episodes on Paramount Plus - CNET</title><link>https://www.cnet.com/tech/services-and-software/marshals-season-2-release-schedule-when-to-watch/</link></item>
+<item><title>This December, Enjoy Holiday Specials on Disney Plus Including New Drops From Bob’s Burgers, Phineas and Ferb and More - CNET</title><link>https://www.cnet.com/culture/entertainment/this-december-enjoy-holiday-specials-on-disney-plus-including-new-drops-from-bobs-burgers-phineas-and-ferb-and-more/</link></item>
+<item><title>36 of the Best Movies on Netflix You Should Stream Now - CNET</title><link>https://www.cnet.com/tech/services-and-software/best-movies-on-netflix-you-should-stream-now/</link></item>
+<item><title>‘Tracker’ Season 4 Release Schedule: When to Watch New Episodes on Paramount Plus - CNET</title><link>https://www.cnet.com/tech/services-and-software/tracker-season-4-release-schedule-when-to-watch/</link></item>
+<item><title>Galaxy Buds On Review: Finally, Some First-Rate Open Earbuds From Samsung - CNET</title><link>https://www.cnet.com/tech/mobile/galaxy-buds-on-review-finally-some-first-rate-open-earbuds-from-samsung/</link></item>
+<item><title>Our Readers Say This Is the Laptop Brand to Shop for During Black Friday Sales - CNET</title><link>https://www.cnet.com/tech/computing/peoples-picks-2026-laptops/</link></item>
+<item><title>Bambu Lab’s New P3C 3D Printer Brings Advanced Features to the Mainstream - CNET</title><link>https://www.cnet.com/tech/bambu-labs-new-p3c-3d-printer-brings-advanced-features-to-the-mainstream/</link></item>
+<item><title>Fluance’s Upgraded RT86 Could Be Turntable to Beat for $700 - CNET</title><link>https://www.cnet.com/tech/fluances-upgraded-rt86-could-be-turntable-to-beat-for-700/</link></item>
+<item><title>Samsung Odyssey G8 G80HF Monitor Review: What Happens When You Focus Too Sharply on One Spec - CNET</title><link>https://www.cnet.com/tech/computing/samsung-odyssey-g8-g80hf-monitor-review-what-too-sharp-a-focus-on-one-spec-looks-like/</link></item>
+<item><title>Charging to 100% Every Night Wears Down Your Phone’s Battery. Try This Instead - CNET</title><link>https://www.cnet.com/tech/mobile/how-to-charge-your-phone-without-destroying-the-battery-over-time/</link></item>
+<item><title>You Need to Download iOS 27.2.1 Now for These Security Fixes - CNET</title><link>https://www.cnet.com/tech/services-and-software/ios-27-2-1-bug-security-fixes/</link></item>
+<item><title>You Should Update to iOS 27.2 Now to Patch Hundreds of Bugs - CNET</title><link>https://www.cnet.com/tech/services-and-software/download-ios-27-2-patch-bugs/</link></item>
+<item><title>A Catering Chef Warns Against Making These 7 Thanksgiving Hosting Mistakes - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/7-biggest-thanksgiving-hosting-mistakes-catering-chef/</link></item>
+<item><title>Want Your Stuffing Crispy, Not Mushy? It’s Air Fryer All the Way - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/want-your-stuffing-crispy-its-air-fryer-all-the-way-heres-how-its-done/</link></item>
+<item><title>Small Appliances - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/small-appliances/</link></item>
+<item><title>I Test Air Fryers. Cuisinart’s Glass Model Is a Steal at $84 for Black Friday - CNET</title><link>https://www.cnet.com/deals/i-test-air-fryers-cuisinarts-glass-model-is-a-steal-at-84-for-black-friday/</link></item>
+<item><title>One Home Security Add-On Is Stopping Porch Pirates for Good This Year - CNET</title><link>https://www.cnet.com/home/security/how-this-home-hack-is-stopping-porch-pirates-every-time/</link></item>
+<item><title>This Bean-to-Cup Espresso Machine Is for Lazy Coffee Snobs Like Me - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/kitchenaid-kf4-espresso-machine-automatic-with-iced-coffee-review/</link></item>
+<item><title>Anthropic’s $1.5 Trillion IPO Hasn’t Eased Anxiety About AI - CNET</title><link>https://www.cnet.com/news-live/anthropic-ipo-live-blog-2026-updates/</link></item>
+<item><title>Canva Has a New Kill Switch for AI: ‘We Know AI Doesn’t Suit Every Task’ - CNET</title><link>https://www.cnet.com/tech/services-and-software/canva-design-ai-kill-switch-news-2026/</link></item>
+<item><title>Adobe Is Betting You Hate Slop, Not AI. Some Designers Feel Differently - CNET</title><link>https://www.cnet.com/tech/services-and-software/adobe-max-2026-slop-agents-ai-feature/</link></item>
+<item><title>Disney Imagineers Have Built AI-Powered ‘Star Wars’ Alien Audio-Animatronics With AWS - CNET</title><link>https://www.cnet.com/tech/services-and-software/disney-imagineer-ai-star-wars-alien-audio-animatronic-aws/</link></item>
+<item><title>I Tested Apple Intelligence on a Top New Security Camera to Find Its Limits - CNET</title><link>https://www.cnet.com/home/security/aqara-g350-apple-intelligence-review-tested-camera-to-find-the-limits/</link></item>
+<item><title>I Gave My Blood to 4 Wearables Companies and Got a Rude Awakening - CNET</title><link>https://www.cnet.com/tech/mobile/wearable-tech-blood-tests-apple-whoop-oura-ultrahuman/</link></item>
+<item><title>The Dark Web Is Hiding in Plain Sight. Chances Are It’s Got Your Data - CNET</title><link>https://www.cnet.com/tech/services-and-software/dark-web-darknet-tor-explained/</link></item>
+<item><title>EVs Are the Future, No Matter How Far America Falls Behind - CNET</title><link>https://www.cnet.com/tech/electric-vehicles-us-ev-hybrid-adoption-path-forward/</link></item>
+<item><title>Internet Routers - CNET</title><link>https://www.cnet.com/home/internet/routers/</link></item>
+<item><title>Do You Really Need a Mesh System? CNET Labs’ Data Has a Surprising Answer - CNET</title><link>https://www.cnet.com/home/internet/you-might-be-wasting-hundreds-of-dollars-on-a-mesh-wi-fi-system-our-lab-data-proves-it/</link></item>
+<item><title>T-Mobile Adds 5 Gig Plan to Its Fiber Home Internet Lineup - CNET</title><link>https://www.cnet.com/home/internet/t-mobile-5-gig-plan-fiber-home-internet-90/</link></item>
+<item><title>The Best ISPs in Your City, State and Region (2026) - CNET</title><link>https://www.cnet.com/home/internet/best-internet-providers-in-my-area/</link></item>
+<item><title>Today’s NYT Strands Hints, Spangram and Answers for Saturday, Nov. 28, #1,000 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-november-28-1000/</link></item>
+<item><title>Today’s NYT Connections Hints and Answers for Saturday, Nov. 28, #1266 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-november-28-1266/</link></item>
+<item><title>Today’s NYT Wordle Hints, Answer and Help for Saturday, Nov. 28, #1988 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-28-1988/</link></item>
+<item><title>Today’s NYT Strands Hints, Spangram and Answers for Friday, Nov. 27, #999 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-november-27-999/</link></item>
+<item><title>Today’s NYT Wordle Hints, Answer and Help for Friday, Nov. 27, #1987 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-november-27-1987/</link></item>
+<item><title>LG G5 OLED TV Review - CNET</title><link>https://www.cnet.com/tech/home-entertainment/ive-tested-over-80-tvs-and-this-lg-oled-is-the-best-one-yet/</link></item>
+<item><title>Galaxy S26 Deals - CNET</title><link>https://www.cnet.com/deals/best-samsung-s26-deals/</link></item>
+<item><title>Daily Puzzle Answers - CNET</title><link>https://www.cnet.com/daily-puzzle-answers/</link></item>
 </channel></rss>
