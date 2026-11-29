@@ -2437,6 +2437,9 @@ stablecoin
 stable door
 hair gel
 Donbass
+magnetic north
+mythogrphist
+chequebook
 
 
 `.trim().split('\n');
