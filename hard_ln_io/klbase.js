@@ -5261,3 +5261,29 @@ function switch_case_get_b(csname,csstring){
         
     return result_t;
 }
+
+function load_web_py_b(event,input_query_str,div_id='div_ime_webpy'){
+    function sub_load_web_py_b_done(is_ok){
+        if (is_ok){
+            button_generate_webpy_b(event,input_query_str,div_id);
+        }
+    }
+    
+    function sub_load_web_py_b_fn(is_ok){
+        if (is_ok){
+            if (typeof button_generate_webpy_b == 'function'){
+                sub_load_web_py_b_done(true);
+            } else {
+                var file_list=klbase_addons_import_js_b(['webpy'],[],[],[],false,false);
+                file_dom_create_b(file_list,true,'js',sub_load_web_py_b_done);
+            }
+        }
+    }
+
+    if (typeof ime_webpy_global == 'undefined'){
+        var file_list=klbase_addons_import_js_b([],[],[],[klwebphp_path_b('/data/ime_webpy_data.js')],false,false);
+        load_js_var_file_b('ime_webpy_raw_global',file_list,'',sub_load_web_py_b_fn,true,false,-1,100,sub_load_web_py_b_fn);
+    } else {
+        sub_load_web_py_b_fn(true);
+    }
+}

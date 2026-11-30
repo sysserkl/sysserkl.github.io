@@ -2440,6 +2440,18 @@ Donbass
 magnetic north
 mythogrphist
 chequebook
-
+indianisation
+micronutrient
+milkshake
+psychotherapy
+ribbonfish
+self-education
+they'll
+unarguable
+Wallace
+lock screen
+Lugansk
+Luhans'k
+Donets'k
 
 `.trim().split('\n');

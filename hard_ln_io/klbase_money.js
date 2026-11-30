@@ -308,7 +308,7 @@ function editor_money_b(){
     }
 	var odiv=document.getElementById('div_editor');
 	if (odiv){
-        odiv.innerHTML=bljg.join('');
+        odiv.innerHTML=bljg.join('')+'<span class="aclick span_ime" onclick="load_web_py_b(event,\'#textarea_content\');">ime</span>';
     }
 }
 
