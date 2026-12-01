@@ -2438,9 +2438,9 @@ stable door
 hair gel
 Donbass
 magnetic north
-mythogrphist
+mythographist
 chequebook
-indianisation
+Indianisation
 micronutrient
 milkshake
 psychotherapy
@@ -2455,7 +2455,7 @@ Luhans'k
 Donets'k
 privatization
 public library
-reconceputalisation
+reconceptualisation
 reinvent the wheel
 respectfully
 Rheims
@@ -2463,5 +2463,16 @@ seminarist
 volcanic rock
 non-parent
 sight-seeing
+freedwoman
+desalinize
+hyperactivity
+internationalisation
+Kruger
+underpopulated
+weedkiller
+Alfie
+coparent
+sight-seer
+sightsaw
 
 `.trim().split('\n');

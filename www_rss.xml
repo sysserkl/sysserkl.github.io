@@ -8,69 +8,193 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Tue, 01 Dec 2026 08:27:46 +0800</lastBuildDate>
-<item><title>Smalltalk on macOS and Linux - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/smalltalk-on-macos-and-linux/</link></item>
-<item><title>Writing a paper is no longer a sign of hard work - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/writing-a-paper-is-no-longer-a-sign-of-hard-work/</link></item>
-<item><title>UNIX V6 on DCJ11, DEC’s single-chip version… - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/unix-v6-on-dcj11-decs-single-chip-version-of-the-pdp-11-processor/</link></item>
-<item><title>Adafruit Holiday Shipping Deadlines 2026 - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/25/adafruit-holiday-shipping-deadlines-2026/</link></item>
-<item><title>There are now 700 CircuitPython compatible… - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/24/there-are-now-700-circuitpython-compatible-microcontroller-boards-circuitpython-python-adafruit/</link></item>
-<item><title>Shipping Alert: Thanksgiving 2026, Adafruit Closed… - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/23/shipping-alert-thanksgiving-2026-adafruit-closed-on-thursday-november-26/</link></item>
-<item><title>academic publishing - Adafruit Industries</title><link>https://blog.adafruit.com/tag/academic-publishing/</link></item>
-<item><title>Daniel Lemire - Adafruit Industries</title><link>https://blog.adafruit.com/tag/daniel-lemire/</link></item>
-<item><title>Alpenglow bathes Himalayas in gold - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/alpenglow-bathes-himalayas-in-gold/</link></item>
-<item><title>iPhone 17 Pro Max - Adafruit Industries</title><link>https://blog.adafruit.com/tag/iphone-17-pro-max/</link></item>
-<item><title>Happy 54th birthday, PONG! - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/happy-54th-birthday-pong/</link></item>
-<item><title>OpenScreens: a remote desktop for Mac, iPhone and iPad - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/openscreens-a-remote-desktop-for-mac-iphone-and-ipad-free-and-open-source-controls-macs-with-apples-high-performance-screen-sharing-and-linux-windows-and-raspberry-pi-over-vnc/</link></item>
-<item><title>OpenScreens - Adafruit Industries</title><link>https://blog.adafruit.com/tag/openscreens/</link></item>
-<item><title>Fieldwatch, an Android app that shows what might be watching you - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/fieldwatch-an-android-app-that-shows-what-might-be-watching-you/</link></item>
-<item><title>Flock cameras - Adafruit Industries</title><link>https://blog.adafruit.com/tag/flock-cameras/</link></item>
-<item><title>A railroad on a credit card-sized circuit board - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/a-railroad-on-a-credit-card-sized-circuit-board/</link></item>
-<item><title>Kickstarter - Adafruit Industries</title><link>https://blog.adafruit.com/tag/kickstarter/</link></item>
-<item><title>model railroad - Adafruit Industries</title><link>https://blog.adafruit.com/tag/model-railroad/</link></item>
-<item><title>Pods, AirPods on Linux - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/pods-airpods-on-linux/</link></item>
-<item><title>superwhisper - Adafruit Industries</title><link>https://blog.adafruit.com/tag/superwhisper/</link></item>
-<item><title>Doom 3 for AmigaOS 3 - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/doom-3-for-amigaos-3/</link></item>
-<item><title>Amateur astronomers and AI spot a potential dwarf planet - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/</link></item>
-<item><title>dwarf planet - Adafruit Industries</title><link>https://blog.adafruit.com/tag/dwarf-planet/</link></item>
-<item><title>Vera C. Rubin Observatory - Adafruit Industries</title><link>https://blog.adafruit.com/tag/vera-c-rubin-observatory/</link></item>
-<item><title>Adafruit publishes the ultimate Cyber Monday guide to deals from electronics companies that are not Adafruit #ADADEALS - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/adafruit-publishes-the-ultimate-cyber-monday-guide-to-deals-from-electronics-companies-that-are-not-adafruit-adadeals/</link></item>
-<item><title>black friday - Adafruit Industries</title><link>https://blog.adafruit.com/tag/black-friday/</link></item>
-<item><title>Cyber Monday - Adafruit Industries</title><link>https://blog.adafruit.com/tag/cyber-monday/</link></item>
-<item><title>The best GPUs of 2026: don’t buy a GPU - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/the-best-gpus-of-2026-dont-buy-a-gpu/</link></item>
-<item><title>graphics cards - Adafruit Industries</title><link>https://blog.adafruit.com/tag/graphics-cards/</link></item>
-<item><title>Melexis MLX81132: a multipixel MeLiBu LED driver for animated lighting - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/melexis-mlx81132-a-multipixel-melibu-led-driver-for-animated-lighting/</link></item>
-<item><title>A KiCad plugin that imports LCSC and JLCPCB parts into a project - Adafruit Industries</title><link>https://blog.adafruit.com/2026/11/30/a-kicad-plugin-that-imports-lcsc-and-jlcpcb-parts-into-a-project/</link></item>
-<item><title>Linux Kernel 7.4 RC5 Arrives: Large Candidate, Code Cleanups, and LLM Error-Path Fixes - OSTechNix</title><link>https://ostechnix.com/linux-kernel-7-4-rc5-released/</link></item>
-<item><title>Website Security - OSTechNix</title><link>https://ostechnix.com/category/security/website-security/</link></item>
-<item><title>How to Stop Spam Form Submissions Using Effective Bot Protection Techniques - OSTechNix</title><link>https://ostechnix.com/stop-spam-form-submissions-using-effective-bot-protection-techniques/</link></item>
-<item><title>How to Configure Cloudflare DNS over TLS on Debian 13 Linux - OSTechNix</title><link>https://ostechnix.com/configure-cloudflare-dns-over-tls-debian-linux/</link></item>
-<item><title>How to Troubleshoot Internet Connectivity Issues on Linux - OSTechNix</title><link>https://ostechnix.com/linux-internet-connectivity-issues-troubleshooting/</link></item>
-<item><title>Why I Use Tmux and GNU Screen Locally, Even Though My Terminal Emulator Has Tabs and Splits - OSTechNix</title><link>https://ostechnix.com/why-use-tmux-screen-locally-linux/</link></item>
-<item><title>Good-bye to Sea Thai, a Relic From a Different Williamsburg - Grub Street</title><link>https://www.grubstreet.com/article/sea-thai-williamsburg-closes.html</link></item>
-<item><title>Jersey’s Most Famous ‘Cinnies’ Are Finally Coming to New York - Grub Street</title><link>https://www.grubstreet.com/article/the-hive-cinnamon-buns-nyc.html</link></item>
-<item><title>Max Wolf Friedlich Has ‘Boy Kibble’ for Lunch - Grub Street</title><link>https://www.grubstreet.com/article/playwright-max-wolf-friedlich-grub-street-diet.html</link></item>
-<item><title>A Different Kind of Food Line Keeps Growing - Grub Street</title><link>https://www.grubstreet.com/article/food-pantry-demand-keeps-growing-in-nyc.html</link></item>
-<item><title>Bạn Bè Is Almost Ready to Reopen in Brooklyn - Grub Street</title><link>https://www.grubstreet.com/article/ban-be-vietnamese-bakery-brooklyn-opening.html</link></item>
-<item><title>Pusha T’s Favorite Burger Is in Paris - Grub Street</title><link>https://www.grubstreet.com/article/pusha-t-grub-street-diet.html</link></item>
-<item><title>Straker’s Is the Most Annoying Restaurant in New York - Grub Street</title><link>https://www.grubstreet.com/article/strakers-nyc-restaurant-review.html</link></item>
-<item><title>Why Are People Acting So Weird in Restaurants? - Grub Street</title><link>https://www.grubstreet.com/article/restaurant-customer-behavior-apps-and-ai.html</link></item>
-<item><title>Signal 将阻止 AI 助手通过屏幕读取消息 - Solidot</title><link>https://www.solidot.org/story?sid=86033</link></item>
-<item><title>罕见基因突变对身高影响最多高达 17 厘米 - Solidot</title><link>https://www.solidot.org/story?sid=86032</link></item>
-<item><title>加纳金融系统在遭网络攻击后限制取款 - Solidot</title><link>https://www.solidot.org/story?sid=86031</link></item>
-<item><title>新百伦日本逾 370 万客户信息泄露 - Solidot</title><link>https://www.solidot.org/story?sid=86030</link></item>
-<item><title>韩国交易所上市信息公示系统被入侵 - Solidot</title><link>https://www.solidot.org/story?sid=86029</link></item>
-<item><title>微软将弃用其 Telnet 应用 - Solidot</title><link>https://www.solidot.org/story?sid=86028</link></item>
-<item><title>RuneScape 用户密码泄露 - Solidot</title><link>https://www.solidot.org/story?sid=86027</link></item>
-<item><title>全世界 20 年内净减少 1.77 亿公顷天然林 - Solidot</title><link>https://www.solidot.org/story?sid=86026</link></item>
-<item><title>B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队 - Solidot</title><link>https://www.solidot.org/story?sid=86025</link></item>
-<item><title>Google 因违规暂停比利时的数据中心项目建设 - Solidot</title><link>https://www.solidot.org/story?sid=86024</link></item>
-<item><title>Sliding Tiles, a Sticky Note in the Wind and a Clock Full of Shapes: Building Loopsii - Codrops</title><link>https://tympanus.net/codrops/2026/11/28/loopsii/</link></item>
-<item><title>Build Like an Agency, Think as an Individual: Introducing Neue Academy - Codrops</title><link>https://tympanus.net/codrops/2026/11/27/neue-academy/</link></item>
-<item><title>A Year, One Sphere, Many Shapes: Houmahani Kane’s Portfolio - Codrops</title><link>https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/</link></item>
-<item><title>Brice Deguigne ’26: A Three.js and WebGPU 3D Portfolio Built Like a Simulation - Codrops</title><link>https://tympanus.net/codrops/2026/11/25/brice-deguigne-3d-portfolio/</link></item>
-<item><title>Brice Deguigne - Codrops</title><link>https://tympanus.net/codrops/author/bricedeguigne/</link></item>
-<item><title>From Three Directions to Shipped Code: Designing with Agents in Paper - Codrops</title><link>https://tympanus.net/codrops/2026/11/24/designing-agents-paper/</link></item>
-<item><title>Black Friday 2026: 10 Deals for Web Designers and Front-End Developers - Codrops</title><link>https://tympanus.net/codrops/2026/11/23/black-friday-deals-web-designers-2026/</link></item>
-<item><title>Further Together: Inside Propagande - Codrops</title><link>https://tympanus.net/codrops/2026/11/20/further-together-inside-propagande/</link></item>
-<item><title>Cookie Policy - Codrops</title><link>https://tympanus.net/codrops/cookie-policy/</link></item>
+<lastBuildDate>Wed, 02 Dec 2026 07:51:33 +0800</lastBuildDate>
+<item><title>The Roots of Modern Liberty - Law &amp; Liberty</title><link>https://lawliberty.org/podcast/the-roots-of-modern-liberty/</link></item>
+<item><title>Takin’ Care of Business - Law &amp; Liberty</title><link>https://lawliberty.org/takin-care-of-business/</link></item>
+<item><title>The Conservatism of Memory - Law &amp; Liberty</title><link>https://lawliberty.org/the-conservatism-of-memory/</link></item>
+<item><title>Ike’s Critics from the Right - Law &amp; Liberty</title><link>https://lawliberty.org/ikes-critics-from-the-right/</link></item>
+<item><title>FAA Links &amp;#39;Bad&amp;#39; Router Installation, Faulty Cable to Nationwide Flight Halt Last Month - Slashdot</title><link>https://slashdot.org/story/26/12/01/2247234/faa-links-bad-router-installation-faulty-cable-to-nationwide-flight-halt-last-month</link></item>
+<item><title>Xerox Printers&amp;#39; QR Codes Send UK Users To Chinese Adult Sites - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/01/2149200/xerox-printers-qr-codes-send-uk-users-to-chinese-adult-sites</link></item>
+<item><title>&amp;#39;We Are Living In a Golden Era of Stupid Tech Advertisements&amp;#39; - Slashdot</title><link>https://tech.slashdot.org/story/26/12/01/2055242/we-are-living-in-a-golden-era-of-stupid-tech-advertisements</link></item>
+<item><title>Canada Joins UK, European Commission In Reporting AI-Assisted Cyberattack - Slashdot</title><link>https://news.slashdot.org/story/26/12/01/1850252/canada-joins-uk-european-commission-in-reporting-ai-assisted-cyberattack</link></item>
+<item><title>Amazon Releases Its First Open-Weight Model &amp;#39;Ergo&amp;#39; - Slashdot</title><link>https://slashdot.org/story/26/12/01/1839240/amazon-releases-its-first-open-weight-model-ergo</link></item>
+<item><title>Nvidia RTX Spark Laptops Can Now Run Ubuntu Linux Natively - Slashdot</title><link>https://news.slashdot.org/story/26/12/01/181224/nvidia-rtx-spark-laptops-can-now-run-ubuntu-linux-natively</link></item>
+<item><title>Samsung Heavy Aims For World&amp;#39;s First Large Floating Data Center - Slashdot</title><link>https://news.slashdot.org/story/26/12/01/169229/samsung-heavy-aims-for-worlds-first-large-floating-data-center</link></item>
+<item><title>Jensen Huang Tells Lawmakers He Doesn&amp;#39;t Believe He Gave Sensitive Info To Alleged China Spy - Slashdot</title><link>https://yro.slashdot.org/story/26/12/01/1559203/jensen-huang-tells-lawmakers-he-doesnt-believe-he-gave-sensitive-info-to-alleged-china-spy</link></item>
+<item><title>Perplexity Hit With Class Action Lawsuit Over Comet Browser&amp;#39;s Privacy Lapse - Slashdot</title><link>https://yro.slashdot.org/story/26/12/01/0657240/perplexity-hit-with-class-action-lawsuit-over-comet-browsers-privacy-lapse</link></item>
+<item><title>US Forest Service Publishes Supposed Sightings of Bigfoot over 62 Years - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/01/0220220/us-forest-service-publishes-supposed-sightings-of-bigfoot-over-62-years</link></item>
+<item><title>Anthropic&amp;#39;s AI Finds Crack In Quantum-Proof Encryption Standards - Slashdot</title><link>https://it.slashdot.org/story/26/12/01/024228/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards</link></item>
+<item><title>China Curbs Some Humanoid Robot Exports Over Security Concerns - Slashdot</title><link>https://hardware.slashdot.org/story/26/11/30/2240222/china-curbs-some-humanoid-robot-exports-over-security-concerns</link></item>
+<item><title>Apple&amp;#39;s Improving Siri AI Responses Through Licensing Deals With Several News Publishers - Slashdot</title><link>https://apple.slashdot.org/story/26/11/30/2050206/apples-improving-siri-ai-responses-through-licensing-deals-with-several-news-publishers</link></item>
+<item><title>Google Announces Expansion of SMS Verification To Unlock Suspended Accounts - Slashdot</title><link>https://it.slashdot.org/story/26/11/30/2042257/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts</link></item>
+<item><title>Wine 11.23 Introduces ARM64 macOS Support, Improves x86 Emulation - Slashdot</title><link>https://tech.slashdot.org/story/26/11/30/2028244/wine-1123-introduces-arm64-macos-support-improves-x86-emulation</link></item>
+<item><title>Starz’s ‘Power: Legacy’ Adds Series Regulars, Including Carmela Zumbado and Chloe Bailey - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/tv/tv-news/starzs-power-legacy-carmela-zumbado-chloe-bailey-1236766690/</link></item>
+<item><title>Warren Buffett, Former Berkshire Hathaway CEO, Dies at 96 - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/business/business-news/warren-buffett-dead-former-berkshire-hathaway-ceo-1236766688/</link></item>
+<item><title>‘Star Wars: Starfighter’ Trailer Becomes Most Viewed Lucasfilm Trailer of All Time (Exclusive) - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/movies/movie-news/star-wars-starfighter-trailer-ryan-gosling-1236766648/</link></item>
+<item><title>John Wayne’s Name Stripped From Orange County Airport in Party-Line Vote - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/news/general-news/john-wayne-name-stripped-orange-county-airport-1236766632/</link></item>
+<item><title>Mattel Unveils ‘Legally Blonde’ Elle Woods Barbie Doll, With Baby ‘Bruiser’ by Her Side - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/lifestyle/shopping/buy-mattel-legally-blonde-elle-woods-official-barbie-doll-1236766437/</link></item>
+<item><title>‘Survivor 51’ Star Maggie Nestor on Her Blindside, Frustrations and Biggest Regret - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/tv/tv-features/survivor-51-maggie-nestor-exit-interview-1236764629/</link></item>
+<item><title>‘South Park’ Returns to HBO Max, Will Stream Co-Exclusively With Paramount+ - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/tv/tv-news/south-park-hbo-max-stream-co-exclusively-paramount-1236766567/</link></item>
+<item><title>Damon Albarn Wants You to Hear the Rotten Heart of AI In His ‘Artificial’ Score - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/music/film-tv-music-news/damon-albarn-artificial-score-interview-1236766309/</link></item>
+<item><title>Ben Stiller Boards Short ‘The Music Store’ as Executive Producer (Exclusive) - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/movies/movie-news/ben-stiller-boards-short-the-music-store-1236766169/</link></item>
+<item><title>Puck Buys Tina Brown’s “Fresh Hell” Newsletter - Hollywood Reporter</title><link>https://www.hollywoodreporter.com/business/digital/tina-brown-sells-substack-newsletter-puck-1236766530/</link></item>
+<item><title>AWS Fills AI Chip Gap with Trainium3SR - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/aws-fills-ai-chip-gap-with-trainium3sr</link></item>
+<item><title>Europe’s AI Data Center Boom Has a Water Resilience Gap - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/sustainability/europe-s-ai-data-center-boom-has-a-water-resilience-gap</link></item>
+<item><title>AI Is Squeezing Data Center Power Supply, and Enterprises Are Next - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/ai-is-squeezing-data-center-power-supply-and-enterprises-are-next</link></item>
+<item><title>Freezer Hacks Should Be a Wake-Up Call for Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cybersecurity/freezer-hacks-should-be-a-wake-up-call-for-data-centers</link></item>
+<item><title>Google, Blue Origin Plan Orbital AI Compute Test - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/edge-data-centers/google-blue-origin-plan-orbital-ai-compute-test</link></item>
+<item><title>Emerging Alternatives to UPS in Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/uptime/emerging-alternatives-to-ups-in-data-centers</link></item>
+<item><title>Study Ties 403 US Data Centers to 25.7M Metric Tons of CO2 - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/sustainability/study-ties-403-us-data-centers-to-25-7m-metric-tons-of-co2</link></item>
+<item><title>Melbourne Overtakes Sydney in Australia’s Data Center Pipeline - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/melbourne-overtakes-sydney-in-australia-s-data-center-pipeline</link></item>
+<item><title>How GPUs Are Changing the Colocation vs. Private Data Center Debate - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/colocation/how-gpus-are-changing-the-colocation-vs-private-data-center-debate</link></item>
+<item><title>AI Workloads Hit by Power-Quality Issues at Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/ai-workloads-hit-by-power-quality-issues-at-data-centers</link></item>
+<item><title>Nvidia AI Surge Comes with $118 Billion in Guarantees - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/nvidia-ai-surge-comes-with-118-billion-in-guarantees</link></item>
+<item><title>Rethinking High-Voltage Commissioning for AI Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/rethinking-high-voltage-commissioning-for-ai-data-centers</link></item>
+<item><title>Public Pushback Complicates Data Center Buildouts - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/public-pushback-complicates-data-center-buildouts</link></item>
+<item><title>Why Immersion Cooling Still Hasn&amp;#39;t Gone Mainstream - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cooling/why-immersion-cooling-still-hasn-t-gone-mainstream</link></item>
+<item><title>The VMware Decision: Why Infrastructure Optionality Matters More Than Cost - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-infrastructure-management/the-vmware-decision-why-infrastructure-optionality-matters-more-than-cost</link></item>
+<item><title>Why Greenpeace Interrupted Jensen Huang’s Keynote - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/sustainability/why-greenpeace-interrupted-jensen-huang-s-keynote</link></item>
+<item><title>Labor Shortages Threaten Data Center Schedules - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/labor-shortages-threaten-data-center-schedules</link></item>
+<item><title>Huang Resigns: Nvidia&amp;#39;s AI Infrastructure Roadmap in Question - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/huang-resigns-nvidia-s-ai-infrastructure-roadmap-in-question</link></item>
+<item><title>New Approaches to Data Center Power Procurement - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/new-approaches-to-data-center-power-procurement</link></item>
+<item><title>The Rural Shift in Data Center Development - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/the-rural-shift-in-data-center-development</link></item>
+<item><title>AMD Launches Epyc SP7, Helion as AI Rack Demand Rises - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/amd-launches-epyc-sp7-helion-as-ai-rack-demand-rises</link></item>
+<item><title>Winning Data Center Bids Starts with the Investment Tax Credit - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/winning-data-center-bids-starts-with-the-investment-tax-credit</link></item>
+<item><title>Google Adds TPU 8tx, 8i Max for Enterprise AI - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/google-adds-tpu-8tx-8i-max-for-enterprise-ai</link></item>
+<item><title>Nvidia Probes Huang Ties as AI Industry Weighs the Fallout - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/nvidia-probes-huang-ties-as-ai-industry-weighs-the-fallout</link></item>
+<item><title>Building AI Kill Switches in Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/building-ai-kill-switches-in-data-centers</link></item>
+<item><title>Can Optical AI Cut Data Center Inference Power Use? - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/can-optical-ai-cut-data-center-inference-power-use-</link></item>
+<item><title>AI Data Centers Are Fueling a Nuclear Comeback - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/ai-data-centers-are-fueling-a-nuclear-comeback</link></item>
+<item><title>Is this working? - The Verge</title><link>https://www.theverge.com/cs/features/1038425/human-resources-conference-hr</link></item>
+<item><title>Jensen Huang’s congressional gauntlet is just getting started - The Verge</title><link>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</link></item>
+<item><title>GTA VI is so big that I keep discovering new things even after beating it - The Verge</title><link>https://www.theverge.com/entertainment/1047215/gta-6-size-secrets</link></item>
+<item><title>Anthropic seemed poised to end privacy — then its research dropped - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped</link></item>
+<item><title>This car really sucks - The Verge</title><link>https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce</link></item>
+<item><title>OpenAI countersues Apple for allegedly stealing trade secrets - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit</link></item>
+<item><title>Valve cancels indie game showcase amid a deluge of AI slop - The Verge</title><link>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</link></item>
+<item><title>Now Jensen Huang says Nvidia will get tough on AI export controls - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance</link></item>
+<item><title>Anthropic’s CEO is still calling for someone to put the brakes on AI - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown</link></item>
+<item><title>Waymo conquered city streets — why does it keep stumbling on freeways? - The Verge</title><link>https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls</link></item>
+<item><title>The loneliest peptide party in New York - The Verge</title><link>https://www.theverge.com/column/1041761/optimizer-peptide-parties-afterglow</link></item>
+<item><title>Netflix’s coziest show has made a very quiet return - The Verge</title><link>https://www.theverge.com/entertainment/1043489/midnight-diner-season3</link></item>
+<item><title>Android’s DIY widgets are a bit of vibe-coding fun - The Verge</title><link>https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini</link></item>
+<item><title>The best last-minute deals to grab for Cyber Monday - The Verge</title><link>https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</link></item>
+<item><title>Xbox finds a way forward for its Blade game and Arkane - The Verge</title><link>https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad</link></item>
+<item><title>Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome - The Verge</title><link>https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf</link></item>
+<item><title>GTA VI just got a gigantic update with all kinds of fixes - The Verge</title><link>https://www.theverge.com/entertainment/1046322/gta-6-update-november-30</link></item>
+<item><title>Grand Theft Auto VI is a different kind of GTA — so it needed a different kind of ending - The Verge</title><link>https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending</link></item>
+<item><title>Why GTA VI’s version of Florida feels so real - The Verge</title><link>https://www.theverge.com/entertainment/1042629/gta-6-city-design</link></item>
+<item><title>GTA VI’s Instagram clone is a time waster that’s worth your time - The Verge</title><link>https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests</link></item>
+<item><title>The Alexa Photo Frame is the Echo Show without the bits you hate - The Verge</title><link>https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review</link></item>
+<item><title>This gaming mouse should be a Logitech-killer, but it has one big flaw - The Verge</title><link>https://www.theverge.com/games/1043028/keychron-g6-he-hall-effect-magoptic-gaming-mouse-impressions</link></item>
+<item><title>Samsung’s R95H TV shows what RGB LED is capable of - The Verge</title><link>https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review</link></item>
+<item><title>Bambu’s five-nozzle P3C isn’t quite the 3D printer I expected - The Verge</title><link>https://www.theverge.com/tech/1041034/bambu-p3c-3d-printer-price-release-date</link></item>
+<item><title>Congress passed a giant infrastructure bill - The Verge</title><link>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</link></item>
+<item><title>Itch.io announces indie game festival after Steam cancellation - The Verge</title><link>https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</link></item>
+<item><title>Google will allow you to opt out of AI training without losing your search history - The Verge</title><link>https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</link></item>
+<item><title>Best Buy is selling physical movies in stores again - The Verge</title><link>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</link></item>
+<item><title>Google reportedly plans to ‘fundamentally shift’ Search with AI - The Verge</title><link>https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</link></item>
+<item><title>Meta is launching a new app to help you find local events - The Verge</title><link>https://www.theverge.com/tech/1048365/meta-irl-local-events-app</link></item>
+<item><title>Waymo was using AMD’s chips - The Verge</title><link>https://www.theverge.com/transportation/982653/waymo-brain-computer-chip-robotaxi-hardware-suppliers</link></item>
+<item><title>Amazon and Best Buy are running ‘buy two get one free’ video game sales - The Verge</title><link>https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale</link></item>
+<item><title>Wrapped 2026: the annual app recaps are back again - The Verge</title><link>https://www.theverge.com/tech/1048242/wrapped-2026-spotify-youtube-data-recaps</link></item>
+<item><title>Android’s December update can tap to share Google Photos and turn ASL into text - The Verge</title><link>https://www.theverge.com/tech/1048174/google-android-17-december-update-drop-sign-to-text-asl</link></item>
+<item><title>On the eve of a lockout, MLB is running influencer-driven pro-salary cap ads - The Verge</title><link>https://www.theverge.com/report/1048298/mlb-union-negotiations-salary-cap-influencers-ads</link></item>
+<item><title>announced in October - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1005194/openai-chatgpt-teens-college-planner-notecards</link></item>
+<item><title>Beats’ fitness-focused Powerbeats Pro 2 are still at their Cyber Monday low - The Verge</title><link>https://www.theverge.com/gadgets/1048189/beats-powerbeats-pro-2-earbuds-cyber-monday-2026-deal-sale</link></item>
+<item><title>Muse Charm launches this week, and it’s going on sale today - The Verge</title><link>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</link></item>
+<item><title>into a relaxing game - The Verge</title><link>https://www.theverge.com/2024/10/27/24278619/wilmot-works-it-out-review</link></item>
+<item><title>Threads will let you suggest and vote for new communities - The Verge</title><link>https://www.theverge.com/tech/1048128/threads-vote-new-communities</link></item>
+<item><title>Disney Plus finishes adding Hulu’s biggest features - The Verge</title><link>https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch</link></item>
+<item><title>Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car - The Verge</title><link>https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration</link></item>
+<item><title>Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’ - The Verge</title><link>https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress</link></item>
+<item><title>Cyber Monday is over, but some great deals haven’t ended yet - The Verge</title><link>https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026</link></item>
+<item><title>Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture - The Verge</title><link>https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture</link></item>
+<item><title>Nvidia reveals AI servers designed for SpaceX satellites that will launch next year - The Verge</title><link>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</link></item>
+<item><title>award-winning show - The Verge</title><link>https://www.theverge.com/tv-reviews/627183/the-studio-review-seth-rogen-apple</link></item>
+<item><title>biggest games - The Verge</title><link>https://www.theverge.com/games/1035801/grand-theft-auto-6-review</link></item>
+<item><title>Megaspeed now under DOJ investigation - The Verge</title><link>https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update</link></item>
+<item><title>romantically linked - The Verge</title><link>https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia</link></item>
+<item><title>YouTube’s yearly video Recap lets you look all the way back to 2020 - The Verge</title><link>https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features</link></item>
+<item><title>the actual threat - The Verge</title><link>https://www.theverge.com/column/1026252/video-media-news-tiktok-pivot</link></item>
+<item><title>Merriam-Webster choosing “slop” - The Verge</title><link>https://www.theverge.com/news/844640/merriam-webster-ai-slop-word-of-the-year-2025</link></item>
+<item><title>renders we saw last month - The Verge</title><link>https://www.theverge.com/tech/1037848/motorola-razr-flex-wide-foldable-folding-smartphone-android-leak</link></item>
+<item><title>Arnonyrnous Covvard - Slashdot</title><link>https://slashdot.org/~Arnonyrnous+Covvard</link></item>
+<item><title>America&amp;#39;s Demand for EVs Increases, as Dealerships Run Low on EV Models - Slashdot</title><link>https://tech.slashdot.org/story/26/11/30/0312228/americas-demand-for-evs-increases-as-dealerships-run-low-on-ev-models?sbsrc=md</link></item>
+<item><title>Anthropic Delays Its Next AI Model As Amodei Calls For Laws To Slow the Frontier - Slashdot</title><link>https://slashdot.org/story/26/11/30/1617220/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier?sbsrc=md</link></item>
+<item><title>LA Schools Block Google&amp;#39;s AI Features, Consider Dropping Tech Giant&amp;#39;s Products - Slashdot</title><link>https://news.slashdot.org/story/26/11/30/1651242/la-schools-block-googles-ai-features-consider-dropping-tech-giants-products?sbsrc=md</link></item>
+<item><title>I am Perplexed... - Slashdot</title><link>https://slashdot.org/comments.pl?sid=26/12/01/0657240&amp;cid=66449145&amp;sbsrc=topcom</link></item>
+<item><title>How are cryptids still a thing? - Slashdot</title><link>https://slashdot.org/comments.pl?sid=26/12/01/0220220&amp;cid=66448993&amp;sbsrc=topcom</link></item>
+<item><title>The FUD machine churns on... - Slashdot</title><link>https://slashdot.org/comments.pl?sid=26/12/01/024228&amp;cid=66448903&amp;sbsrc=topcom</link></item>
+<item><title>very efficient - Slashdot</title><link>https://slashdot.org/comments.pl?sid=26/12/01/169229&amp;cid=66449467&amp;sbsrc=topcom</link></item>
+<item><title>Data centers seen from above - FlowingData</title><link>https://flowingdata.com/2026/12/01/data-centers-seen-from-above/</link></item>
+<item><title>Automatically make your site look vibe-coded - FlowingData</title><link>https://flowingdata.com/2026/11/30/slope-vibe/</link></item>
+<item><title>Content and creation - FlowingData</title><link>https://flowingdata.com/2026/11/30/content-and-creation/</link></item>
+<item><title>XTM Transifex sponsors Python’s documentation translations - Python</title><link>https://blog.python.org/2026/11/transifex-sponsors-python-docs/</link></item>
+<item><title>Marshaling Economic Power Industries: An Anthology of Analytical Research and Policy Recommendations - ITIF</title><link>https://itif.org/publications/2026/11/16/national-economic-power-industry-series-anthology/</link></item>
+<item><title>Jensen Huang’s Reinstatement Does Not Raise Antitrust Concerns (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/12/01/jensen-huangs-reinstatement-doesnt-raise-antitrust-concerns/</link></item>
+<item><title>Agentic Commerce Needs Better Fraud Controls, Not More Friction (Center for Data Innovation Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/30/agentic-commerce-needs-better-fraud-controls-not-more-friction/</link></item>
+<item><title>Congress Should Keep Pushing to Codify Blocking Foreign Pirate Websites (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/30/congress-should-keep-pushing-to-codify-blocking-foreign-pirate-websites/</link></item>
+<item><title>Taxing Allies Like China Dilutes Blame for Overcapacity, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/11/25/taxing-allies-like-china-dilutes-blame-for-overcapacity-says-itif/</link></item>
+<item><title>Huawei Conviction Highlights Risks of Its Role in Global Telecommunications Networks, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/11/25/huawei-conviction-highlights-risks-of-its-role-in-global-telecommunications-networks-says-itif/</link></item>
+<item><title>The EU Is Exploring the Reinstatement of Digital Services Taxes—It Would Raise Costs at Home and Invite US Retaliation (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/24/the-eu-is-exploring-the-reinstatement-of-digital-services-taxes/</link></item>
+<item><title>World AI Cooperation Organization: A Timeline (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/23/waico-timeline/</link></item>
+<item><title>Optical Transceiver Trade Restrictions Won&amp;#39;t Solve America&amp;#39;s China Dependency (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/23/optical-transceiver-trade-restrictions-won-t-solve-america-s-china-dependency/</link></item>
+<item><title>Comments to the House of Commons Standing Committee on Canadian Heritage Regarding Its Study of the Safe Social Media Act - ITIF</title><link>https://itif.org/publications/2026/11/20/comments-house-commons-standing-committee-canadian-heritage-safe-social-media-act/</link></item>
+<item><title>Regulators Shouldn&amp;#39;t Punish Amazon for Making Delivery Better (Column in Reason) - ITIF</title><link>https://itif.org/publications/2026/11/20/regulators-shouldnt-punish-amazon-for-making-delivery-better/</link></item>
+<item><title>AI, AI, AI... Yes, But America Focus on Other Advanced Industries, Too (In the Arena Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/20/ai-ai-ai-ai/</link></item>
+<item><title>Broadband Infrastructure Is Not Data Center Infrastructure, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/11/19/broadband-infrastructure-is-not-data-center-infrastructure-says-itif/</link></item>
+<item><title>No, Google Is Not Forcing Schools To Adopt AI (Column in Reason) - ITIF</title><link>https://itif.org/publications/2026/11/18/no-google-is-not-forcing-schools-to-adopt-ai/</link></item>
+<item><title>Comments to the UK Competition and Markets Authority Regarding the Proposed NFC Access Conduct Requirement for Apple’s Mobile Platform - ITIF</title><link>https://itif.org/publications/2026/11/17/comments-to-the-uk-cma-proposed-nfc-access-conduct-requirement-for-apple-s-mobile-platform/</link></item>
+<item><title>Data Centers and Electricity Costs: Bad Assessment Leads to Bad Policy (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/18/data-centers-and-electricity-costs-assessment-leads-to-bad-policy/</link></item>
+<item><title>Put Korean Consumers and Small Businesses First in the Platform Debate (Column in The Korean Times) - ITIF</title><link>https://itif.org/publications/2026/11/17/put-korean-consumers-and-small-businesses-first-in-platform-debate/</link></item>
+<item><title>Congress Has Two Very Different Bipartisan Paths on AI (Center for Data Innovation Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/16/congress-has-two-very-different-bipartisan-paths-on-ai/</link></item>
+<item><title>Comments to UK’s Competition and Markets Authority on Microsoft&amp;#39;s Proposed Strategic Market Status Designation - ITIF</title><link>https://itif.org/publications/2026/11/13/comments-uk-competition-markets-authority-microsofts-proposed-market-status/</link></item>
+<item><title>Don&amp;#39;t Let China&amp;#39;s Espionage Become America&amp;#39;s Own Goal (Innovation Files Commentary) - ITIF</title><link>https://itif.org/publications/2026/11/12/dont-let-chinas-espionage-become-americas-own-goal/</link></item>
+<item><title>EU’s ‘Addictive Design’ Mandates Disregard Clinical Evidence, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/11/12/eus-addictive-design-mandates-disregard-clinical-evidence-says-itif/</link></item>
+<item><title>WEBTOON Wants Cloudflare to Unmask Piracy Giant Comix.to and 137 Other Domains - TorrentFreak</title><link>https://torrentfreak.com/webtoon-wants-cloudflare-to-unmask-piracy-giant-comix-to-and-137-other-domains/</link></item>
+<item><title>1Shows and StreamEX Shut Down as ACE Seeks Their Operators’ Identities - TorrentFreak</title><link>https://torrentfreak.com/1shows-and-streamex-shut-down-as-ace-seeks-their-operators-identities/</link></item>
+<item><title>洛杉矶联合学区禁用 Google AI 功能，考虑停止依靠 Google 产品 - Solidot</title><link>https://www.solidot.org/story?sid=86036</link></item>
+<item><title>由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节 - Solidot</title><link>https://www.solidot.org/story?sid=86037</link></item>
+<item><title>亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软 - Solidot</title><link>https://www.solidot.org/story?sid=86038</link></item>
+<item><title>Anthropic 模型在基于格的后量子算法中发现弱点 - Solidot</title><link>https://www.solidot.org/story?sid=86040</link></item>
+<item><title>牛津的 2026 年年度单词是 slopaganda - Solidot</title><link>https://www.solidot.org/story?sid=86041</link></item>
+<item><title>Google 宣布扩大短信验证以解锁被封禁的账号 - Solidot</title><link>https://www.solidot.org/story?sid=86043</link></item>
+<item><title>猛禽能猎杀重达 20 公斤的成年狒狒 - Solidot</title><link>https://www.solidot.org/story?sid=86044</link></item>
+<item><title>室内环境富含微塑料和纳米塑料 - Solidot</title><link>https://www.solidot.org/story?sid=86045</link></item>
+<item><title>TikTok 上的反疫苗阴谋论 - Solidot</title><link>https://www.solidot.org/story?sid=86034</link></item>
+<item><title>What was coding? - Aeon</title><link>https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too</link></item>
+<item><title>Cricket, grasshopper and beetle jumps - Aeon</title><link>https://aeon.co/videos/in-slo-mo-grasshopper-leaps-are-a-thing-of-rare-biological-beauty</link></item>
+<item><title>Striving blind and raw - Aeon</title><link>https://aeon.co/essays/reading-schopenhauers-the-world-as-will-and-representation</link></item>
+<item><title>US forces respond to unauthorized drone activity at RAF Lakenheath - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/</link></item>
+<item><title>Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile - Defense News</title><link>https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/</link></item>
+<item><title>YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/</link></item>
+<item><title>Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany - Defense News</title><link>https://defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/</link></item>
+<item><title>Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes - Defense News</title><link>https://defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/</link></item>
+<item><title>‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill - Defense News</title><link>https://defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/</link></item>
+<item><title>Army misused emergency contracts for billions in purchases, IG finds - Defense News</title><link>https://defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/</link></item>
+<item><title>Boeing’s MQ-28 Ghost Bat drops its first bomb in strike test - Defense News</title><link>https://www.defensenews.com/unmanned/2026/12/01/boeings-mq-28-ghost-bat-drops-its-first-bomb-in-strike-test/</link></item>
+<item><title>Production delays snag the US Army’s new 120mm tank shell - Defense News</title><link>https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/</link></item>
+<item><title>Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says - Defense News</title><link>https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/</link></item>
+<item><title>Majority of listings in Tricare provider directories are inaccurate, watchdog finds - Defense News</title><link>https://www.defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/</link></item>
+<item><title>US Navy faces retention crisis among pilots, flight officers, rear admiral says - Defense News</title><link>https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/</link></item>
+<item><title>New NATO Arctic force launches inaugural drills with Finnish troops - Defense News</title><link>https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/</link></item>
+<item><title>Boeing’s Ghost Bat combat drone executes its first air-to-ground strike - Defense News</title><link>https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/</link></item>
+<item><title>NATO’s new Arctic force drills with Finnish troops for first time - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/</link></item>
+<item><title>Vengeance becomes first CCA to fire munitions from internal weapons bay - Defense News</title><link>https://www.defensenews.com/video/2026/12/01/vengeance-becomes-first-cca-to-fire-munitions-from-internal-weapons-bay/</link></item>
+<item><title>‘Blue Homeland’ stakes a broader vision for Turkey’s surrounding waters - Defense News</title><link>https://www.defensenews.com/opinion/2026/12/01/blue-homeland-stakes-a-broader-vision-for-turkeys-surrounding-waters/</link></item>
+<item><title>Estonia fully shuts border with Russia after months of increased hostility - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/</link></item>
+<item><title>Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case - NPR</title><link>https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control</link></item>
+<item><title>The U.N. says it believes Israel may have committed crimes against humanity in Lebanon - NPR</title><link>https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon</link></item>
+<item><title>Ukrainians adapt to Russian attacks on railway system - NPR</title><link>https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system</link></item>
+<item><title>Canadian government detects suspected AI-assisted cyberattack - NPR</title><link>https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack</link></item>
+<item><title>Xi gives North Korea&amp;#39;s Kim lavish welcome in Beijing, pledges closer ties - NPR</title><link>https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit</link></item>
+<item><title>Former Syrian general wanted for crimes against humanity arrested in Lebanon - NPR</title><link>https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice</link></item>
+<item><title>Prabowo alleges Indonesia&amp;#39;s former police chief wanted to kill him in a treason plot - NPR</title><link>https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot</link></item>
+<item><title>Spain&amp;#39;s conservative party wins election. And, Congress has 2 weeks to avoid shutdown - NPR</title><link>https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping</link></item>
+<item><title>Can Duterte&amp;#39;s &amp;#39;drug war&amp;#39; trial restore faith in international justice? - NPR</title><link>https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice</link></item>
+<item><title>China&amp;#39;s Xi Jinping to host North Korea&amp;#39;s Kim Jong Un in state visit - NPR</title><link>https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit</link></item>
+<item><title>Lighten the holiday load with these four Firefox 161 updatesRead More - The Mozilla Blog</title><link>https://blog.mozilla.org/en/firefox/firefox-161-updates/</link></item>
+<item><title>Memory should be sovereign, and measurableRead More - The Mozilla Blog</title><link>https://blog.mozilla.org/en/mozilla/ams-card-template/</link></item>
+<item><title>Why there are still no non-WebKit browsers on iOSRead More - The Mozilla Blog</title><link>https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/</link></item>
 </channel></rss>

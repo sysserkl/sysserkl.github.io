@@ -319,6 +319,33 @@ function apply_fuzzy_webpy_b(syl) {
 }
 
 // ========== 查询主逻辑 ==========
+//function query_candidate_webpy_b() {
+    //ime_webpy_global.state.candidates = [];
+    //ime_webpy_global.state.active_idx = 0;
+    //ime_webpy_global.state.cur_page = 0;
+    //const buf = ime_webpy_global.state.pinyin_buf.trim();
+    //if (!buf || !ime_webpy_global.root_trie) {
+        //render_panel_webpy_b();
+        //return;
+    //}
+    //const fuzzy_list = apply_fuzzy_webpy_b(buf);
+    //let all_candidates = [];
+    //for (const fb of fuzzy_list) {
+        //all_candidates.push(...trie_prefix_query_webpy_b(fb));
+        //if (ime_webpy_global.config.enable_vowel_subseq) {
+            //all_candidates.push(...trie_vowel_subseq_query_webpy_b(fb));
+        //}
+    //}
+    //// 声母简拼匹配（独立于前缀/子序列，受简拼开关控制）
+    //all_candidates.push(...simple_spell_match_webpy_b(buf));
+    //ime_webpy_global.state.candidates = [...new Set(all_candidates)];
+
+    //// =========新增：把原始拼音放到候选第0位=========
+    //ime_webpy_global.state.candidates.unshift(buf);
+
+    //render_panel_webpy_b();
+//}
+
 function query_candidate_webpy_b() {
     ime_webpy_global.state.candidates = [];
     ime_webpy_global.state.active_idx = 0;
@@ -329,22 +356,44 @@ function query_candidate_webpy_b() {
         return;
     }
     const fuzzy_list = apply_fuzzy_webpy_b(buf);
-    let all_candidates = [];
+    let hanzi_candidates = [];
     for (const fb of fuzzy_list) {
-        all_candidates.push(...trie_prefix_query_webpy_b(fb));
+        hanzi_candidates.push(...trie_prefix_query_webpy_b(fb));
         if (ime_webpy_global.config.enable_vowel_subseq) {
-            all_candidates.push(...trie_vowel_subseq_query_webpy_b(fb));
+            hanzi_candidates.push(...trie_vowel_subseq_query_webpy_b(fb));
         }
     }
-    // 声母简拼匹配（独立于前缀/子序列，受简拼开关控制）
-    all_candidates.push(...simple_spell_match_webpy_b(buf));
-    ime_webpy_global.state.candidates = [...new Set(all_candidates)];
+    // 汉字去重
+    const seen = new Set();
+    hanzi_candidates = hanzi_candidates.filter(item => {
+        if (seen.has(item)) return false;
+        seen.add(item);
+        return true;
+    });
 
-    // =========新增：把原始拼音放到候选第0位=========
-    ime_webpy_global.state.candidates.unshift(buf);
+    const pageSize = ime_webpy_global.config.page_size;
+    let all_candidates = [];
 
+    if (hanzi_candidates.length === 0) {
+        // 没有汉字，直接放拼音
+        all_candidates.push(buf);
+    } else {
+        // 第一个汉字拿出来
+        const firstHan = hanzi_candidates[0];
+        // 剩下所有汉字
+        const restHan = hanzi_candidates.slice(1);
+        // 首页构造：[首汉字, 拼音, 后续汉字]
+        const firstPageChunk = [firstHan, buf, ...restHan];
+        all_candidates = firstPageChunk;
+    }
+
+    ime_webpy_global.state.candidates = all_candidates;
     render_panel_webpy_b();
 }
+
+
+
+
 
 // ========== 文本插入 ==========
 function insert_text_webpy_b(text) {
