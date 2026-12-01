@@ -1832,7 +1832,7 @@ function menu_container_b(nodestr,cslist,caption=''){
     return '<span class="span_menu_container">'+caption+result_t.join(' ')+'</span>';
 }
 
-function root_font_size_menu_b(csstr='',font_menu=true,full_screen_menu=true,remote_host_address=false,location_href_menu=true,fn_source_textarea_id=''){
+function root_font_size_menu_b(csstr='',font_menu=true,full_screen_menu=true,remote_host_address=false,location_href_menu=true,fn_source_textarea_id='',page_title_id='',ime=true){
     var list_t=[];
     if (font_menu){
         var font_list=[
@@ -1858,8 +1858,16 @@ function root_font_size_menu_b(csstr='',font_menu=true,full_screen_menu=true,rem
         group_list.push(['location.href','copy_2_clipboard_b(location.href); window.open(location.href);',true]);
     }
     
+    if (page_title_id!==''){
+        group_list.push(['修改页面标题','title_change_b(\''+page_title_id+'\');',true]);    
+    }
+    
     if (fn_source_textarea_id!==''){
         group_list.push(['function source','fun_soruce_show_b(\''+fn_source_textarea_id+'\');',true]);
+    }
+    
+    if (ime){
+        group_list.push(['IME','load_web_py_b(event);',true]);        
     }
     
     if (group_list.length>0){
@@ -3267,4 +3275,50 @@ function play_sfx_sound_b(type){
         o.start(t);
         o.stop(t + dur);
     } catch (e) { /* stay silent if audio is unavailable */ }
+}
+
+function make_draggable_b(container, handle) {
+    //container 要移动的div容器
+    //handle 触发拖拽的按钮/元素
+    // 把处理函数存为具名引用，便于 removeEventListener 解绑
+    function sub_make_draggable_b_onMouseDown(e) {
+        e.preventDefault();
+        isDragging = true;
+        const rect = container.getBoundingClientRect();
+        offsetX = e.clientX - rect.left;
+        offsetY = e.clientY - rect.top;
+    }
+
+    function sub_make_draggable_b_onMouseMove(e) {
+        if (!isDragging) return;
+        container.style.left = `${e.clientX - offsetX}px`;
+        container.style.top = `${e.clientY - offsetY}px`;
+    }
+
+    function sub_make_draggable_b_onMouseUp() {
+        isDragging = false;
+        sub_make_draggable_b_destroy();
+    }
+
+    function sub_make_draggable_b_destroy() {
+        if (is_destroyed) return;
+        is_destroyed = true;
+
+        handle.removeEventListener('mousedown', sub_make_draggable_b_onMouseDown);
+        document.removeEventListener('mousemove', sub_make_draggable_b_onMouseMove);
+        document.removeEventListener('mouseup', sub_make_draggable_b_onMouseUp);
+
+        isDragging = false;
+    }
+
+    let isDragging = false;
+    let offsetX = 0;
+    let offsetY = 0;
+    
+    handle.addEventListener('mousedown', sub_make_draggable_b_onMouseDown);
+    document.addEventListener('mousemove', sub_make_draggable_b_onMouseMove);
+    document.addEventListener('mouseup', sub_make_draggable_b_onMouseUp);
+
+    // 销毁标记，防止重复解绑报错
+    let is_destroyed = false;
 }

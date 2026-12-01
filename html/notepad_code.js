@@ -54,14 +54,13 @@ function menu_notepad(){
     '<span class="span_menu" onclick="'+str_t+'idb_notepad(\'clear\');">清空数据库</span>',
     ];
         
-    var klmenu_config=root_font_size_menu_b(str_t);
+    var klmenu_config=root_font_size_menu_b(str_t,true,true,false,true,'','span_title');
     klmenu_config=klmenu_config.concat([
     '<span class="span_menu" onclick="'+str_t+'service_worker_delete_b(\'notepad\');">更新版本</span>',
     enwords_mini_menu_item_b(str_t),    
-    '<span class="span_menu" onclick="'+str_t+'title_change_b();">修改页面标题</span>',    
     ]);
 
-    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'🗐','19rem','1rem','1rem','30rem')+klmenu_b(klmenu_config,'⚙','16rem','1rem','1rem','30rem'),'','0rem','','menus_notepad')+' ');
+    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'🗐','19rem','1rem','1rem','30rem')+klmenu_b(klmenu_config,'⚙','20rem','1rem','1rem','30rem'),'','0rem','','menus_notepad')+' ');
     klmenu_check_b('span_reg_notepad',true);
     klmenu_check_b('span_new_empty_notepad',true);
     klmenu_check_b('span_edit_show_wiki_notepad',true);

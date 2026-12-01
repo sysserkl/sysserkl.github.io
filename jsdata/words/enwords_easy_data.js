@@ -2453,5 +2453,15 @@ lock screen
 Lugansk
 Luhans'k
 Donets'k
+privatization
+public library
+reconceputalisation
+reinvent the wheel
+respectfully
+Rheims
+seminarist
+volcanic rock
+non-parent
+sight-seeing
 
 `.trim().split('\n');

@@ -4,8 +4,9 @@
 
 // ========== 全局字典：配置 + 状态 + 运行时变量 ==========
 function var_set_webpy_b(){
-    if (typeof ime_webpy_global !== 'undefined'){return;}
-    
+    //if (typeof ime_webpy_global !== 'undefined'){return;}
+    console.log('执行','var_set_webpy_b');
+
     ime_webpy_global = {
         // 常量表
         INITIALS_webpy_b: ["zh", "ch", "sh", "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j", "q", "x", "r", "z", "c", "s", "y", "w"],
@@ -338,6 +339,10 @@ function query_candidate_webpy_b() {
     // 声母简拼匹配（独立于前缀/子序列，受简拼开关控制）
     all_candidates.push(...simple_spell_match_webpy_b(buf));
     ime_webpy_global.state.candidates = [...new Set(all_candidates)];
+
+    // =========新增：把原始拼音放到候选第0位=========
+    ime_webpy_global.state.candidates.unshift(buf);
+
     render_panel_webpy_b();
 }
 
@@ -390,10 +395,18 @@ function commit_candidate_webpy_b(idx) {
     const val = el.value;
     el.value = val.slice(0, start) + word + val.slice(end);
     el.selectionStart = el.selectionEnd = start + word.length;
+
+    // 抑制blur，选词瞬间不要收起编辑框
+    ime_webpy_global.suppress_edit_blur = true;
+
     ime_webpy_global.state.pinyin_buf = "";
     ime_webpy_global.state.candidates = [];
     render_panel_webpy_b();
     el.focus();
+
+    setTimeout(()=>{
+        ime_webpy_global.suppress_edit_blur = false;
+    },0);
 }
 
 // ========== 拼音缓冲编辑 ==========
@@ -418,50 +431,6 @@ function close_edit_webpy_b(commit) {
     }
     edit.style.display = "none";
     tip.style.display = "inline-block";
-}
-
-function bind_pinyin_edit_webpy_b() {
-    const tip = ime_webpy_global.state.tip_el;
-    const edit = ime_webpy_global.state.edit_el;
-    if (!tip || !edit) return;
-    tip.addEventListener("click", open_edit_webpy_b);
-
-    // 编辑过程中实时同步缓冲并刷新候选，便于数字选词
-    edit.addEventListener("input", () => {
-        ime_webpy_global.state.pinyin_buf = edit.value.toLowerCase();
-        query_candidate_webpy_b();
-    });
-
-    edit.addEventListener("blur", () => {
-        if (ime_webpy_global.suppress_edit_blur) {
-            ime_webpy_global.suppress_edit_blur = false;
-            return;
-        }
-        close_edit_webpy_b(true);
-    });
-    edit.addEventListener("keydown", (e) => {
-        // 放行 Ctrl / Cmd / Alt 组合键；Shift 组合多用于输入字符/标点，不放行
-        if (e.ctrlKey || e.metaKey || e.altKey) return;
-        // 编辑框内数字 1~9 直接选中候选上屏
-        if (/^[1-9]$/.test(e.key)) {
-            e.preventDefault();
-            const off = Number(e.key) - 1;
-            const pos = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size + off;
-            ime_webpy_global.suppress_edit_blur = true;
-            close_edit_webpy_b(false);
-            commit_candidate_webpy_b(pos);
-            return;
-        }
-        if (e.key === "Enter") {
-            e.preventDefault();
-            close_edit_webpy_b(true);
-            ime_webpy_global.state.target_el.focus();
-        } else if (e.key === "Escape") {
-            e.preventDefault();
-            close_edit_webpy_b(false);
-            ime_webpy_global.state.target_el.focus();
-        }
-    });
 }
 
 // ========== 键盘事件 ==========
@@ -511,24 +480,43 @@ function handle_keydown_webpy_b(e) {
         }
         return;
     }
+
     if (key === "ArrowUp") {
         e.preventDefault();
-        ime_webpy_global.state.active_idx--;
-        if (ime_webpy_global.state.active_idx < 0) ime_webpy_global.state.active_idx = ime_webpy_global.state.candidates.length - 1;
+        const pageStart = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size;
+        const pageSize = ime_webpy_global.config.page_size;
+        // 计算当前是页内偏移
+        let off = ime_webpy_global.state.active_idx - pageStart;
+        off--;
+        if (off < 0) off = pageSize - 1;
+        const newIdx = pageStart + off;
+        // 防止越界（最后一页候选不足page_size）
+        ime_webpy_global.state.active_idx = Math.min(newIdx, ime_webpy_global.state.candidates.length - 1);
         render_panel_webpy_b();
         return;
     }
     if (key === "ArrowDown") {
         e.preventDefault();
-        ime_webpy_global.state.active_idx++;
-        if (ime_webpy_global.state.active_idx >= ime_webpy_global.state.candidates.length) ime_webpy_global.state.active_idx = 0;
+        const pageStart = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size;
+        const pageSize = ime_webpy_global.config.page_size;
+        let off = ime_webpy_global.state.active_idx - pageStart;
+        off++;
+        if (off >= pageSize) off = 0;
+        const newIdx = pageStart + off;
+        ime_webpy_global.state.active_idx = Math.min(newIdx, ime_webpy_global.state.candidates.length - 1);
         render_panel_webpy_b();
         return;
     }
+
     if (key === "PageUp") {
         e.preventDefault();
         ime_webpy_global.state.cur_page--;
-        if (ime_webpy_global.state.cur_page < 0) ime_webpy_global.state.cur_page = Math.max(0, Math.ceil(ime_webpy_global.state.candidates.length / ime_webpy_global.config.page_size) - 1);
+        if (ime_webpy_global.state.cur_page < 0) {
+            const totalPage = Math.ceil(ime_webpy_global.state.candidates.length / ime_webpy_global.config.page_size) - 1;
+            ime_webpy_global.state.cur_page = Math.max(0, totalPage);
+        }
+        // ✅ 新增：翻页后 active_idx 跳到当前页第一项
+        ime_webpy_global.state.active_idx = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size;
         render_panel_webpy_b();
         return;
     }
@@ -537,21 +525,36 @@ function handle_keydown_webpy_b(e) {
         ime_webpy_global.state.cur_page++;
         const maxp = Math.ceil(ime_webpy_global.state.candidates.length / ime_webpy_global.config.page_size) - 1;
         if (ime_webpy_global.state.cur_page > maxp) ime_webpy_global.state.cur_page = 0;
+        // ✅ 新增：翻页后 active_idx 跳到当前页第一项
+        ime_webpy_global.state.active_idx = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size;
         render_panel_webpy_b();
         return;
     }
+
+    const candidates = ime_webpy_global.state.candidates || [];
+    const hasCandidate = candidates.length > 0;
+
+    // ========== 前置：没有候选 或者 按下 Shift → 全部放行，不接管 ==========
+    if (!/^[a-z']$/.test(key)) {    //只考虑小写
+        if (!hasCandidate || e.shiftKey) {return;} // 不 preventDefault，直接 return，原生输入生效
+    }
+    // ========== 下面只有【有候选 并且 没有按住Shift】才会走到 ==========
     if (/^[1-9]$/.test(key)) {
-        e.preventDefault();
         const off = Number(key) - 1;
         const pos = ime_webpy_global.state.cur_page * ime_webpy_global.config.page_size + off;
-        commit_candidate_webpy_b(pos);
+        if (pos < candidates.length) {
+            e.preventDefault();
+            commit_candidate_webpy_b(pos);
+        }
         return;
     }
+
     if (key === " ") {
         e.preventDefault();
         commit_candidate_webpy_b(ime_webpy_global.state.active_idx);
         return;
     }
+
     if (/^[a-z']$/i.test(key)) {
         e.preventDefault();
         ime_webpy_global.state.pinyin_buf += key.toLowerCase();
@@ -559,16 +562,6 @@ function handle_keydown_webpy_b(e) {
         return;
     }
 }
-
-//function bind_target_webpy_b(el) {
-    //ime_webpy_global.state.target_el = el;
-    //el.addEventListener("keydown", handle_keydown_webpy_b);
-    //el.addEventListener("blur", () => {
-        //ime_webpy_global.state.pinyin_buf = "";
-        //ime_webpy_global.state.candidates = [];
-        //render_panel_webpy_b();
-    //});
-//}
 
 // ========== 对外开关接口 ==========
 function set_fuzzy_webpy_b(enable) {
@@ -596,8 +589,11 @@ function set_cn_punct_webpy_b(enable) {
 }
 
 function init_webpy_b(target_selector, div_id,odiv) {
-    style_webpy_b();
-    var_set_webpy_b();
+    if (typeof ime_webpy_global == 'undefined'){
+        style_webpy_b();
+        var_set_webpy_b();
+    }
+    
     ime_webpy_global.div_id=div_id;
     if (ime_webpy_raw_global!==null){
         ime_webpy_global.global_dict = ime_webpy_raw_global;
@@ -611,7 +607,13 @@ function init_webpy_b(target_selector, div_id,odiv) {
     set_cn_punct_webpy_b(true);
 
     const st = ime_webpy_global.state;
-    st.target_el = document.querySelector(target_selector);
+    
+    if (typeof target_selector == 'string'){
+        st.target_el = document.querySelector(target_selector);
+    } else {
+        st.target_el = target_selector;
+    }
+    
     st.panel_el = odiv.querySelector(".div_panel_webpy_b");
     st.tip_el = odiv.querySelector(".span_tip_webpy_b");
     st.edit_el = odiv.querySelector(".pinyin-edit");
@@ -619,6 +621,7 @@ function init_webpy_b(target_selector, div_id,odiv) {
     st.ime_listener_ref = handle_keydown_webpy_b;
     st.target_el.addEventListener("keydown", st.ime_listener_ref);
     render_panel_webpy_b();
+    bind_pinyin_edit_webpy_b();
 }
 
 function destroy_webpy_b() {
@@ -636,7 +639,6 @@ function destroy_webpy_b() {
     }
 }
 
-
 function hint_webpy_b(){
     return `操作说明：<br>
 · 字母 a-z 累积拼音缓冲；隔音符 <code>'</code> 分隔音节（如 <code>xi'an</code>）<br>
@@ -648,6 +650,8 @@ function hint_webpy_b(){
 }
 
 function style_webpy_b(){
+    //if (typeof ime_webpy_global !== 'undefined'){return;}
+    console.log('执行','style_webpy_b');
     let list_t=[
     '.span_tip_webpy_b {font-size: 14px; color: #336; cursor: pointer; display: inline-block; padding: 4px 8px; border-radius: 6px; background: #eef2fb; }',
     '.span_tip_webpy_b:hover { background: #e2eafb;  }',
@@ -662,11 +666,73 @@ function style_webpy_b(){
     style_generate_b(list_t,true);
 }
 
+function move_webpy_b(div_id,ospan){
+    make_draggable_b(document.getElementById(div_id),ospan);
+}
+
+function bind_pinyin_edit_webpy_b() {
+    const st = ime_webpy_global.state;
+    // 增加空判断，防止DOM不存在时报错
+    if (!st.tip_el || !st.edit_el) {
+        console.warn("bind_pinyin_edit_webpy_b tip_el/edit_el 为空，跳过绑定");
+        return;
+    }
+
+    st.tip_el.onclick = () => {
+        open_edit_webpy_b(); //复用已经写好的open_edit_webpy_b，不要重复写代码
+    };
+
+    st.edit_el.oninput = () => {
+        st.pinyin_buf = st.edit_el.value.toLowerCase();
+        query_candidate_webpy_b();
+    };
+
+    st.edit_el.onblur = () => {
+        if (ime_webpy_global.suppress_edit_blur) return;
+        close_edit_webpy_b(true);
+    };
+
+    st.edit_el.onkeydown = (e) => {
+        const key = e.key;
+        if(key === "Enter"){
+            e.preventDefault();
+            e.stopImmediatePropagation(); //加上这句防止事件穿透到外层textarea
+            close_edit_webpy_b(true);
+            // 提交第0项（拼音原串）上屏
+            commit_candidate_webpy_b(0);
+            st.target_el.focus();
+            return;
+        }
+        if(key === "Escape"){
+            e.preventDefault();
+            close_edit_webpy_b(false);
+            st.target_el.focus();
+            return;
+        }
+        //编辑框内数字选词
+        if(/^[1-9]$/.test(key)){
+            const num = Number(key)-1;
+            const pos = st.cur_page * ime_webpy_global.config.page_size + num;
+            if(pos < st.candidates.length){
+                e.preventDefault();
+                commit_candidate_webpy_b(pos);
+            }
+        }
+    };
+}
+
 function button_generate_webpy_b(event,input_query_str,div_id){
     destroy_webpy_b();
+    if (input_query_str===''){
+        console.log('未指定input_query_str');
+        return;
+    }
+    
     let bljg=`
 <div>
-<span class="span_tip_webpy_b">点击此处编辑拼音</span><span class="oblong_box" style="color:red;" onclick="destroy_webpy_b();">✕</span>
+<span class="span_tip_webpy_b">点击此处编辑拼音</span>
+<span class="oblong_box" style="color:red;" onclick="move_webpy_b('${div_id}',this);">✥​</span>
+<span class="oblong_box" style="color:red;" onclick="destroy_webpy_b();">✕</span>
 <input type="text" class="pinyin-edit" autocomplete="off">
 </div>
 <div class="div_panel_webpy_b"></div>
