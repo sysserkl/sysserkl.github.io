@@ -407,6 +407,10 @@ function markdown2html_klr2(is_reverse=false){
         ostatus.value=blhtml;
         var odiv=document.getElementById('divhtml');
         odiv.innerHTML=blhtml;
+        var oas=odiv.querySelectorAll('a');
+        for (let one_a of oas){
+            one_a.setAttribute('onmousedown','this.style.backgroundColor=\''+scheme_global['pink']+'\';')
+        }
         odiv.scrollIntoView();
     }
 }

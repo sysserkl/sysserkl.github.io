@@ -2475,5 +2475,25 @@ coparent
 sight-seer
 sightsaw
 Stillwater
+mercy killing
+award-winning
+childproof
+churchgoer
+employable
+Galileo
+glassmaker
+hemisphere
+inaudibly
+innkeeper
+Markov
+multicultural
+protectionist
+shewbread
+showerhead
+winemaking
+laundrymen
+efficaciousness
+efficaciously
+album-oriented
 
 `.trim().split('\n');

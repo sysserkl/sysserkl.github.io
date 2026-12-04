@@ -3322,3 +3322,15 @@ function make_draggable_b(container, handle) {
     // 销毁标记，防止重复解绑报错
     let is_destroyed = false;
 }
+
+function dom_is_visible_b(element){
+    while (element) {
+        if (element.nodeType === 1) {
+            if (window.getComputedStyle(element).display === 'none') {return false;}
+            //getComputedStyle用来获取元素“浏览器最终计算并准备渲染的样式”，是判断真实可见性的核心 API。
+            //getComputedStyle会强制浏览器进行样式重算（reflow），频繁调用可能影响性能。
+        }
+        element = element.parentNode;
+    }
+    return true;
+}

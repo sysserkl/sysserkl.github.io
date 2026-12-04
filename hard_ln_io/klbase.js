@@ -5283,8 +5283,10 @@ function load_web_py_b(event,input_query_str='',div_id='div_ime_webpy'){
     function sub_load_web_py_b_fn_tag(csquery){
         var odoms=document.querySelectorAll(csquery);
         for (let one_textarea of odoms){
-            if (one_textarea.getAttribute('id') && one_textarea.style.display!=='none'){
-                return '#'+one_textarea.getAttribute('id');
+            if (one_textarea.getAttribute('id')){
+                if (dom_is_visible_b(one_textarea)){  //(one_textarea.style.display!=='none'){
+                    return '#'+one_textarea.getAttribute('id');
+                }
             }
         }
         return '';

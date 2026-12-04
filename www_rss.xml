@@ -8,52 +8,408 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Thu, 03 Dec 2026 08:18:17 +0800</lastBuildDate>
-<item><title>沃伦·巴菲特去世，享年 96 岁 - Solidot</title><link>https://www.solidot.org/story?sid=86047</link></item>
-<item><title>亚马逊发布其首个开放权重模型 Ergo - Solidot</title><link>https://www.solidot.org/story?sid=86048</link></item>
-<item><title>Steam 用户中使用 Linux 比例达到 4.18% - Solidot</title><link>https://www.solidot.org/story?sid=86051</link></item>
-<item><title>11 月成为有记录以来首个升温突破 2℃ 的月份 - Solidot</title><link>https://www.solidot.org/story?sid=86052</link></item>
-<item><title>2026 年美国人口预计历史上首次减少 - Solidot</title><link>https://www.solidot.org/story?sid=86053</link></item>
-<item><title>13% 的肺癌患者从未吸过烟 - Solidot</title><link>https://www.solidot.org/story?sid=86054</link></item>
-<item><title>在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节 - Solidot</title><link>https://www.solidot.org/story?sid=86055</link></item>
-<item><title>教师在帮助学生解难题上优于 AI - Solidot</title><link>https://www.solidot.org/story?sid=86056</link></item>
-<item><title>全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前 - Solidot</title><link>https://www.solidot.org/story?sid=86057</link></item>
-<item><title>玩家在 Steam 上减少原价购买游戏 - Solidot</title><link>https://www.solidot.org/story?sid=86058</link></item>
-<item><title>Michael Caine 爵士去世，享年 93 岁 - Solidot</title><link>https://www.solidot.org/story?sid=86046</link></item>
-<item><title>VF SCREENING ROOM - Vanity Fair</title><link>https://www.vanityfair.com/screeningroom</link></item>
-<item><title>Jackie Kennedy’s Lost Interview - Vanity Fair</title><link>https://www.vanityfair.com/story/jackie-kennedy-lost-interview</link></item>
-<item><title>The Best TV Shows of 2026 - Vanity Fair</title><link>https://www.vanityfair.com/story/best-tv-shows-2026</link></item>
-<item><title>Hollywood Has a Democratic Kingmaker Vacuum - Vanity Fair</title><link>https://www.vanityfair.com/story/hollywood-democratic-donors-2028-presidential-money-primary</link></item>
-<item><title>The Mastermind - Vanity Fair</title><link>https://www.vanityfair.com/story/the-mastermind</link></item>
-<item><title>The Best Movies of 2026 - Vanity Fair</title><link>https://www.vanityfair.com/story/best-movies-2026</link></item>
-<item><title>Michael Caine, Prolific Oscar Winner and Screen Icon, Dies at 93 - Vanity Fair</title><link>https://www.vanityfair.com/story/michael-caine-dies</link></item>
-<item><title>Sotheby’s Sold the World’s Most Expensive Van Gogh for $190 Million - Vanity Fair</title><link>https://www.vanityfair.com/story/sothebys-sold-the-worlds-most-expensive-van-gogh-for-190-million</link></item>
-<item><title>Joe Biden Has a Lot of Unknown Unknowns - Vanity Fair</title><link>https://www.vanityfair.com/story/joe-biden-unknowns</link></item>
-<item><title>The Style 101 on 007: The Enduring Visual Legacy of James Bond - Vanity Fair</title><link>https://www.vanityfair.com/story/robert-pattinson-james-bond-style-legacy</link></item>
-<item><title>This Emerging Artist Is a Hit Restaurateur - Vanity Fair</title><link>https://www.vanityfair.com/story/this-emerging-artist-is-a-hit-restaurateur</link></item>
-<item><title>Apple, Chase, United Outages: What’s Going On? - Vanity Fair</title><link>https://www.vanityfair.com/story/cybersecurity-outage</link></item>
-<item><title>Pete Hegseth’s War for Survival - Vanity Fair</title><link>https://www.vanityfair.com/story/pete-hegseth-trump-defense-secretary-stephen-miller</link></item>
-<item><title>Silicon Valley’s “Great Man” Problem - Vanity Fair</title><link>https://www.vanityfair.com/story/jensen-huang-nvidia-blip</link></item>
-<item><title>Democrats Plot (and Party) in Washington After Midterms Rout - Vanity Fair</title><link>https://www.vanityfair.com/story/crooked-con-democrats-midterms</link></item>
-<item><title>Jensen Huang’s Potentially Seismic Art Retreat - Vanity Fair</title><link>https://www.vanityfair.com/story/jensen-huang-art-retreat</link></item>
-<item><title>Michael Caine and Shakira Baksh: A Love That Lasted More Than 50 Years: “My Life Is Not Acting or Hollywood. My Family Is My Life.” - Vanity Fair</title><link>https://www.vanityfair.com/story/michael-caine-marriage-to-shakira-baksh</link></item>
-<item><title>Spain’s Center-Right Popular Party Won a Historic Election, But They’ll Need the Far-Right Vox Party to Form a Governing Majority. - Vanity Fair</title><link>https://www.vanityfair.com/story/spanish-2026-election-results-analysis</link></item>
-<item><title>Kate Middleton on How Cancer Changed Her - Vanity Fair</title><link>https://www.vanityfair.com/story/kate-middleton-heal-cancer-documentary</link></item>
-<item><title>Mr. Warren’s Confession - Vanity Fair</title><link>https://www.vanityfair.com/news/2011/02/warren-buffett-201102</link></item>
-<item><title>‘It’s Bono, on Line One’ - Vanity Fair</title><link>https://www.vanityfair.com/news/photos/2007/07/onthecover_slideshow200707</link></item>
-<item><title>The New Establishment 2003 - Vanity Fair</title><link>https://archive.vanityfair.com/article/2003/10/the-new-establishment-2003</link></item>
-<item><title>As Warren&amp;#39;s World Turns - Vanity Fair</title><link>https://www.vanityfair.com/news/2008/05/as-warrens-worl</link></item>
-<item><title>The Last Empire - Vanity Fair</title><link>https://archive.vanityfair.com/article/1997/11/the-last-empire</link></item>
-<item><title>Trump Says Pedro Sánchez “Deserves to Lose” as International Leaders React to Spanish Elections - Vanity Fair</title><link>https://www.vanityfair.com/story/international-leaders-spanish-elections-reaction</link></item>
-<item><title>Kerry Kennedy on RFK Jr.: “We Were Very Close, but He Changed” - Vanity Fair</title><link>https://www.vanityfair.com/story/kerry-kennedy-interview-rfk-jr</link></item>
-<item><title>Artificial Intelligentsia - Vanity Fair</title><link>https://www.vanityfair.com/story/worlds-top-literary-scholars-targeted-by-chinese-spy-op</link></item>
-<item><title>The Mysterious Private Meeting Between King Charles III and Prince Harry at Balmoral - Vanity Fair</title><link>https://www.vanityfair.com/story/prince-harry-king-charles-iii-meeting</link></item>
-<item><title>Debutantes Debut at Le Bal 2026 - Vanity Fair</title><link>https://www.vanityfair.com/photos/le-bal-2026</link></item>
-<item><title>Prince William Reportedly Wants to Strip Prince Harry of His Titles - Vanity Fair</title><link>https://www.vanityfair.com/story/prince-william-prince-harry-titles</link></item>
-<item><title>Decoding Kate Middleton’s “Tourdrobe” for Her Trip to India - Vanity Fair</title><link>https://www.vanityfair.com/story/kate-middleton-india-trip-fashion</link></item>
-<item><title>The World Held Its Breath When Hannah Kobayashi Went Missing. She’s Finally Ready to Share Her Story. - Vanity Fair</title><link>https://www.vanityfair.com/story/vanity-fair-notorious-dick-wolf</link></item>
-<item><title>Alma Reville, Alfred Hitchcock’s Wife Who Sacrificed Her Career for His - Vanity Fair</title><link>https://www.vanityfair.com/story/alfred-hitchcock-wife-alma-reville</link></item>
-<item><title>Who Killed Bryan Walker and Michelle Min? - Vanity Fair</title><link>https://www.vanityfair.com/story/bryan-walker-michelle-min-deaths-bryn-walker</link></item>
-<item><title>American Courts Could Learn a Lot From the Russell Brand Trial - Vanity Fair</title><link>https://www.vanityfair.com/story/russell-brand-trial-verdict-guilty</link></item>
-<item><title>A New Looksmaxxing Documentary Exposes the Details of Two Biohacking Influencers’ Shocking Deaths - Vanity Fair</title><link>https://www.vanityfair.com/story/looksmaxxing-documentary-hulu-clavicular-tony-huge-director-interview</link></item>
+<lastBuildDate>Fri, 04 Dec 2026 08:39:27 +0800</lastBuildDate>
+<item><title>Against Gatekeeping - Law &amp; Liberty</title><link>https://lawliberty.org/against-gatekeeping/</link></item>
+<item><title>The Politics of SCOTUS - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/the-politics-of-scotus/</link></item>
+<item><title>Sociology’s Forgotten Traditionalist - Law &amp; Liberty</title><link>https://lawliberty.org/sociologys-forgotten-traditionalist/</link></item>
+<item><title>The New Collectivism - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/the-new-collectivism/</link></item>
+<item><title>Surfshark VPN and Downloader App Hit Back at LaLiga’s EU Piracy Watch List Push - TorrentFreak</title><link>https://torrentfreak.com/surfshark-vpn-and-downloader-app-hit-back-at-laligas-eu-piracy-watch-list-push/</link></item>
+<item><title>HiAnime Operators Jailed for Up to 10 Years, Mostly for Laundering Ad Revenue - TorrentFreak</title><link>https://torrentfreak.com/hianime-operators-jailed-for-up-to-10-years-mostly-for-laundering-ad-revenue/</link></item>
+<item><title>Britons Should Open Two Bank Accounts In Case of AI Cyberattacks, Says Minister - Slashdot</title><link>https://news.slashdot.org/story/26/12/03/2218240/britons-should-open-two-bank-accounts-in-case-of-ai-cyberattacks-says-minister</link></item>
+<item><title>Critical 21-Year-Old Linux Flaw Lets Hackers Bypass IPv6 Firewall Rules - Slashdot</title><link>https://it.slashdot.org/story/26/12/03/2213233/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules</link></item>
+<item><title>China&amp;#39;s DeepSeek Sets Limits On Open-Source Models - Slashdot</title><link>https://news.slashdot.org/story/26/12/03/2057211/chinas-deepseek-sets-limits-on-open-source-models</link></item>
+<item><title>China Seeks To Regulate Relationships Between Humans and Robots - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/03/2052224/china-seeks-to-regulate-relationships-between-humans-and-robots</link></item>
+<item><title>Huang Says He Had Security Clearance But Did Not Report His Affair - Slashdot</title><link>https://yro.slashdot.org/story/26/12/03/2038237/huang-says-he-had-security-clearance-but-did-not-report-his-affair</link></item>
+<item><title>Apple Faces Shortage of iPhone Duo Screens After Displays Crack - Slashdot</title><link>https://mobile.slashdot.org/story/26/12/03/1841242/apple-faces-shortage-of-iphone-duo-screens-after-displays-crack</link></item>
+<item><title>Steam On Linux Use Back Above 4% During November 2026 - Slashdot</title><link>https://linux.slashdot.org/story/26/12/03/1749211/steam-on-linux-use-back-above-4-during-november-2026</link></item>
+<item><title>Court Forces Kalshi To Stop Offering Underage Sports Gambling In New York - Slashdot</title><link>https://yro.slashdot.org/story/26/12/03/072238/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york</link></item>
+<item><title>US Tech Companies Tell Organizations To Migrate To Advanced Encryption ASAP - Slashdot</title><link>https://it.slashdot.org/story/26/12/03/0648257/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-asap</link></item>
+<item><title>recent advisory - Slashdot</title><link>https://yro.slashdot.org/story/26/12/02/1758224/nsa-advises-immediate-transition-to-post-quantum-cryptography</link></item>
+<item><title>Independent Scientists Find No Lead Contamination After Iowa Army Blast - Slashdot</title><link>https://news.slashdot.org/story/26/12/03/0521246/independent-scientists-find-no-lead-contamination-after-iowa-army-blast</link></item>
+<item><title>World&amp;#39;s Largest Wildlife Crossing Opens In California - Slashdot</title><link>https://news.slashdot.org/story/26/12/03/059258/worlds-largest-wildlife-crossing-opens-in-california</link></item>
+<item><title>OpenAI&amp;#39;s Nonprofit Becomes Largest US Charity, With $167 Billion - Slashdot</title><link>https://news.slashdot.org/story/26/12/02/2355215/openais-nonprofit-becomes-largest-us-charity-with-167-billion</link></item>
+<item><title>Flock To Cut 28% of Workforce Amid AI &amp;#39;Surveillance State&amp;#39; Backlash - Slashdot</title><link>https://it.slashdot.org/story/26/12/02/2313220/flock-to-cut-28-of-workforce-amid-ai-surveillance-state-backlash</link></item>
+<item><title>Fortnite Finally Comes To Linux - Slashdot</title><link>https://games.slashdot.org/story/26/12/02/2258223/fortnite-finally-comes-to-linux</link></item>
+<item><title>The Most Glaring Contradiction in Jensen Huang&amp;#39;s Testimony - Slashdot</title><link>https://yro.slashdot.org/story/26/12/02/219244/the-most-glaring-contradiction-in-jensen-huangs-testimony</link></item>
+<item><title>US Population Expected To Shrink For First Time In History - Slashdot</title><link>https://news.slashdot.org/story/26/12/01/233222/us-population-expected-to-shrink-for-first-time-in-history?sbsrc=md</link></item>
+<item><title>Ford To End Car Production In Germany After Nearly a Century - Slashdot</title><link>https://tech.slashdot.org/story/26/12/02/0214252/ford-to-end-car-production-in-germany-after-nearly-a-century?sbsrc=md</link></item>
+<item><title>Nvidia Partners With SpaceX On &amp;#39;Kyber Galaxy&amp;#39; Orbital AI System - Slashdot</title><link>https://tech.slashdot.org/story/26/12/02/0454231/nvidia-partners-with-spacex-on-kyber-galaxy-orbital-ai-system?sbsrc=md</link></item>
+<item><title>Gen Z falling for online holiday scams 5 times the rate of baby boomers - Slashdot</title><link>https://slashdot.org/submission/17352745/gen-z-falling-for-online-holiday-scams-5-times-the-rate-of-baby-boomers</link></item>
+<item><title>Fortnite finally comes to Linux - Slashdot</title><link>https://slashdot.org/submission/17352727/fortnite-finally-comes-to-linux</link></item>
+<item><title>Voltron Reboot Trailer Released: First Look at Live-Action Remake of 1980s Serie - Slashdot</title><link>https://slashdot.org/submission/17352707/voltron-reboot-trailer-released-first-look-at-live-action-remake-of-1980s-serie</link></item>
+<item><title>NVIDIA RTX Spark laptops can now run Ubuntu Linux natively - Slashdot</title><link>https://slashdot.org/submission/17352691/nvidia-rtx-spark-laptops-can-now-run-ubuntu-linux-natively</link></item>
+<item><title>QR codes on Lexmark printers in the UK lead to Chinese adult entertainment - Slashdot</title><link>https://slashdot.org/submission/17352687/qr-codes-on-lexmark-printers-in-the-uk-lead-to-chinese-adult-entertainment</link></item>
+<item><title>Microsoft DirectX 12 Update Turbocharges AI Graphics For AMD, Intel And NVIDIA - HotHardware</title><link>https://hothardware.com/news/microsoft-agility-sdk-1-621-shader-model-6-10</link></item>
+<item><title>TZRat Android Malware Secretly Hijacks Phones And Livestreams Your Screen - HotHardware</title><link>https://hothardware.com/news/tzrat-android-malware-livestreams-screen</link></item>
+<item><title>AMD Zen 6 Rumors Clash Over 6GHz Boost Clocks And TSMC 2nm Tech - HotHardware</title><link>https://hothardware.com/news/amd-zen-6-rumors-clash-6ghz-tsmc</link></item>
+<item><title>Microsoft Turns Retail Xbox Consoles Into Devkits And Adds FSR 4.1.2 - HotHardware</title><link>https://hothardware.com/news/retail-xbox-consoles-devkits-fsr-412</link></item>
+<item><title>GameStop&amp;#39;s Game Informer Archive Sparks Outrage As eBay Bids Hit $100 Million - HotHardware</title><link>https://hothardware.com/news/gamestops-game-informer-archive-sparks-outrage-as-ebay-bids-hit-100-million</link></item>
+<item><title>200Hz IPS Gaming On A Budget? Samsung&amp;#39;s Odyssey G3 Falls To $89.99 - HotHardware</title><link>https://hothardware.com/news/200hz-ips-gaming-on-a-budget-samsung-odyssey-g3-falls-89</link></item>
+<item><title>Nikon Z70 Packs A Record 41MP Crop Sensor, 8K Video And 120 FPS Bursts - HotHardware</title><link>https://hothardware.com/news/nikon-z70-packs-record-41mp-crop-sensor-8k-video-and-120-fps-bursts</link></item>
+<item><title>Best Buy&amp;#39;s 4K Blu-Ray Comeback Is A Major Win For Physical Media Fans - HotHardware</title><link>https://hothardware.com/news/best-buy-4k-blu-ray-comeback-major-win-physical-media-fans</link></item>
+<item><title>Amazon Purges AI Chatbot Toys That Told Kids Where To Find Knives And Matches - HotHardware</title><link>https://hothardware.com/news/amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches</link></item>
+<item><title>NVIDIA RTX 5070 Finally Topples Budget RTX 3060 On Steam And It&amp;#39;s No Fluke - HotHardware</title><link>https://hothardware.com/news/nvidia-rtx-5070-topples-budget-rtx-3060-steam-no-fluke</link></item>
+<item><title>AMD Pads Socket AM5 With 7 Budget Zen 4 Ryzen 8000 And Pro Desktop CPUs - HotHardware</title><link>https://hothardware.com/news/amd-socket-am5-ryzen-8000-desktop-cpus</link></item>
+<item><title>Counter-Strike 1.6 Port Turns AutoCAD Into A Playable Vector Dust 2 Arena - HotHardware</title><link>https://hothardware.com/news/counter-strike-port-autocad-dust-2-arena</link></item>
+<item><title>Microsoft&amp;#39;s DirectStorage 1.4 Update Could Cut PC Game Installs In Half - HotHardware</title><link>https://hothardware.com/news/microsoft-directstorage-14-gacl-12-released</link></item>
+<item><title>AMD Zen 6 Leak Teases Major Upgrades To Ryzen Overclocking - HotHardware</title><link>https://hothardware.com/news/amd-zen-6-leak-teases-on-the-fly-overclocking-without-reboot</link></item>
+<item><title>Google&amp;#39;s Latest Pixel Watch 5 Plunges To All-Time Low At 29% Off - HotHardware</title><link>https://hothardware.com/news/google-pixel-watch-5-plunges-all-time-low</link></item>
+<item><title>Fujifilm X-T6 Mirrorless Camera Unleashes 8K Video And 100X AI Gains - HotHardware</title><link>https://hothardware.com/news/fujifilm-x-t6-mirrorless-camera-unleashes-8k-video-and-100x-ai-gains</link></item>
+<item><title>GTA 6 Visuals Draw Backlash After Rockstar&amp;#39;s Update, Patch Notes Expose The Culprit - HotHardware</title><link>https://hothardware.com/news/gta-6-visuals-post-patch-culprit</link></item>
+<item><title>AMD Steers Into Multiyear Waymo Deal To Drive Robotaxis With x86 Chips - HotHardware</title><link>https://hothardware.com/news/amd-multiyear-waymo-deal-drive-robotaxis-x86-chips</link></item>
+<item><title>Google&amp;#39;s December Android 17 Drop Unpacks 7 Upgrades From ASL To 3D Emojis - HotHardware</title><link>https://hothardware.com/news/googles-december-android-17-drop-unpacks-7-upgrades-from-asl-to-3d-emojis</link></item>
+<item><title>Micron 1-Gamma 64GB DDR5 Modules End The High-Capacity Speed Tax - HotHardware</title><link>https://hothardware.com/news/micron-1-gamma-64gb-ddr5-modules-end-capacity-speed-tax</link></item>
+<item><title>Intel Locks In CES 2027 Keynote As MSI Teases Z990 Nova Lake Motherboards - HotHardware</title><link>https://hothardware.com/news/intel-locks-in-ces-2027-keynote-msi-tease-z990-motherboard</link></item>
+<item><title>What NVIDIA CEO Huang Told Congress About China, Chips And Spy Claims - HotHardware</title><link>https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims</link></item>
+<item><title>Valve&amp;#39;s Portal 2 Source Code Leak Uncovers A Hidden Half-Life Surprise - HotHardware</title><link>https://hothardware.com/news/portal-2-source-code-leak-half-life</link></item>
+<item><title>Steam Next Fest Falls To A Flood Of AI Games As Valve Hits Pause - HotHardware</title><link>https://hothardware.com/news/steam-next-fest-ai-games-pause</link></item>
+<item><title>NVIDIA And SpaceX Team Up To Send Vera Rubin AI Supercomputers To Space - HotHardware</title><link>https://hothardware.com/news/nvidia-and-spacex-team-up-to-send-vera-rubin-ai-supercomputers-to-space</link></item>
+<item><title>US Army looks to transform commercial bulldozers for combat - Defense News</title><link>https://www.defensenews.com/land/2026/12/03/us-army-looks-to-transform-commercial-bulldozers-for-combat/</link></item>
+<item><title>US general outlines Gaza peacekeeping deployment of 500 troops - Defense News</title><link>https://www.defensenews.com/global/mideast-africa/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/</link></item>
+<item><title>US Army must hone basics of maps, compasses amid tech frenzy, 2CR top says - Defense News</title><link>https://www.defensenews.com/land/2026/12/03/us-army-must-hone-basics-of-maps-compasses-amid-tech-frenzy-2cr-top-says/</link></item>
+<item><title>How drones and hypersonic missiles are shaping naval radar design - Defense News</title><link>https://defensenews.com/global/europe/2026/12/02/how-drones-and-hypersonic-missiles-are-shaping-naval-radar-design/</link></item>
+<item><title>Estonia would halt Russian attack with heavy losses, IISS wargame finds - Defense News</title><link>https://defensenews.com/global/europe/2026/12/03/estonia-would-halt-russian-attack-with-heavy-losses-iiss-wargame-finds/</link></item>
+<item><title>Pentagon turns cybersecurity focus to weapons systems, operational technology - Defense News</title><link>https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/</link></item>
+<item><title>How deepening ties between Russian-Chinese submarines could impact the US military - Defense News</title><link>https://www.defensenews.com/global/asia-pacific/2026/12/03/how-deepening-ties-between-russian-chinese-submarines-could-impact-the-us-military/</link></item>
+<item><title>NATO commanders see multi-domain operations as antidote to Russian way of war - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/03/nato-commanders-see-multi-domain-operations-as-antidote-to-russian-way-of-war/</link></item>
+<item><title>EU project to link battlefield sensors advances after 8-nation live test - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/</link></item>
+<item><title>US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/</link></item>
+<item><title>US general discusses peacekeeping force in southern Gaza - Defense News</title><link>https://www.defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/</link></item>
+<item><title>US Army revamps recruiting to focus on ‘precision’ screening for high-need jobs - Defense News</title><link>https://www.defensenews.com/land/2026/12/03/us-army-revamps-recruiting-to-focus-on-precision-screening-for-high-need-jobs/</link></item>
+<item><title>US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/</link></item>
+<item><title>这是一份来自普陀山的祝福！“适顺和美”祈福年历。 - 驴行天下_绍兴E网论坛</title><link>http://www.e0575.cn/read.php?tid=11903455</link></item>
+<item><title>绍兴E网论坛帖子处理申请及相关说明（2024版） - 驴行天下_绍兴E网论坛</title><link>http://www.e0575.cn/read.php?tid=11637595</link></item>
+<item><title>闲逛“天下第一财神庙” - 驴行天下_绍兴E网论坛</title><link>http://www.e0575.cn/read.php?tid=11904805</link></item>
+<item><title>求加经常组织活动登山徒步群 - 驴行天下_绍兴E网论坛</title><link>http://www.e0575.cn/read.php?tid=11904365</link></item>
+<item><title>叶家山山上到处都是大大的阴森森的坟茔 - 驴行天下_绍兴E网论坛</title><link>http://www.e0575.cn/read.php?tid=11902051</link></item>
+<item><title>Sustainability - Teen Vogue</title><link>https://www.teenvogue.com/fashion/sustainability</link></item>
+<item><title>Mental Health - Teen Vogue</title><link>https://www.teenvogue.com/lifestyle/mental-health</link></item>
+<item><title>Sex and Relationships - Teen Vogue</title><link>https://www.teenvogue.com/lifestyle/sex-and-relationships</link></item>
+<item><title>All Lifestyle - Teen Vogue</title><link>https://www.teenvogue.com/lifestyle</link></item>
+<item><title>iShowSpeed Is Launching Balun, His Own Sneaker Brand—and Training for the 2028 Olympics - Teen Vogue</title><link>https://www.teenvogue.com/story/i-show-speed-cover-2026</link></item>
+<item><title>Teen Vogue’s 50 Best Dressed of 2026 - Teen Vogue</title><link>https://www.teenvogue.com/story/best-dressed-2026</link></item>
+<item><title>Spotify Wrapped 2026: How to See Your Top Songs, Artists, Plus New Features Like Audio Twin - Teen Vogue</title><link>https://www.teenvogue.com/story/spotify-wrapped-2026-how-to-see-your-top-songs-new-features-audio-twin</link></item>
+<item><title>13 Best Chinese Dramas of 2026, Including a Breakout Microdrama - Teen Vogue</title><link>https://www.teenvogue.com/story/best-chinese-dramas-of-2026-including-a-breakout-microdrama#intcid=f7f0d5e8-05ee-4467-a78d-f110256867e5</link></item>
+<item><title>The Best Holiday Gift Ideas - Teen Vogue</title><link>https://www.teenvogue.com/shopping/gift-ideas</link></item>
+<item><title>30 Best Board Games That Will Keep You Entertained for Hours - Teen Vogue</title><link>https://www.teenvogue.com/gallery/best-board-games-for-teens</link></item>
+<item><title>Shop Jillian&amp;#39;s Picks - Teen Vogue</title><link>https://www.teenvogue.com/jillian-selzers-editor-wish-list</link></item>
+<item><title>The 30 Best Teacher Gifts to Show Your Appreciation This Holiday Season - Teen Vogue</title><link>https://www.teenvogue.com/gallery/best-teacher-gifts</link></item>
+<item><title>Is Spotify Wrapped the Perfect Time to Shoot Your Shot? - Teen Vogue</title><link>https://www.teenvogue.com/story/is-spotify-wrapped-the-perfect-time-to-shoot-your-shot</link></item>
+<item><title>Zendaya Is the Latest Celeb to Try the Triangle of Death Piercing Trend - Teen Vogue</title><link>https://www.teenvogue.com/story/zendaya-triangle-of-death-piercing-trend-dune-part-three-premiere-12-3-2026</link></item>
+<item><title>Maddie Ziegler Says ‘It Took a Lot of Work’ to Prove Herself as an Actress - Teen Vogue</title><link>https://www.teenvogue.com/story/in-a-holidaze-actress-maddie-ziegler-as-told-to-essay</link></item>
+<item><title>Why Are We Obsessed With Smelling Like Milk? - Teen Vogue</title><link>https://www.teenvogue.com/story/milk-perfume-trend-dairy-youth-proteinmaxxing-obsession</link></item>
+<item><title>&amp;#39;The Body’s&amp;#39; Y2K Fashion Works Because It’s the Real Thing, No Dupes - Teen Vogue</title><link>https://www.teenvogue.com/story/the-bodys-biblically-accurate-y2k-fashion-came-from-the-closets-of-these-thrifting-influencers</link></item>
+<item><title>TWICE Member Tzuyu’s Viral Bra Is $24 During Victoria’s Secret Black Friday Sale - Teen Vogue</title><link>https://www.teenvogue.com/story/victorias-secret-black-friday-sale</link></item>
+<item><title>The TikTok-Viral Abercrombie &amp; Fitch Sloane Pants Are on Sale Now - Teen Vogue</title><link>https://www.teenvogue.com/story/best-abercrombie-and-fitch-cyber-monday-deals-11-30-2026</link></item>
+<item><title>Hudson Williams&amp;#39; Favorite Ampoule Is Under $8 During Olive Young&amp;#39;s Cyber Monday Sale - Teen Vogue</title><link>https://www.teenvogue.com/story/olive-young-cyber-monday-deals-hudson-williams-11-30-2026</link></item>
+<item><title>Weekly Horoscope Nov. 30-Dec. 6, 2026: Sagittarius Sun Syncs With Saturn Retrograde in Aries - Teen Vogue</title><link>https://www.teenvogue.com/story/weekly-horoscope-nov-30-dec-6-2026</link></item>
+<item><title>The Beauty Tools Worth Investing in on Black Friday - Teen Vogue</title><link>https://www.teenvogue.com/story/the-best-black-friday-beauty-tool-deals-shark-flexstyle-wavytalk-thermal-brush-therabody-wand-and-more</link></item>
+<item><title>29 Best Gifts for Gamers, According to Video Game Enthusiasts - Teen Vogue</title><link>https://www.teenvogue.com/story/best-gifts-for-gamers-according-to-video-game-enthusiasts</link></item>
+<item><title>All the Details Behind Lara Raj&amp;#39;s 21st Birthday Makeup - Teen Vogue</title><link>https://www.teenvogue.com/story/all-the-details-behind-lara-rajs-21st-birthday-makeup</link></item>
+<item><title>These 24 Films &amp; Shows Offer Authentic Depictions of Indigenous People - Teen Vogue</title><link>https://www.teenvogue.com/story/native-american-movies-tv-shows-indigenous-history-culture-thanksgiving</link></item>
+<item><title>The Aritzia Super Puff Is Worth the Hype, Especially If You Snag It on Sale - Teen Vogue</title><link>https://www.teenvogue.com/story/the-aritzia-super-puff-review-price-warmth-features-and-how-to-wash</link></item>
+<item><title>币安律师通过小额比特币支付向黑客递交法庭命令 - Solidot</title><link>https://www.solidot.org/story?sid=86062</link></item>
+<item><title>OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构 - Solidot</title><link>https://www.solidot.org/story?sid=86063</link></item>
+<item><title>《堡垒之夜》支持 Linux - Solidot</title><link>https://www.solidot.org/story?sid=86064</link></item>
+<item><title>科学家发现能抑制食欲的新物质 - Solidot</title><link>https://www.solidot.org/story?sid=86065</link></item>
+<item><title>Steam 11 月发行游戏逾半数使用生成式 AI - Solidot</title><link>https://www.solidot.org/story?sid=86066</link></item>
+<item><title>中国游戏市场收入今年预计突破 3700 亿 - Solidot</title><link>https://www.solidot.org/story?sid=86067</link></item>
+<item><title>亚马逊与 Blue Origin 签订 120 次发射合同 - Solidot</title><link>https://www.solidot.org/story?sid=86068</link></item>
+<item><title>美国男性的睾酮水平过去十年略有上升 - Solidot</title><link>https://www.solidot.org/story?sid=86069</link></item>
+<item><title>DARPA 测试轨道装配和制造 - Solidot</title><link>https://www.solidot.org/story?sid=86070</link></item>
+<item><title>水熊虫如何在无水条件下存活 30 年 - Solidot</title><link>https://www.solidot.org/story?sid=86071</link></item>
+<item><title>NSA 建议立即转向后量子加密 - Solidot</title><link>https://www.solidot.org/story?sid=86060</link></item>
+<item><title>小行星 Bennu 发现含磷化合物 - Solidot</title><link>https://www.solidot.org/story?sid=86059</link></item>
+<item><title>Skip to content - 超能网</title><link>https://www.expreview.com/#content</link></item>
+<item><title>微星EdgeMesa N AI+评测无需订阅也能爽吃Token白饭的神奇小机器 - 超能网</title><link>https://www.expreview.com/111221.html</link></item>
+<item><title>机箱防尘网怎么选才有用又凉快？ - 超能网</title><link>https://www.expreview.com/111987.html</link></item>
+<item><title>航嘉重火力AX1000P(GaN)电源评测 - 超能网</title><link>https://www.expreview.com/111296.html</link></item>
+<item><title>七彩虹将星X16 Pro 2026体验 - 超能网</title><link>https://www.expreview.com/109868.html</link></item>
+<item><title>超能网新版上线文章阅读、账号登录和积分规则全面升级 - 超能网</title><link>https://www.expreview.com/111116.html</link></item>
+<item><title>几何未来Alpha 1000电源测试它真的不是NV公版电源！ - 超能网</title><link>https://www.expreview.com/109786.html</link></item>
+<item><title>台达 AFB1212HJ 性能测试报告FanBench – 047 - 超能网</title><link>https://www.expreview.com/109784.html</link></item>
+<item><title>联力O11 Vision M机箱评测：真正分仓的紧凑“玻璃”房 - 超能网</title><link>https://www.expreview.com/105699.html</link></item>
+<item><title>微软发布DirectStorage 1.4和GACL 1.2：游戏纹理体积最多可压缩50% - 超能网</title><link>https://www.expreview.com/112416.html</link></item>
+<item><title>2026年11月Steam硬件调查报告：RTX 5070独占榜首 - 超能网</title><link>https://www.expreview.com/112386.html</link></item>
+<item><title>华硕Z990主板预告：ROG STRIX、ProArt、TUF GAMING、PRIME等五大系列 - 超能网</title><link>https://www.expreview.com/112369.html</link></item>
+<item><title>微星确认LGA 1954与现有LGA 1851散热器兼容，并放出首款Z990主板预告 - 超能网</title><link>https://www.expreview.com/112348.html</link></item>
+<item><title>威刚XPG推出ARMAX AWAKEN RGB DDR5：采用NIL工艺装饰，面向主流玩家 - 超能网</title><link>https://www.expreview.com/112328.html</link></item>
+<item><title>AOC AGON AG277UXW显示器发布：FHD/4K双模高刷，支持圆偏光技术 - 超能网</title><link>https://www.expreview.com/112317.html</link></item>
+<item><title>OpenAI为ChatGPT上线现场演出搜索功能：面向美国地区账户 - 超能网</title><link>https://www.expreview.com/112308.html</link></item>
+<item><title>传Rapidus推迟量产部分2nm芯片：客户要求提高，延后至2028财年或更晚 - 超能网</title><link>https://www.expreview.com/112296.html</link></item>
+<item><title>三星将第10代V-NAND闪存用于zNAND-O，成本与良品率为制造带来挑战 - 超能网</title><link>https://www.expreview.com/112276.html</link></item>
+<item><title>美光“几乎退出”移动NAND闪存市场，更多地转向AI存储 - 超能网</title><link>https://www.expreview.com/112248.html</link></item>
+<item><title>京东方已投产用于iPad Air的OLED面板：未获苹果认证先排产 - 超能网</title><link>https://www.expreview.com/112233.html</link></item>
+<item><title>《城市 : 天际线2》DLC“公园探险”已发售：Steam国区88元 - 超能网</title><link>https://www.expreview.com/112216.html</link></item>
+<item><title>《雷曼 : 传奇再叙》今天发售：Steam国区168元起，视觉焕新冒险开启 - 超能网</title><link>https://www.expreview.com/112203.html</link></item>
+<item><title>《地铁2039》18分钟实机演示：明年2月5日发售，直抵莫斯科黑暗腹地 - 超能网</title><link>https://www.expreview.com/112193.html</link></item>
+<item><title>AMD预警明年消费级CPU销量下滑：DRAM涨价推高成本，各产品线均受影响 - 超能网</title><link>https://www.expreview.com/112180.html</link></item>
+<item><title>英伟达宣布DGX Spark集群扩至8台，RTX Spark已支持实验性Linux发行版 - 超能网</title><link>https://www.expreview.com/112165.html</link></item>
+<item><title>谷歌发布Gemini 4 Live双语音模型：带来了更快、更自然的实时互动 - 超能网</title><link>https://www.expreview.com/112158.html</link></item>
+<item><title>Jeff Wittich加入AMD执行团队：任高级副总裁兼数据中心GPU业务总经理 - 超能网</title><link>https://www.expreview.com/112148.html</link></item>
+<item><title>2026Q3前五大NAND闪存厂合计营收季增25.2%，AI需求推动增长 - 超能网</title><link>https://www.expreview.com/112134.html</link></item>
+<item><title>英特尔Nova Lake-S旗舰4990X曝光：52核心288MB缓存，基础功耗175W - 超能网</title><link>https://www.expreview.com/112109.html</link></item>
+<item><title>机械革命无界16S 2026笔电上架：搭载Lunar Lake，补贴价3994.15元起 - 超能网</title><link>https://www.expreview.com/112104.html</link></item>
+<item><title>首席玩家推出OVERFLOW OV8S海景房机箱：三面曲线玻璃设计，599元起 - 超能网</title><link>https://www.expreview.com/112064.html</link></item>
+<item><title>CHERRY MX3.0S PRO NBL胖丁主题款上架，官方价499元 - 超能网</title><link>https://www.expreview.com/112071.html</link></item>
+<item><title>AOC AGON PRO AGP257FT显示器上市：原生FHD@1000Hz，售价7999元 - 超能网</title><link>https://www.expreview.com/112092.html</link></item>
+<item><title>动力火车推出GE360散热器：4英寸LCD冷头屏幕，一体式联排风扇，599元 - 超能网</title><link>https://www.expreview.com/112065.html</link></item>
+<item><title>机械革命带来星耀15柔光版：搭载锐龙AI 9 H 365，售价6999元 - 超能网</title><link>https://www.expreview.com/112074.html</link></item>
+<item><title>明基PV2750U显示器上市：4K@120Hz，精准色彩分级，售价9999元 - 超能网</title><link>https://www.expreview.com/112051.html</link></item>
+<item><title>美光带来64GB DDR5 CSODIMM / CUDIMM内存：基于1γ工艺，已提供样品 - 超能网</title><link>https://www.expreview.com/112030.html</link></item>
+<item><title>Nova Lake-S功耗设定曝光：英特尔将单计算模块版PL1与PL2统一为250W - 超能网</title><link>https://www.expreview.com/112015.html</link></item>
+<item><title>多个英伟达合作伙伴准备进军RTX Spark市场：更多紧凑型迷你主机即将到来 - 超能网</title><link>https://www.expreview.com/112002.html</link></item>
+<item><title>LeefenChen 说：看谁还在哭穷🤣 - 超能网</title><link>https://www.expreview.com/112386.html#comment-57672</link></item>
+<item><title>LeefenChen 说：现在前面板有滤网了，以前都是封死的🙄 - 超能网</title><link>https://www.expreview.com/111800.html#comment-57671</link></item>
+<item><title>itck 说：这个ILM有两个版本吗？ 单扣和双扣？ - 超能网</title><link>https://www.expreview.com/112369.html#comment-57670</link></item>
+<item><title>我又不乱来 说：预告好久了 终于也是确定日期了 - 超能网</title><link>https://www.expreview.com/111814.html#comment-57669</link></item>
+<item><title>thesea 说：UI是其次，原来的系统顽疾太多，整体发布系统更新才是本次的重点。 - 超能网</title><link>https://www.expreview.com/111116.html#comment-57668</link></item>
+<item><title>Data journalist and illustrator Mona Chalabi named Public Artist in Residence for NYC - FlowingData</title><link>https://flowingdata.com/2026/12/03/chalabi-artist-nyc/</link></item>
+<item><title>Fast Company - FlowingData</title><link>https://flowingdata.com/tag/fast-company/</link></item>
+<item><title>Starter kit for civic data projects - FlowingData</title><link>https://flowingdata.com/2026/12/03/starter-kit-for-civic-data-projects/</link></item>
+<item><title>Wesley Grubbs - FlowingData</title><link>https://flowingdata.com/tag/wesley-grubbs/</link></item>
+<item><title>How to de-slopify charts - FlowingData</title><link>https://flowingdata.com/2026/12/03/process-416-de-slop/</link></item>
+<item><title>Warren Buffett life told through Wall Street Journal headlines - FlowingData</title><link>https://flowingdata.com/2026/12/02/warren-buffett-life-wsj/</link></item>
+<item><title>Warren Buffett - FlowingData</title><link>https://flowingdata.com/tag/warren-buffett/</link></item>
+<item><title>Heat index indicates if NBA basketball games are worth watching - FlowingData</title><link>https://flowingdata.com/2026/12/02/see-if-nba-basketball-games-are-worth-watching-via-heat-index/</link></item>
+<item><title>Tyler Fisher - FlowingData</title><link>https://flowingdata.com/tag/tyler-fisher/</link></item>
+<item><title>C.J. Robinson - FlowingData</title><link>https://flowingdata.com/tag/c-j-robinson/</link></item>
+<item><title>Maddy Miller - FlowingData</title><link>https://flowingdata.com/tag/maddy-miller/</link></item>
+<item><title>What You Need to Know to Manage Users in Django Admin - Real Python</title><link>https://realpython.com/manage-users-in-django-admin/</link></item>
+<item><title>Iterators and Iterables in Python: Run Efficient Iterations - Real Python</title><link>https://realpython.com/python-iterators-iterables/</link></item>
+<item><title>Async Programming in Python: From Generators to asyncio - Real Python</title><link>https://realpython.com/python-async-features/</link></item>
+<item><title>Python sleep(): How to Add Time Delays to Your Code - Real Python</title><link>https://realpython.com/python-sleep/</link></item>
+<item><title>Introducing RealJS: The Real Python Approach, Now for JavaScript - Real Python</title><link>https://realpython.com/introducing-realjs/</link></item>
+<item><title>Quiz: Python itertools By Example - Real Python</title><link>https://realpython.com/quizzes/python-itertools/</link></item>
+<item><title>Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop - Real Python</title><link>https://realpython.com/quizzes/agentic-loop/</link></item>
+<item><title>Plotting Declarative Charts With Altair - Real Python</title><link>https://realpython.com/courses/plotting-declarative-charts-with-altair/</link></item>
+<item><title>Quiz: Generating Python Tests With AI: A Suite You Can Trust - Real Python</title><link>https://realpython.com/quizzes/ai-python-test-generation/</link></item>
+<item><title>Quiz: What Are Python Wheels and Why Should You Care? - Real Python</title><link>https://realpython.com/quizzes/python-wheels/</link></item>
+<item><title>Quiz: What Are Python Asterisk and Slash Special Parameters For? - Real Python</title><link>https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/</link></item>
+<item><title>The Real Python Podcast – Episode #320: Optimizing Python Performance &amp; Building a Django Static Site - Real Python</title><link>https://realpython.com/podcasts/rpp/320/</link></item>
+<item><title>Quiz: Python Timer Functions: Three Ways to Monitor Your Code - Real Python</title><link>https://realpython.com/quizzes/python-timer/</link></item>
+<item><title>Quiz: Python and TOML: Read, Write, and Configure with tomllib - Real Python</title><link>https://realpython.com/quizzes/python-toml/</link></item>
+<item><title>Quiz: The No AI Slop Manifesto: A Pledge to Own What Agents Ship - Real Python</title><link>https://realpython.com/quizzes/no-ai-slop-manifesto/</link></item>
+<item><title>Quiz: LLM Evaluation in Python: Build an Eval Harness From Scratch - Real Python</title><link>https://realpython.com/quizzes/llm-evaluation/</link></item>
+<item><title>Build an AI Agent From Scratch in Python - Real Python</title><link>https://realpython.com/courses/build-ai-agent-scratch-python/</link></item>
+<item><title>Skip to main content - THE CUT</title><link>https://www.thecut.com/#main-content</link></item>
+<item><title>使用 Delphi 开发 Word COM Add-ins 插件 - 姜乂元 - 博客园</title><link>https://www.cnblogs.com/unjiang/p/23865922</link></item>
+<item><title>LangChain新版-记忆与 RAG：短期、长期、静态上下文全解、MCP - 不吃紫菜 - 博客园</title><link>https://www.cnblogs.com/buchizicai/p/23620311</link></item>
+<item><title>64位下ret2dlresolve详解 - firefly_star - 博客园</title><link>https://www.cnblogs.com/firefly-star/p/23865042</link></item>
+<item><title>把 Agent 做成可控的软件：编排、图工程、长期记忆与自动化评测 - leikooo - 博客园</title><link>https://www.cnblogs.com/leikooo/p/23864976</link></item>
+<item><title>java 中的运行时后门：Unsafe类 - 王若伊_恩赐解脱 - 博客园</title><link>https://www.cnblogs.com/jilodream/p/23864689</link></item>
+<item><title>20261203-APE Chain 2.68 亿代币增发事件：深藏于链层面的回滚缺陷 - ACai_sec - 博客园</title><link>https://www.cnblogs.com/ACaiGarden/p/23864654</link></item>
+<item><title>编程语言与数据库：一件事从硬件走到数据，各层用什么写 - Zw-awa - 博客园</title><link>https://www.cnblogs.com/zw-awa/p/23864479</link></item>
+<item><title>从单体到云原生：一个 10 年 .NET 开发的架构演进复盘 - 六道代码志 - 博客园</title><link>https://www.cnblogs.com/liudao1991/p/23864198</link></item>
+<item><title>Ubuntu20编译FFmpeg4（非常简单） - 程序员欣宸 - 博客园</title><link>https://www.cnblogs.com/bolingcavalry/p/23854878</link></item>
+<item><title>Remotion Skills：用 React 代码做视频，简直太爽了 - 码哥字节 - 博客园</title><link>https://www.cnblogs.com/uniqueDong/p/23863964</link></item>
+<item><title>为什么C++中在构造函数中使用初始化列表更快？ - iou_q - 博客园</title><link>https://www.cnblogs.com/wpure/p/23862480</link></item>
+<item><title>什么是纯向量检索 - FutureAI-Zeng - 博客园</title><link>https://www.cnblogs.com/zjdxr-up/p/23862232</link></item>
+<item><title>Hadoop 3.5+Hive 4.1集群部署实践 - 刘子毅 - 博客园</title><link>https://www.cnblogs.com/liuziyi1/p/23861953</link></item>
+<item><title>为什么Spring要“抛弃”Feign？ - 苏三说技术 - 博客园</title><link>https://www.cnblogs.com/12lisu/p/23861742</link></item>
+<item><title>DBConvertDB：一个自研的 12 种数据库互迁工具，从设计到边界 - 流星泪 - 博客园</title><link>https://www.cnblogs.com/Zhengxue/p/23859289</link></item>
+<item><title>Redis 网络模型 | 命令执行完整流程，从客户端发送到服务端响应的全链路拆解 - IT规划师 - 博客园</title><link>https://www.cnblogs.com/hugogoos/p/23836960</link></item>
+<item><title>评论归因的分界线：能靠加严检验解决的，不该进设计类 - choicesages - 博客园</title><link>https://www.cnblogs.com/choicesages/p/23858928</link></item>
+<item><title>从堆内存 91% 告警到高可用搜索：商城订单系统 Elasticsearch 重构之路 - vivo互联网技术 - 博客园</title><link>https://www.cnblogs.com/vivotech/p/23858373</link></item>
+<item><title>Avalonia 12 代码编辑器性能横评：TKCode.Arc CodeEditor vs AvaloniaEdit 12.0（含深度调优实战） - 239573049 - 博客园</title><link>https://www.cnblogs.com/token-ai/p/23857450</link></item>
+<item><title>百度地图添加标注 Marker 和自定义图标（JSAPI 4.0） - map_3d_vis - 博客园</title><link>https://www.cnblogs.com/map-3d-vis/p/23857309</link></item>
+<item><title>Julian’s Bower Medieval Labyrinth in Alkborough, England - Atlas Obscura</title><link>https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth</link></item>
+<item><title>Dolly’s House in Ketchikan, Alaska - Atlas Obscura</title><link>https://www.atlasobscura.com/places/dollys-house</link></item>
+<item><title>Hôtel Cornavin’s Giant Pendulum Clock in Geneva, Switzerland - Atlas Obscura</title><link>https://www.atlasobscura.com/places/hotel-cornavins-giant-pendulum-clock</link></item>
+<item><title>The Swinery in Bedford, Pennsylvania - Atlas Obscura</title><link>https://www.atlasobscura.com/places/the-swinery</link></item>
+<item><title>Yates Mill in Raleigh, North Carolina - Atlas Obscura</title><link>https://www.atlasobscura.com/places/yates-mill</link></item>
+<item><title>Orrido di Bellano in Bellano, Italy - Atlas Obscura</title><link>https://www.atlasobscura.com/places/orrido-di-bellano</link></item>
+<item><title>‘Two Cultures in Love’ in Madrid, Spain - Atlas Obscura</title><link>https://www.atlasobscura.com/places/two-cultures-in-love</link></item>
+<item><title>Discover Prague’s Hidden Secrets - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/discover-prague-hidden-secrets</link></item>
+<item><title>Flessenscheepjes Museum in Enkhuizen, Netherlands - Atlas Obscura</title><link>https://www.atlasobscura.com/places/flessenscheepjes-museum</link></item>
+<item><title>The Roxy Theater in Muskogee, Oklahoma - Atlas Obscura</title><link>https://www.atlasobscura.com/places/the-roxy-theater-muskogee</link></item>
+<item><title>Église du Graal (Church of the Grail) in Tréhorenteuc, France - Atlas Obscura</title><link>https://www.atlasobscura.com/places/eglise-du-graal-church-of-the-grail</link></item>
+<item><title>13 Retro Diners Serving Up Classic Americana - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/retro-diners-classic-americana</link></item>
+<item><title>Fontaine de Barenton in Paimpont, France - Atlas Obscura</title><link>https://www.atlasobscura.com/places/fontaine-de-barenton</link></item>
+<item><title>Cairns of the Fontaine de Jouvence in Paimpont, France - Atlas Obscura</title><link>https://www.atlasobscura.com/places/cairns-of-the-fontaine-de-jouvence</link></item>
+<item><title>Written by the Wild: How Alberta Inspired Some of Our Time’s Greatest Stories - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/podcast-alberta-written-by-the-wild</link></item>
+<item><title>Chasing Auroras in Northern Alberta - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/chasing-auroras-in-northern-alberta</link></item>
+<item><title>Bigfoot Footprint Records Released: Here’s What We Know - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/bigfoot-footprint-records-released-here-s-what-we-know</link></item>
+<item><title>The Future of Techno Is Being Forged in Monterrey - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/mexico-foundry-electronic-music-festival</link></item>
+<item><title>Podcast: Exploring Alberta’s Rich History in Fiction - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/podcast-exploring-alberta-s-rich-history-in-fiction</link></item>
+<item><title>Podcast: Exploring the Unexpected in Alberta - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/podcast-exploring-the-unexpected-in-alberta-will-ferguson</link></item>
+<item><title>Check Out the Playlist for Our New Book - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/check-out-the-playlist-for-our-new-book</link></item>
+<item><title>Andrew Phung’s Favorite Calgary Spots - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/podcast-andrew-phung-favorite-calgary-spots</link></item>
+<item><title>8 Gargoyles and Grotesques Hiding in Plain Sight - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/strange-gargoyles-and-grotesques-around-the-world</link></item>
+<item><title>Only-in-Anchorage Winter Traditions - Atlas Obscura</title><link>https://www.atlasobscura.com/articles/anchorage-alaska-winter-event-guide</link></item>
+<item><title>can le corbusier&amp;#39;s last building be disassembled and shipped? - designboom</title><link>https://www.designboom.com/architecture/can-le-corbusier-last-building-disassembled-shipped/</link></item>
+<item><title>the spectacle of entry: how concept car designers set entire bodies in motion - designboom</title><link>https://www.designboom.com/technology/car-open-architecture-automotive-entry-doorless-wedge-experimental-concept/</link></item>
+<item><title>before the digital age, artists were already making color move - designboom</title><link>https://www.designboom.com/art/before-digital-age-artists-already-making-color-movement-optical/</link></item>
+<item><title>resembling a geometric flower, 10-meter aluminum lookout frames views in australia’s victorian alps - designboom</title><link>https://www.designboom.com/art/geometric-flower-10-meter-aluminum-lookout-views-australia-victorian-alps-gio-veronesi/</link></item>
+<item><title>living heather roof and poplar bark cladding anchor timber office in dutch heathland - designboom</title><link>https://www.designboom.com/architecture/living-heather-roof-poplar-bark-cladding-timber-office-dutch-heathland-studio-massimo/</link></item>
+<item><title>teenage engineering&amp;#39;s first CD player puts the spinning disc on full display - designboom</title><link>https://www.designboom.com/technology/teenage-engineering-first-cd-player-spinning-disc-display-ep-bc-1/</link></item>
+<item><title>MIAMI ART WEEK 2026 - designboom</title><link>https://www.designboom.com/miami-art-week-2026/</link></item>
+<item><title>audi ZERØ: one sphere and four tubes redefine the electric car through radical geometry - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1199267</link></item>
+<item><title>digital camouflage turns computational noise into wearable shield against AI surveillance - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1201214</link></item>
+<item><title>foldable aluminum beach wagon integrates electric propulsion for soft-sand mobility - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1202650</link></item>
+<item><title>hissy cooling jacket pairs CO₂ cartridges with technical apparel for extreme urban heat - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1205695</link></item>
+<item><title>lassie robot dog pairs quadrupedal mobility with a soft removable knitted suit - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1204467</link></item>
+<item><title>modular audio player is built using repurposed CD-ROM drives - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1202580</link></item>
+<item><title>orphea: a playable 13-key electronic piano that fits into your pocket - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1205459</link></item>
+<item><title>baobab-inspired floating waterfall power plant generates renewable energy off madagascar - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1194003</link></item>
+<item><title>cut, rotated, and suspended concrete pipes create reusable pavilion in mumbai - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1206357</link></item>
+<item><title>frame to folly transforms from carnival gateway to neighborhood teahouse in pittsburgh - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1211429</link></item>
+<item><title>garden divides perkins&amp;will’s são paulo office tower into two stacked volumes - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1208785</link></item>
+<item><title>reclaimed materials sculpt textured children’s play structures in india public park - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1172001</link></item>
+<item><title>studiolowe’s house of timefulness reuses cambridge church ruin for urban hospice care - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1145503</link></item>
+<item><title>two corrugated metal volumes shelter courtyard retreat in mexico&amp;#39;s desert landscape - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1194200</link></item>
+<item><title>an aluminum café table that lifts away from the wall redefines flexible hospitality furniture - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1197446</link></item>
+<item><title>artificial stone produced from recycled textile waste composes furniture collection - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1196363</link></item>
+<item><title>plush long-pile textile wraps tubular yellow steel bench observation.01 - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1196472</link></item>
+<item><title>robotic 3D printed regolith shells compose AENARA’s future mars habitat at powerhouse parramatta - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1213011</link></item>
+<item><title>sculptural lamp transforms acrylic, inox, and opal glass into glowing, iridescent light object - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1183107</link></item>
+<item><title>this mushroom lamp explores mycelium and luffa as composite biomaterial for lighting design - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1196228</link></item>
+<item><title>transparent surfboard uses carbon-fiber ribs and clear panels to reveal the ocean below - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1215251</link></item>
+<item><title>wearable collection repurposes leftover leather powder as translucent composite material - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1173192</link></item>
+<item><title>hug this cuddly toy, and hear the piercing scream of real AI data centers - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1209365</link></item>
+<item><title>red wound and black stitches turn bulldozer scar into land art by the krank in corfu - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1209815</link></item>
+<item><title>ryo yamada&amp;#39;s sea-level installation prediction rises at edinburgh art festival 2026 - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1204474</link></item>
+<item><title>sculptures made of timber and steel occupy raw concrete shell in seoul before demolition - designboom</title><link>https://www.designboom.com/designboom-readers-mark-2026-vote/#vote-1210645</link></item>
+<item><title>herzog &amp; de meuron&amp;#39;s memphis art museum opens on the mississippi riverfront - designboom</title><link>https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/</link></item>
+<item><title>designboom readers mark 2026: meet 36 nominees in architecture, art, design &amp; technology - designboom</title><link>https://www.designboom.com/design/designboom-readers-mark-2026-meet-36-nominees-in-architecture-art-design-technology/</link></item>
+<item><title>pantone reveals aqua splash as its 2027 color of the year - designboom</title><link>https://www.designboom.com/design/pantone-aqua-splash-2027-color-year/</link></item>
+<item><title>studio Mc+G uncovers the forgotten architecture of miami beach&amp;#39;s iconic delano hotel - designboom</title><link>https://www.designboom.com/architecture/studio-mcg-uncovers-the-forgotten-architecture-of-miami-beachs-iconic-delano-hotel/</link></item>
+<item><title>meet ardan, the colorful little robot giving workplace automation a friendlier look - designboom</title><link>https://www.designboom.com/technology/ardan-colorful-little-robot-workplace-automation-friendlier-look-heirloom-verne-robotics/</link></item>
+<item><title>SICIS turns pools into architectural signature using mosaic, glass and light - designboom</title><link>https://www.designboom.com/design/sicis-pools-art-architectural-signature/</link></item>
+<item><title>7,000 flickering mirrors set a giant disco ball in motion on miami beach - designboom</title><link>https://www.designboom.com/art/7000-flickering-mirrors-giant-disco-ball-miami-beach-faena-christopher-joshua-benton/</link></item>
+<item><title>singapore’s artscience museum shows design beyond the human realm - designboom</title><link>https://www.designboom.com/design/artscience-museum-singapore-more-than-human-exhibition/</link></item>
+<item><title>glass roof tiles draw daylight into tato architects&amp;#39; tiny machiya renovation in kyoto - designboom</title><link>https://www.designboom.com/architecture/glass-roof-tiles-daylight-tato-architects-yo-shimada-tiny-machiya-renovation-kyoto-house-sanjo/</link></item>
+<item><title>how marek reichman brings right to slowness to aston martin in architecture - designboom</title><link>https://www.designboom.com/architecture/marek-reichman-aston-martin-architecture/</link></item>
+<item><title>paf atelier turns mixte’s 30th anniversary into walk-through magazine - designboom</title><link>https://www.designboom.com/design/paf-atelier-mixte-magazine-30th-anniversary-exhibition/</link></item>
+<item><title>wind chimes, bone conduction robots and dozens more installations headline DESIGNART TOKYO - designboom</title><link>https://www.designboom.com/design/designart-tokyo-2026/</link></item>
+<item><title>mara rethinks how we furnish modern, flexible office at orgatec 2026 - designboom</title><link>https://www.designboom.com/design/mara-furniture-ecosystem-office-orgatec-2026/</link></item>
+<item><title>podcast: how to create utopia for everyone when architecture scales to the metropolis - designboom</title><link>https://www.designboom.com/architecture/podcast-room-for-utopias-11/</link></item>
+<item><title>learning to move is how we first construct ourselves, and then everything around us - designboom</title><link>https://www.designboom.com/editorials/learning-move-construct-ourselves-everything-around-us-states-of-motion/</link></item>
+<item><title>richard estes captures the shifting perspectives of a city in motion - designboom</title><link>https://www.designboom.com/art/richard-estes-shifting-perspectives-city-motion-camera-sketchbook/</link></item>
+<item><title>who gets to move freely through the city? - designboom</title><link>https://www.designboom.com/architecture/freely-city-urban-mobility-right/</link></item>
+<item><title>thibault drutel on staying still in a place built for movement - designboom</title><link>https://www.designboom.com/architecture/thibault-drutel-place-movement-photography-symmetric-subway-guest-essay/</link></item>
+<item><title>some cars are built for the road, others have much stranger plans - designboom</title><link>https://www.designboom.com/design/cars-road-stranger-plans-experimental-unusual-concept/</link></item>
+<item><title>what we learned: posthuman utopias - designboom</title><link>https://www.designboom.com/design/what-we-learned-posthuman-utopias/</link></item>
+<item><title>anđela zora brnas explores how design can nurture interspecies care - designboom</title><link>https://www.designboom.com/design/andela-zora-brnas-design-interspecies-care-guest-essay/</link></item>
+<item><title>‘we are tiny ecosystems’: iris van herpen on learning to collaborate with nature - designboom</title><link>https://www.designboom.com/design/iris-van-herpen-learning-collaborate-nature-interview/</link></item>
+<item><title>&amp;#39;we protect what we have learned to notice&amp;#39;: jon mccormack&amp;#39;s photographic exploration - designboom</title><link>https://www.designboom.com/art/protect-learned-notice-jon-mccormacks-photography-patterns-natural-world-interview/</link></item>
+<item><title>all 61 stories       → - designboom</title><link>https://www.designboom.com/tag/chapter-posthuman-utopias/</link></item>
+<item><title>twin steeply pitched roofs anchor studio 1408’s near-zero energy U House in romanian forest - designboom</title><link>https://www.designboom.com/architecture/twin-steeply-pitched-roofs-anchor-studio-1408s-near-zero-energy-u-house-in-romanian-forest/</link></item>
+<item><title>salvaged ethiopian taxi becomes a double-sided cinema at art basel miami beach - designboom</title><link>https://www.designboom.com/art/salvaged-ethiopian-taxi-becomes-a-double-sided-cinema-at-art-basel-miami-beach/</link></item>
+<item><title>marcel dzama builds his dream world beneath the moon for miami art week 2026 - designboom</title><link>https://www.designboom.com/art/marcel-dzama-miami-who-loves-moon-cultivist/</link></item>
+<item><title>this typeface lets humans read your words but turns them into gibberish for AI - designboom</title><link>https://www.designboom.com/design/typeface-humans-words-gibberish-sans-ai-artificial-intelligence-rmit-university-eino-korkala-daniel-coull/</link></item>
+<item><title>charred wood sculpts timber undulating installation and sheltered civic seating in norway - designboom</title><link>https://www.designboom.com/architecture/charred-wood-timber-undulating-installation-sheltered-civic-seating-norway-averoy-poetic/</link></item>
+<item><title>PLP Architecture&amp;#39;s maritime-inspired facade shapes NYK&amp;#39;s new tokyo headquarters - designboom</title><link>https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/</link></item>
+<item><title>a swimming pool of oversized pills fills Cj hendry&amp;#39;s pharmacy in miami design district - designboom</title><link>https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/</link></item>
+<item><title>Tracey Emin: A Second Life - designboom</title><link>https://www.designboom.com/events/tracey-emin-a-second-life-2/</link></item>
+<item><title>teamLab: Everything Exists in Infinite Continuity - designboom</title><link>https://www.designboom.com/events/teamlab-everything-exists-in-infinite-continuity/</link></item>
+<item><title>Energies of AI - designboom</title><link>https://www.designboom.com/events/energies-of-ai/</link></item>
+<item><title>Kengo Kuma/KKAA: Earth / Tree - designboom</title><link>https://www.designboom.com/events/kengo-kuma-kkaa-earth-tree/</link></item>
+<item><title>Liu Wei, Speculation - designboom</title><link>https://www.designboom.com/events/liu-wei-speculation/</link></item>
+<item><title>Air Conditioned: Architecture between Comfort and Climate Change - designboom</title><link>https://www.designboom.com/events/air-conditioned-architecture-between-comfort-and-climate-change/</link></item>
+<item><title>Kerry James Marshall: The Histories - designboom</title><link>https://www.designboom.com/events/kerry-james-marshall-the-histories/</link></item>
+<item><title>Jeonghwa Seo: Precise Play - designboom</title><link>https://www.designboom.com/events/jeonghwa-seo-precise-play/</link></item>
+<item><title>how design studios host image-heavy portfolios and large client files without slowdowns - designboom</title><link>https://www.designboom.com/readers/design-studios-image-heavy-portfolios-large-client-files-without-slowdowns-bluevps/</link></item>
+<item><title>stipfold translates parametric pattern interference into robot-tufted XPLD wool carpet - designboom</title><link>https://www.designboom.com/design/stipfold-parametric-pattern-interference-robot-tufted-xpld-wool-carpet-rugster/</link></item>
+<item><title>black soil, snow plains, and beaches become giant speech bubbles in remote chinese landscapes - designboom</title><link>https://www.designboom.com/art/black-soil-snow-plains-beaches-giant-speech-bubbles-remote-chinese-landscapes-lonely-screen-dweller-lin-weijun/</link></item>
+<item><title>ecoLogicStudio maps living multispecies vectorial garden within UNESCO vineyard landscape - designboom</title><link>https://www.designboom.com/art/ecologicstudio-living-multispecies-vectorial-garden-canelli-unesco-vineyard-landscape-piedmont/</link></item>
+<item><title>red spiral stair and steel canopy by studio RE+N transform vacant slab into neighborhood hub in china - designboom</title><link>https://www.designboom.com/architecture/red-spiral-stair-steel-canopy-studio-re-n-vacant-slab-neighborhood-hub-china-youth-commons/</link></item>
+<item><title>nendo on bringing the river-inspired design of france’s TGV INOUI into motion - designboom</title><link>https://www.designboom.com/design/nendo-river-inspired-design-france-tgv-inoui-motion-interview/</link></item>
+<item><title>the architecture of waiting: reimagining train stations as places for public life - designboom</title><link>https://www.designboom.com/architecture/waiting-train-stations-places-public-life/</link></item>
+<item><title>inside the graphic design history of the world’s underground networks - designboom</title><link>https://www.designboom.com/design/graphic-design-world-underground-networks-fonts-maps/</link></item>
+<item><title>japan&amp;#39;s fruit-shaped bus stops offer travelers a sweeter shelter - designboom</title><link>https://www.designboom.com/architecture/japan-fruit-shaped-bus-stops-play-konagai-nagasaki/</link></item>
+<item><title>pink columns, blue tiles, and art deco motifs reshape london underground public toilets - designboom</title><link>https://www.designboom.com/architecture/pink-columns-blue-tiles-art-deco-motifs-london-underground-public-toilets-hugh-broughton-architects-james-lambert-piccadilly-circus-green-park/</link></item>
+<item><title>nik bentel rethinks the lidl supermarket shopping cart to create wire-framed &amp;#39;trolley bag&amp;#39; - designboom</title><link>https://www.designboom.com/design/nik-bentel-studio-lidl-supermarket-shopping-cart-metal-trolley-bag/</link></item>
+<item><title>byung hoon-choi - designboom</title><link>https://www.designboom.com/design/byung-hoon-choi-friedman-benda-voice-silence-interview-04-04-2025/</link></item>
+<item><title>Souleaf wall art visualizes the luminous photosynthetic process - designboom</title><link>https://www.designboom.com/shop/design/souleaf-luminous-wall-art-ilsangisang-11-06-2018/</link></item>
+<item><title>CORKERS FAMILY PACKS: Pop a Bottle. Start a Character. - designboom</title><link>https://www.designboom.com/shop/design/corkers-family-packs-pop-a-bottle-start-a-character-monkey-business-design-11-02-2026/</link></item>
+<item><title>How Street Art Brings Neighborhoods to Life - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/how_street_art_brings_neighborhoods_to_life</link></item>
+<item><title>Want to Flourish? Show More Love and Care - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care</link></item>
+<item><title>The Midterms Show That Bridging Differences Is a Winning Political Strategy - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/the_midterms_show_that_bridging_differences_is_a_winning_political_strategy</link></item>
+<item><title>Your Happiness Calendar for December 2026 - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026</link></item>
+<item><title>Eight Ways to Love Your Imperfect Country - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/eight_ways_to_love_your_imperfect_country</link></item>
+<item><title>Awe-Makers: Designing Cities for Connection - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/awe_makers_designing_cities_for_connection</link></item>
+<item><title>When Your Doctor Prescribes a Visit to an Art Gallery - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/when_your_doctor_prescribes_a_visit_to_an_art_gallery</link></item>
+<item><title>What Happens When Elders Share Their Stories - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/what_happens_when_elders_share_their_stories</link></item>
+<item><title>Six Factors That Support Mental Health for Black Youth - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/six_factors_that_support_mental_health_for_black_youth</link></item>
+<item><title>36 Questions to Spark Intimacy - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/36_questions_to_spark_intimacy_encore</link></item>
+<item><title>How Becoming a Parent Can Change Your Memories of Your Own Parents - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_becoming_a_parent_can_change_your_memories_of_your_own_parents</link></item>
+<item><title>Most Teens Care, So Why Don’t They Always Help? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/most_teens_care_so_why_dont_they_always_help</link></item>
+<item><title>The Surprising Connection Between Grief and Gratitude - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/the_surprising_connection_between_grief_and_gratitude</link></item>
+<item><title>The Science of Kindness and Connection - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/the_science_of_kindness_and_connection</link></item>
+<item><title>Happiness Break: A Practice in Saying Yes - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/happiness_break_a_practice_in_saying_yes</link></item>
+<item><title>How Couples Create Their Own Unique Microcultures - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_couples_create_their_own_unique_microcultures</link></item>
+<item><title>Can Well-Being Give You Two More Years of Life? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/Can_wellbeing_give_you_two_more_years</link></item>
+<item><title>Are You Making This Common Mistake With Grief? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/are_you_making_this_common_mistake_with_grief</link></item>
+<item><title>How India Is Embracing Social-Emotional Learning - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_india_is_embracing_social_emotional_learning</link></item>
+<item><title>How Paternity Leave Policies Help Moms, Babies, and Families - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_paternity_leave_policies_help_moms_babies_and_families</link></item>
+<item><title>The Hidden Power of Knowing Where You Come From - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/the_hidden_power_of_knowing_where_you_come_from</link></item>
+<item><title>How Ideas of Masculinity Might Affect a Country’s Well-Being - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_ideas_of_masculinity_might_affect_a_countrys_wellbeing</link></item>
+<item><title>How Positive Psychology Can Influence Public Policy - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_to_bring_more_psychology_research_into_public_policy</link></item>
+<item><title>Why Sending Reels Is More Meaningful Than You Think - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/why_sending_reels_is_more_meaningful_than_you_think</link></item>
+<item><title>Your Happiness Calendar for November 2026 - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_november_2026</link></item>
+<item><title>Happiness Break: A Meditation to Help You Sit With Grief - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/happiness_break_a_meditation_to_help_you_sit_with_grief</link></item>
+<item><title>Four Practices to Help You Feel More Engaged at Work - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/four_practices_to_help_you_feel_more_engaged_at_work</link></item>
+<item><title>How Young People Are Researching Issues That Matter to Them - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_young_people_are_researching_issues_that_matter_to_them</link></item>
+<item><title>Can You Learn to Feel More Loved? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/can_you_learn_to_feel_more_loved</link></item>
+<item><title>What’s Important to Us When Making Political Decisions? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/whats_important_to_us_when_making_political_decisions</link></item>
+<item><title>What If Thinking About Death Could Make Us Feel More Alive? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/what_if_thinking_about_death_could_make_us_feel_more_alive</link></item>
+<item><title>How to Stay Informed But Not Overwhelmed by Election News - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_to_stay_informed_but_not_overwhelmed_by_election_news</link></item>
+<item><title>Ten TV Series That Highlight the Best in Humanity: 2026 - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/ten_tv_series_that_highlight_the_best_in_humanity_2026</link></item>
+<item><title>What a Fictional Robot Can Teach Us About Care - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/what_a_fictional_robot_can_teach_us_about_care</link></item>
+<item><title>Should We Look to Hunter-Gatherer Societies as Models of Equality? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/should_we_look_to_hunter_gatherer_societies_as_models_of_equality</link></item>
+<item><title>Happiness Break: A Breathing Technique to Help You Relax - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/podcasts/item/happiness_break_a_breathing_technique_to_help_you_relax</link></item>
+<item><title>How Do You Raise Kids to Be Emotionally Mature? - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/how_do_you_raise_kids_to_be_emotionally_mature</link></item>
+<item><title>What My Son Is Learning From Artificial Intelligence - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/what_my_son_is_learning_from_artificial_intelligence</link></item>
+<item><title>How Artificial Intelligence Can Help With Critical Thinking - Greater Good Science Center</title><link>https://greatergood.berkeley.edu/article/item/want_to_use_ai_to_improve_your_work_have_it_disagree_withyou</link></item>
+<item><title>The NSA&amp;#39;s six steps to prepare for post-quantum cryptography - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</link></item>
+<item><title>Man dies after eating cheesesteak, deepening mystery of tick-linked allergy - Ars Technica</title><link>https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/</link></item>
+<item><title>Amazon tightens safety rules after AI toys teach kids about knives and sex - Ars Technica</title><link>https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/</link></item>
+<item><title>Two intact royal tombs discovered in Guatemalan jungle - Ars Technica</title><link>https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/</link></item>
+<item><title>The Apollo 11 memorabilia hiding in Rocky for 50 years - Ars Technica</title><link>https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/</link></item>
+<item><title>Google gives Googlebook OS some much-needed attention in big December update - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/</link></item>
+<item><title>Ukraine’s robot missions and Russian war casualties both reach record highs - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/</link></item>
+<item><title>NSA advises immediate transition to quantum-safe crypto. What you should know. - Ars Technica</title><link>https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/</link></item>
+<item><title>Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/</link></item>
+<item><title>Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/</link></item>
+<item><title>Ford issues massive recall after exhaust leaks kill two - Ars Technica</title><link>https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/</link></item>
+<item><title>Flock&amp;#39;s cameras are everywhere. Its customers are starting to disappear. - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/</link></item>
+<item><title>Cheaper, better, more efficient? Ford’s next hands-free assist. - Ars Technica</title><link>https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/</link></item>
+<item><title>AMD gives Ryzen 8000 lineup a second run with 7 new variants - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/</link></item>
+<item><title>Amazon just broke its own record for the largest launch contract in history - Ars Technica</title><link>https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/</link></item>
+<item><title>Here&amp;#39;s what we know about China&amp;#39;s recent test of a space weapon - Ars Technica</title><link>https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/</link></item>
+<item><title>Our 24 favorite Michael Caine performances - Ars Technica</title><link>https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/</link></item>
+<item><title>Independent testing shows Army detonation didn’t spread lead through Iowa - Ars Technica</title><link>https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/</link></item>
+<item><title>Court forces Kalshi to stop offering underage sports gambling in New York - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/</link></item>
+<item><title>Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost - Ars Technica</title><link>https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/</link></item>
+<item><title>A New Era for the Dawn of Life - Quanta Magazine</title><link>https://www.quantamagazine.org/a-new-era-for-the-dawn-of-life-20261112/</link></item>
+<item><title>The 20 Most Popular Holiday Gifts to Give in 2026 - domino</title><link>https://www.domino.com/style-shopping/top-bought-gifts-2026/</link></item>
+<item><title>Yuki Sugiura - domino</title><link>https://www.domino.com/authors/yuki-sugiura/</link></item>
+<item><title>Olivia Gregory - domino</title><link>https://www.domino.com/authors/olivia-gregory/</link></item>
+<item><title>Astrid Templier - domino</title><link>https://www.domino.com/authors/astrid-templier/</link></item>
+<item><title>Before &amp; Afters - domino</title><link>https://www.domino.com/category/before-after/</link></item>
+<item><title>Katja Greeff - domino</title><link>https://www.domino.com/authors/katja-greeff/</link></item>
+<item><title>Anushca Dalton - domino</title><link>https://www.domino.com/authors/anushca-dalton/</link></item>
+<item><title>A people’s history of cement - Aeon</title><link>https://aeon.co/videos/truth-and-local-legend-blur-in-this-portrait-of-a-cement-boomtown</link></item>
+<item><title>Should women be kings? - Aeon</title><link>https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well</link></item>
+<item><title>She Gave Her White “Hospital” Kitchen Red Marble Countertops for $36 - Apartment Therapy</title><link>https://www.apartmenttherapy.com/temporary-red-marble-kitchen-makeover-37702742?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>The Minimalist Kitchen Decor Kim Kardashian Swears By - Apartment Therapy</title><link>https://www.apartmenttherapy.com/kim-kardashian-olive-ateliers-bread-board-37703272?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>Before Buying Anything New, Try These 3 Living Room Layout Fixes First - Apartment Therapy</title><link>https://www.apartmenttherapy.com/designer-living-room-layout-fixes-37697538?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>This Is the Most Realistic Artificial Christmas Tree I’ve Ever Owned — and It’s - Apartment Therapy</title><link>https://www.apartmenttherapy.com/balsam-hill-bh-fraser-fir-christmas-tree-review-37703355?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>We Surveyed 133 Designers — Here’s What Homes Will Look Like in 2027 - Apartment Therapy</title><link>https://www.apartmenttherapy.com/designers-survey-2027-state-of-home-design-37702685?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>Sam’s Club Is Selling a Cozy 11-Foot Blanket for Only $30 - Apartment Therapy</title><link>https://www.apartmenttherapy.com/sams-club-11-foot-blanket-37703126?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>She Put a Bird Feeder Pole Above a Dining Table, and It Solved a Lighting Issue - Apartment Therapy</title><link>https://www.apartmenttherapy.com/bird-feeder-light-fixture-37703332?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>I Put a $5 IKEA Shoe Rack in My Cluttered Fridge, and It’s the Smartest Storage Trick - Apartment Therapy</title><link>https://www.apartmenttherapy.com/ikea-grejig-shoe-rack-fridge-storage-37701408?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>This Bathroom’s Tile Wasn’t the Problem — Its “Sad, Dirty Brown” Grout Was - Apartment Therapy</title><link>https://www.apartmenttherapy.com/outdated-beige-bathroom-makeover-37702802?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>She Turned a Basic Laundry Room Into a “Lounge-Like” Coffee Bar (It’s So Glam!) - Apartment Therapy</title><link>https://www.apartmenttherapy.com/kate-appiah-laundry-room-into-a-coffee-bar-37702727?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>This Smart Video Doorbell Uses Real Security Pros to Thwart Burglars - Apartment Therapy</title><link>https://www.apartmenttherapy.com/simplisafe-video-doorbell-series-2-review-37699261?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>This Weighted Head Pillow Is So Good, My Husband and I Fight Over It Every Night - Apartment Therapy</title><link>https://www.apartmenttherapy.com/bearaby-overhead-hug-review-37703030?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>Here’s Why the “4-Inch” Rule for Seating Works in Literally Every Room - Apartment Therapy</title><link>https://www.apartmenttherapy.com/designers-four-inch-seating-rule-37701036?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>29 Gifts So Good You’ll Want to Keep Them for Yourself - Apartment Therapy</title><link>https://www.apartmenttherapy.com/best-gifts-to-buy-for-yourself-2026-37699409?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>A 388-Square-Foot Paris Apartment Has 2 Gorgeous Fireplaces and Gold Mirrors - Apartment Therapy</title><link>https://www.apartmenttherapy.com/388-square-foot-renovated-1890-paris-apartment-37699282?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>5 Pro Tricks to Make Your Laundry Room 100x More Functional - Apartment Therapy</title><link>https://www.apartmenttherapy.com/laundry-room-organizing-tips-37702901?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>The Fix for This Bathroom’s Dated Beige Tile Was $20 of Green Contact Paper - Apartment Therapy</title><link>https://www.apartmenttherapy.com/green-contact-paper-bathroom-makeover-37702714?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>Leftover IKEA Curtains Helped Create a Luxurious-Looking $20 DIY Canopy Bed - Apartment Therapy</title><link>https://www.apartmenttherapy.com/sister-parish-inspired-canopy-bed-makeover-37692167?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>Skip the Boring White Elephant — Try This Icelandic Gift Tradition Instead - Apartment Therapy</title><link>https://www.apartmenttherapy.com/icelandic-jolabokafloo-book-exchange-tradition-37700250?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
+<item><title>A Renter Mixed Cottagecore, Antiques, and Dopamine Decor in a 1929 Apartment - Apartment Therapy</title><link>https://www.apartmenttherapy.com/vintage-filled-cottage-style-denver-rental-apartment-37702826?utm_source=RSS&amp;utm_medium=feed&amp;utm_campaign=Category%2FChannel%3A+main</link></item>
 </channel></rss>
