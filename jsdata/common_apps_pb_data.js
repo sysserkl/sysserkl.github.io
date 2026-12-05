@@ -67,6 +67,7 @@ var common_apps_pb_global=[
 ["{{selenium_news}}/html/offline_file_browser.htm","Offline File Browser","💾","0_1"],
 ["{{selenium_news}}/html/photos.htm","photos","📸","5","image"],
 ["{{selenium_news}}/html/poker24.htm","24","🃏","5","game"],
+["{{selenium_news}}/html/pray.htm","pray","🙏","5","game"],
 ["{{selenium_news}}/html/progress.htm","progress","📈","2",""],
 ["{{selenium_news}}/html/proofreader.htm","proofreader","✒","2"],
 ["{{selenium_news}}/html/puzzle.htm","puzzle","𓉔","2","game"],
@@ -112,5 +113,6 @@ var common_apps_pb_global=[
 ["{{selenium_news}}/html/zj_college_search.htm","ZJ College","💯","5","database|education"],
 ["{{selenium_news}}/html/zj_company.htm","ZJ Company","🏭","5","database"],
 ["{{selenium_news}}/module/pdfjs/web/viewer.html","PDF.js","🔖","5","txtbook"],
+
 
 ];

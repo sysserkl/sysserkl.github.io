@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<script src="../hard_ln_io/klbase.js"></script>
+<script>
+klbase_addons_import_js_b(['date'],[],['pray_data.js'],['pray_code.js']);
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#33200f">
+<title>🙏 关圣帝君灵签 · 求签</title>
+<style>
+/* ============ 基础 ============ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+    --font-main: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+    --font-paper: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+    --radius: 10px;
+}
+/* ---------- 配色：古典（朱金木） ---------- */
+body[data-theme="classic"] {
+    --bg:
+        radial-gradient(ellipse at 50% -10%, rgba(216,178,92,.18), transparent 55%),
+        repeating-linear-gradient(90deg, #2c1a10 0 3px, transparent 3px 120px),
+        linear-gradient(180deg, #33200f, #241207 60%, #1a0d05);
+    --fg: #f5e3a8;
+    --muted: rgba(240,214,138,.62);
+    --faint: rgba(240,214,138,.4);
+    --line: rgba(216,178,92,.35);
+    --panel: rgba(0,0,0,.28);
+    --panel-line: rgba(216,178,92,.25);
+    --hover: rgba(216,178,92,.12);
+    --accent: #a4231f;
+    --accent-deep: #7c1512;
+    --gold: #d8b25c;
+    --gold-light: #f0d68a;
+    --btn-fg: #f0d68a;
+    --plaque-bg: linear-gradient(180deg, #a4231f, #7c1512);
+    --plaque-fg: #f0d68a;
+    --plaque-border: #d8b25c;
+    --plaque-shadow: 0 6px 24px rgba(0,0,0,.5), inset 0 0 18px rgba(0,0,0,.35);
+    --paper-bg: radial-gradient(circle at 12% 8%, rgba(0,0,0,.05), transparent 40%), linear-gradient(180deg, #f7e7b0, #eeda9a);
+    --paper-solid: #f7e7b0;
+    --paper-ink: #2b1d10;
+    --paper-accent: #a4231f;
+    --paper-line: rgba(43,29,16,.45);
+    --paper-ring: #e3c98a;
+    --paper-edge: #2b1d10;
+    --weight-1-a: #f1e2b4; --weight-1-b: #d9c289; --weight-2-a: #efe0ad; --weight-2-b: #d3ba7e;
+    --tube-a: #4a2c17; --tube-b: #8a5a33; --tube-c: #b07c46; --tube-line: #2f1a0c;
+    --band-a: #b8322c; --band-b: #8c1d18;
+    --stick-a: #e9c98a; --stick-b: #d9b877; --stick-c: #c9a45e; --stick-line: #8a6a35;
+}
+/* ---------- 配色：现代简约 ---------- */
+body[data-theme="minimal"] {
+    --font-main: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --font-paper: "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+    --bg: linear-gradient(180deg, #ffffff, #f2f2f0 55%, #ebebe9);
+    --fg: #1b1b1d;
+    --muted: #86868b;
+    --faint: #8b8b90;
+    --line: rgba(0,0,0,.1);
+    --panel: rgba(0,0,0,.035);
+    --panel-line: rgba(0,0,0,.08);
+    --hover: rgba(0,0,0,.05);
+    --accent: #1b1b1d;
+    --accent-deep: #000;
+    --gold: #b3b3b8;
+    --gold-light: #6e6e73;
+    --btn-fg: #fff;
+    --plaque-bg: #1b1b1d;
+    --plaque-fg: #ffffff;
+    --plaque-border: #1b1b1d;
+    --plaque-shadow: 0 10px 30px rgba(0,0,0,.14);
+    --paper-bg: #ffffff;
+    --paper-solid: #ffffff;
+    --paper-ink: #17171a;
+    --paper-accent: #c0392b;
+    --paper-line: rgba(0,0,0,.16);
+    --paper-ring: #e8e8e6;
+    --paper-edge: #1b1b1d;
+    --weight-1-a: #ffffff; --weight-1-b: #f4f4f2; --weight-2-a: #fafaf8; --weight-2-b: #ededeb;
+    --tube-a: #efefed; --tube-b: #fafaf8; --tube-c: #ffffff; --tube-line: #d6d6d3;
+    --band-a: #1b1b1d; --band-b: #000000;
+    --stick-a: #ffffff; --stick-b: #f4f4f1; --stick-c: #e9e9e5; --stick-line: #d9d9d5;
+}
+/* ---------- 配色：神秘夜色 ---------- */
+body[data-theme="mystic"] {
+    --bg:
+        radial-gradient(1px 1px at 18% 22%, rgba(255,255,255,.55), transparent 60%),
+        radial-gradient(1px 1px at 72% 12%, rgba(200,220,255,.5), transparent 60%),
+        radial-gradient(1.5px 1.5px at 42% 38%, rgba(255,255,255,.35), transparent 60%),
+        radial-gradient(1px 1px at 86% 62%, rgba(190,210,255,.45), transparent 60%),
+        radial-gradient(1px 1px at 28% 76%, rgba(255,255,255,.32), transparent 60%),
+        radial-gradient(ellipse at 50% 0%, rgba(120,90,220,.35), transparent 60%),
+        linear-gradient(180deg, #0e0b22, #171034 55%, #0b0818);
+    --fg: #ddd8f5;
+    --muted: rgba(206,196,255,.62);
+    --faint: rgba(200,190,255,.38);
+    --line: rgba(150,138,230,.32);
+    --panel: rgba(255,255,255,.05);
+    --panel-line: rgba(150,138,230,.28);
+    --hover: rgba(160,148,255,.14);
+    --accent: #8b74f0;
+    --accent-deep: #5a3fc0;
+    --gold: #9fd8d2;
+    --gold-light: #d8f2ee;
+    --btn-fg: #0e0b22;
+    --plaque-bg: linear-gradient(180deg, #241b4d, #150f30);
+    --plaque-fg: #cfe9e6;
+    --plaque-border: #8b74f0;
+    --plaque-shadow: 0 0 24px rgba(139,116,240,.45), inset 0 0 24px rgba(139,116,240,.2);
+    --paper-bg: radial-gradient(circle at 80% 10%, rgba(139,116,240,.20), transparent 55%), linear-gradient(180deg, #2b2450, #1f1938);
+    --paper-solid: #2b2450;
+    --paper-ink: #f4f1ff;
+    --paper-accent: #a9e6df;
+    --paper-line: rgba(190,180,255,.3);
+    --paper-ring: #3a2f60;
+    --paper-edge: #6a53c8;
+    --weight-1-a: #2c2452; --weight-1-b: #1c1638; --weight-2-a: #251e46; --weight-2-b: #191331;
+    --tube-a: #120f26; --tube-b: #2a2154; --tube-c: #4a3a8c; --tube-line: #0a0716;
+    --band-a: #6f5bd4; --band-b: #43339c;
+    --stick-a: #d6cfee; --stick-b: #bdb4e4; --stick-c: #a49ad8; --stick-line: #6a5aa8;
+}
+/* ---------- 配色：青瓷 ---------- */
+body[data-theme="celadon"] {
+    --bg:
+        radial-gradient(ellipse at 50% -20%, rgba(255,255,255,.9), transparent 60%),
+        linear-gradient(180deg, #f2f6f3, #e6ede8 60%, #dde6e0);
+    --fg: #26362f;
+    --muted: #6d8179;
+    --faint: #8b9c95;
+    --line: rgba(47,107,95,.22);
+    --panel: rgba(255,255,255,.62);
+    --panel-line: rgba(47,107,95,.16);
+    --hover: rgba(47,107,95,.08);
+    --accent: #2f6b5f;
+    --accent-deep: #204f46;
+    --gold: #a6865a;
+    --gold-light: #f4f9f6;
+    --btn-fg: #f4f9f6;
+    --plaque-bg: linear-gradient(180deg, #356f63, #24564b);
+    --plaque-fg: #eef6f2;
+    --plaque-border: #a6865a;
+    --plaque-shadow: 0 8px 26px rgba(32,79,70,.28);
+    --paper-bg: linear-gradient(180deg, #fbfdfa, #eff5f1);
+    --paper-solid: #fbfdfa;
+    --paper-ink: #22322d;
+    --paper-line: rgba(34,50,45,.35);
+    --paper-ring: #cfded8;
+    --paper-edge: #2f6b5f;
+    --weight-1-a: #f2f7f4; --weight-1-b: #e2ece7; --weight-2-a: #eef5f1; --weight-2-b: #dbe7e1;
+    --tube-a: #b9cdc6; --tube-b: #dbe8e2; --tube-c: #f4f9f6; --tube-line: #9db5ac;
+    --band-a: #3c7b6d; --band-b: #26604f;
+    --stick-a: #f6faf7; --stick-b: #e8f0ea; --stick-c: #d7e4dd; --stick-line: #b3c8c0;
+}
+html, body { min-height: 100%; }
+body {
+    font-family: var(--font-main);
+    background: var(--bg);
+    background-attachment: fixed;
+    color: var(--fg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px 12px 44px;
+    transition: background .35s ease, color .35s ease;
+}
+
+/* ============ 顶栏：模式与配色 ============ */
+.topbar {
+    width: 100%; max-width: 900px;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 10px;
+}
+.tabs { display: flex; gap: 6px; background: var(--panel); border: 1px solid var(--panel-line); border-radius: 999px; padding: 4px; }
+.tab {
+    font-family: inherit; font-size: 14px; letter-spacing: .12em; cursor: pointer;
+    padding: 7px 18px; border-radius: 999px; border: none; background: transparent; color: var(--muted);
+    transition: background .2s, color .2s;
+    min-height: 34px;
+}
+.tab.active { background: var(--accent); color: var(--btn-fg); }
+body[data-theme="minimal"] .tab.active { background: #1b1b1d; }
+body[data-theme="celadon"] .tab.active { background: var(--accent); color: #fff; }
+.theme-btn {
+    font-family: inherit; font-size: 13px; letter-spacing: .1em; cursor: pointer;
+    padding: 8px 14px; border-radius: 999px; min-height: 34px;
+    border: 1px solid var(--line); background: transparent; color: var(--muted);
+}
+.theme-btn:active { transform: translateY(1px); }
+
+/* ============ 牌匾 ============ */
+.plaque {
+    border: 3px solid var(--plaque-border);
+    outline: 1px solid var(--line);
+    outline-offset: 4px;
+    background: var(--plaque-bg);
+    color: var(--plaque-fg);
+    padding: 12px 34px;
+    font-size: clamp(21px, 5vw, 32px);
+    letter-spacing: .35em; text-indent: .35em;
+    border-radius: 6px;
+    box-shadow: var(--plaque-shadow);
+    margin-top: 18px;
+    text-align: center;
+}
+.motto { margin-top: 12px; font-size: 13px; letter-spacing: .5em; text-indent: .5em; color: var(--muted); text-align: center; }
+
+/* ============ 摇签舞台 ============ */
+.stage {
+    display: flex; flex-wrap: wrap; gap: 26px;
+    justify-content: center; align-items: flex-end;
+    margin-top: 46px; width: 100%; max-width: 900px;
+}
+.tube-wrap { position: relative; width: 220px; }
+.tube {
+    position: relative; width: 180px; height: 250px; margin: 0 auto;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+    transform-origin: 50% 100%;
+}
+.tube-body {
+    position: absolute; inset: 40px 0 0 0;
+    border-radius: 10px 10px 22px 22px;
+    background: linear-gradient(90deg, var(--tube-a) 0%, var(--tube-b) 18%, var(--tube-c) 40%, var(--tube-b) 62%, var(--tube-a) 100%);
+    box-shadow: inset 0 -18px 30px rgba(0,0,0,.22), 0 14px 30px rgba(0,0,0,.22);
+    border: 2px solid var(--tube-line);
+    overflow: hidden;
+}
+.tube-body::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 26px; height: 34px;
+    background: linear-gradient(180deg, var(--band-a), var(--band-b));
+    border-top: 1px solid var(--gold); border-bottom: 1px solid var(--gold);
+}
+.tube-body::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 0; height: 22px;
+    background: radial-gradient(ellipse at 50% 0%, rgba(0,0,0,.5), transparent 80%);
+}
+.tube-label {
+    position: absolute; top: 33px; left: 50%; transform: translateX(-50%);
+    letter-spacing: .34em; text-indent: .34em; white-space: nowrap;
+    color: var(--gold-light); font-size: 13px; z-index: 3;
+    text-shadow: 0 1px 2px rgba(0,0,0,.35);
+}
+body[data-theme="minimal"] .tube-label { color: #fff; }
+body[data-theme="celadon"] .tube-label { color: #f4f9f6; }
+/* 签支 */
+.sticks { position: absolute; left: 50%; bottom: 190px; transform: translateX(-50%); width: 150px; height: 90px; z-index: 2; pointer-events: none; }
+.stick {
+    position: absolute; bottom: 0; width: 13px; height: 96px;
+    border-radius: 3px 3px 2px 2px;
+    background: linear-gradient(180deg, var(--stick-a) 0 18px, var(--stick-b) 18px 24px, var(--stick-c) 24px);
+    border: 1px solid var(--stick-line);
+    transform-origin: 50% 100%;
+    box-shadow: inset -2px 0 3px rgba(0,0,0,.12);
+}
+.stick .tip { position: absolute; top: 2px; left: 50%; transform: translateX(-50%); width: 7px; height: 14px; border-radius: 2px; background: var(--accent); }
+/* 摇签动画 */
+.tube.shaking { animation: shakeT .12s linear 18; }
+@keyframes shakeT {
+    0% { transform: rotate(-4deg) translateY(0); }
+    25% { transform: rotate(4deg) translateY(-3px); }
+    50% { transform: rotate(-3deg) translateY(1px); }
+    75% { transform: rotate(3deg) translateY(-2px); }
+    100% { transform: rotate(0); }
+}
+.sticks.shaking .stick { animation: stickRattle .16s ease-in-out 14 alternate; }
+@keyframes stickRattle {
+    from { transform: translateY(0) rotate(var(--r,0deg)); }
+    to   { transform: translateY(-9px) rotate(var(--r,0deg)); }
+}
+.fly-stick {
+    position: absolute; left: 50%; bottom: 188px;
+    width: 26px; height: 122px; margin-left: -13px;
+    border-radius: 4px; opacity: 0; pointer-events: none; z-index: 5;
+    background: linear-gradient(180deg, var(--stick-a) 0 20px, var(--stick-b) 20px 26px, var(--stick-c) 26px);
+    border: 1px solid var(--stick-line);
+    box-shadow: 0 8px 18px rgba(0,0,0,.35);
+}
+.fly-stick .num {
+    position: absolute; top: 22px; left: 50%; transform: translateX(-50%);
+    writing-mode: vertical-rl; font-size: 13px; font-weight: 700; color: var(--paper-ink);
+    letter-spacing: .05em;
+}
+.fly-stick.fly { animation: flyUp 1s cubic-bezier(.22,.8,.3,1) forwards; }
+@keyframes flyUp {
+    0%   { opacity: 0; transform: translateY(20px) scale(.9); }
+    22%  { opacity: 1; transform: translateY(-34px) scale(1); }
+    70%  { opacity: 1; transform: translateY(-46px) scale(1.02) rotate(-3deg); }
+    100% { opacity: 0; transform: translateY(-98px) scale(.94) rotate(6deg); }
+}
+
+/* ============ 祈告面板 ============ */
+.ask { flex: 1 1 300px; max-width: 420px; min-width: 260px; }
+.ask h2 { font-size: 17px; color: var(--fg); letter-spacing: .2em; margin-bottom: 12px; opacity: .9; }
+.ask label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; line-height: 1.7; }
+.ask input {
+    width: 100%; font-size: 16px; padding: 11px 12px;
+    background: var(--panel); color: var(--fg);
+    border: 1px solid var(--line); border-radius: 8px;
+    font-family: inherit;
+}
+.ask input::placeholder { color: var(--faint); }
+.ask input:focus { outline: none; border-color: var(--accent); }
+.btns { display: flex; gap: 12px; margin-top: 16px; flex-wrap: wrap; }
+button.primary {
+    font-family: inherit; cursor: pointer; border-radius: 999px;
+    font-size: 17px; letter-spacing: .22em; text-indent: .22em;
+    padding: 13px 34px; min-height: 48px;
+    border: 1px solid var(--plaque-border);
+    background: linear-gradient(180deg, var(--accent), var(--accent-deep));
+    color: var(--btn-fg);
+    box-shadow: 0 6px 18px rgba(0,0,0,.22);
+    transition: transform .1s, filter .2s;
+}
+button.primary:hover { filter: brightness(1.08); }
+button.primary:active { transform: translateY(2px); }
+button.primary:disabled { opacity: .55; cursor: wait; }
+.hint { margin-top: 14px; font-size: 12px; line-height: 1.9; color: var(--faint); }
+
+/* ============ 日历 ============ */
+.cal-wrap { width: 100%; max-width: 900px; margin-top: 26px; display: flex; justify-content: center; }
+.cal {
+    width: 100%; max-width: 460px;
+    background: var(--panel); border: 1px solid var(--panel-line);
+    border-radius: 14px; padding: 16px 14px 14px;
+}
+.cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.cal-title { font-size: 16px; letter-spacing: .14em; }
+.cal-nav {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid var(--line); background: transparent; color: var(--fg);
+    font-size: 16px; line-height: 1; cursor: pointer; font-family: inherit;
+}
+.cal-nav:active { background: var(--hover); }
+.cal-week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-bottom: 6px; }
+.cal-week span { text-align: center; font-size: 12px; color: var(--muted); letter-spacing: .05em; }
+.cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+.cal-day {
+    position: relative; aspect-ratio: 1 / 1; border-radius: 10px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-size: 15px; color: var(--fg); cursor: pointer; border: 1px solid transparent;
+    background: transparent; font-family: inherit; -webkit-tap-highlight-color: transparent;
+    transition: background .15s, border-color .15s;
+}
+.cal-day.blank { visibility: hidden; pointer-events: none; }
+.cal-day:hover, .cal-day:active { background: var(--hover); }
+.cal-day.today { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.cal-day.picked { background: var(--accent); color: var(--btn-fg); }
+.cal-day .dot {
+    width: 4px; height: 4px; border-radius: 50%; background: var(--accent); margin-top: 3px;
+}
+.cal-day.picked .dot { background: var(--btn-fg); }
+.cal-hint { margin-top: 12px; font-size: 12px; line-height: 1.85; color: var(--faint); text-align: center; }
+
+/* ============ 签纸 ============ */
+.overlay {
+    position: fixed; inset: 0; background: rgba(8,5,3,.62);
+    display: none; align-items: flex-start; justify-content: center;
+    padding: 16px; z-index: 50; overflow-y: auto;
+    backdrop-filter: blur(2px);
+}
+.overlay.show { align-items: flex-start; }
+.qpaper { margin: auto; }
+.overlay.show { display: flex; }
+.qpaper {
+    width: min(820px, 96vw);
+    max-height: 92vh; overflow: auto;
+    background: var(--paper-bg);
+    color: var(--paper-ink);
+    border: 2px solid var(--paper-edge);
+    box-shadow: 0 0 0 6px var(--paper-ring), 0 0 0 8px var(--paper-edge), 0 24px 60px rgba(0,0,0,.45);
+    font-family: var(--font-paper);
+    padding: 18px 16px 22px;
+    position: relative;
+    animation: paperIn .45s ease-out;
+    transform-origin: center;
+}
+@keyframes paperIn {
+    from { opacity: 0; transform: translateY(30px) scale(.96); }
+    to   { opacity: 1; transform: none; }
+}
+.qp-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--paper-ink); padding-bottom: 8px; }
+.qp-title { font-size: 19px; letter-spacing: .24em; font-weight: 700; }
+.qp-no { font-size: 15px; letter-spacing: .1em; }
+.qp-date { text-align: center; font-size: 13px; letter-spacing: .18em; color: var(--paper-accent); margin-top: 10px; }
+.qp-levelrow { text-align: center; }
+.qp-level {
+    display: inline-block; margin: 12px auto 4px; padding: 4px 18px;
+    border: 2px solid var(--paper-accent); color: var(--paper-accent);
+    font-size: 23px; letter-spacing: .3em; text-indent: .3em; font-weight: 700;
+    border-radius: 4px; background: transparent;
+}
+.qp-poem {
+    margin: 8px auto 6px; padding: 12px 2px;
+    border-top: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line);
+    display: flex; flex-direction: row-reverse; align-items: flex-start; justify-content: center;
+    gap: .38em;
+    font-size: clamp(17px, 4.4vw, 27px);
+    font-weight: 700;
+}
+.qp-poem .pline {
+    writing-mode: vertical-rl; text-orientation: upright;
+    line-height: 1.5; letter-spacing: .26em; white-space: nowrap;
+}
+.qp-poem .pline:first-child { color: var(--paper-accent); }
+.qp-story { text-align: center; font-size: 15px; color: var(--paper-accent); margin: 6px 0 12px; letter-spacing: .15em; opacity: .85; }
+.qp-sec { border-top: 1px dashed var(--paper-line); padding-top: 10px; margin-top: 10px; }
+.qp-sec h3 { font-size: 14px; letter-spacing: .3em; color: var(--paper-accent); margin-bottom: 6px; }
+.qp-sec p { font-size: 15px; line-height: 1.95; text-align: justify; }
+.qp-wish { margin-top: 12px; font-size: 13px; color: var(--paper-accent); opacity: .8; text-align: center; }
+.qp-close {
+    display: block; margin: 16px auto 0; padding: 10px 30px;
+    font-size: 15px; letter-spacing: .2em; text-indent: .2em; font-family: inherit;
+    background: var(--paper-ink); color: var(--paper-solid); border: 1px solid var(--paper-ink);
+    border-radius: 999px; cursor: pointer; min-height: 42px;
+}
+.qp-main { display: flex; flex-direction: row; align-items: stretch; }
+.qp-poem-col {
+    flex: 0 0 auto; border-right: 2px solid var(--paper-ink);
+    padding: 0 16px 0 0; display: flex; align-items: flex-start; justify-content: center;
+}
+.qp-jie-col { flex: 1 1 auto; padding-left: 16px; }
+.qp-jie-col .qp-sec { border-top: none; padding-top: 0; margin-top: 0; }
+@media (max-width: 560px) {
+    .qp-main { flex-direction: column; }
+    .qp-poem-col { border-right: none; border-bottom: 1px solid var(--paper-ink); padding: 0 0 10px; }
+    .qp-jie-col { padding: 10px 0 0; }
+    .qp-poem { font-size: clamp(17px, 5.6vw, 22px); }
+}
+
+/* ============ 记录 ============ */
+.history { width: 100%; max-width: 900px; margin-top: 36px; }
+.history h2 { font-size: 14px; color: var(--muted); letter-spacing: .3em; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.hlist { margin-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.hitem {
+    display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap;
+    background: var(--panel); border: 1px solid var(--panel-line);
+    border-radius: 10px; padding: 10px 14px; font-size: 14px;
+}
+.hitem .lv { color: var(--accent); font-weight: 700; }
+body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
+.hitem .t { color: var(--faint); font-size: 12px; margin-left: auto; }
+.hempty { color: var(--faint); font-size: 13px; padding: 8px 2px; }
+.footer { margin-top: 34px; font-size: 12px; color: var(--faint); letter-spacing: .1em; text-align: center; line-height: 2; max-width: 760px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body data-theme="classic">
+
+<!-- SECTION: topbar -->
+<div class="topbar">
+    <div class="tabs" role="tablist">
+        <button class="tab active" id="tabDraw" role="tab">摇 签</button>
+        <button class="tab" id="tabCal" role="tab">日 历</button>
+    </div>
+    <button class="theme-btn" id="themeBtn">配色 · 古典</button>
+</div>
+
+<!-- SECTION: header -->
+<div class="plaque">關聖帝君靈簽</div>
+<div class="motto">心誠則靈 · 有求必應</div>
+
+<!-- SECTION: 摇签视图 -->
+<section id="viewDraw">
+    <div class="stage">
+        <div class="tube-wrap">
+            <div class="tube" id="tube" title="点击摇签">
+                <div class="sticks" id="sticks"></div>
+                <div class="tube-body"></div>
+                <div class="tube-label">求 签 筒</div>
+                <div class="fly-stick" id="flyStick"><span class="num" id="flyNum"></span></div>
+            </div>
+        </div>
+        <div class="ask">
+            <h2>焚 香 祈 告</h2>
+            <label for="wish">心中默念所求之事（可写下，也可留空）：</label>
+            <input id="wish" type="text" maxlength="40" placeholder="例：今年事业运如何？">
+            <div class="btns">
+                <button class="primary" id="drawBtn">求 签</button>
+            </div>
+            <p class="hint">民间旧俗：求签前先净手静心，心中只问一事。共三百六十六签，每签四句七言，依签旨给出可行的方法与心法，供民俗文化与自我省思参考，不构成任何现实决策依据。</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION: 日历视图 -->
+<section id="viewCal" hidden>
+    <div class="cal-wrap">
+        <div class="cal">
+            <div class="cal-head">
+                <button class="cal-nav" id="calPrev" aria-label="上一月">‹</button>
+                <div class="cal-title" id="calTitle"></div>
+                <button class="cal-nav" id="calNext" aria-label="下一月">›</button>
+            </div>
+            <div class="cal-week">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+            <p class="cal-hint">点选一日，得当日之签 · 有小圆点者，为此日曾求得之签</p>
+        </div>
+    </div>
+</section>
+
+<!-- SECTION: 记录 -->
+<div class="history">
+    <h2>历 次 求 得</h2>
+    <div class="hlist" id="hlist"></div>
+</div>
+
+<div class="footer">共 366 签 · 签诗四句竖排，由右向左读，解曰列于诗右 · 每签一题，凡事业、财货、学业、婚姻、家庭、身心、交游、居止、行旅、讼事、心性诸事皆有对应<br>依传统签诗体裁新撰，押平声韵，供民俗文化与自我省思参考 · 仅以 HTML/CSS/JavaScript 绘制，未使用任何图片</div>
+
+<!-- SECTION: 签纸 -->
+<div class="overlay" id="overlay">
+    <div class="qpaper" id="qpaper">
+        <div class="qp-head">
+            <span class="qp-title">關聖帝君靈簽</span>
+            <span class="qp-no" id="qpNo"></span>
+        </div>
+        <div class="qp-date" id="qpDate" hidden></div>
+        <div class="qp-levelrow"><span class="qp-level" id="qpLevel"></span></div>
+        <div class="qp-story" id="qpStory"></div>
+        <div class="qp-main">
+            <div class="qp-poem-col"><div class="qp-poem" id="qpPoem"></div></div>
+            <div class="qp-jie-col">
+                <div class="qp-sec">
+                    <h3>解 曰</h3>
+                    <p id="qpJie"></p>
+                </div>
+            </div>
+        </div>
+        <div class="qp-wish" id="qpWish"></div>
+        <button class="qp-close" id="closeBtn">收 签 留 念</button>
+    </div>
+</div>
+<script>
+
+/* ================= 全局状态字典（QIANS 除外，所有全局变量/常量归入此处） ================= */
+let PRAY = {
+    /* 权重（上上/下下稀见，中平常多，合民间签簿吉凶配比） */
+    LEVEL_WEIGHT: { "上上": 6, "大吉": 8, "上吉": 5, "中吉": 4, "中平": 2, "下下": 1 },
+    /* 主题配色 */
+    THEMES: [
+        { id: "classic", name: "古典" },
+        { id: "minimal", name: "简约" },
+        { id: "mystic",  name: "神秘" },
+        { id: "celadon", name: "青瓷" }
+    ],
+    TKEY: "qian-theme",
+    HKEY: "guandi-qian-history",
+    /* DOM refs */
+    themeBtn: null,
+    tabDraw: null,
+    tabCal: null,
+    viewDraw: null,
+    viewCal: null,
+    calTitle: null,
+    calGrid: null,
+    calPrev: null,
+    calNext: null,
+    tube: null,
+    sticksBox: null,
+    flyStick: null,
+    flyNum: null,
+    drawBtn: null,
+    wishInput: null,
+    overlay: null,
+    qpNo: null,
+    qpDate: null,
+    qpLevel: null,
+    qpPoem: null,
+    qpStory: null,
+    qpJie: null,
+    qpWish: null,
+    closeBtn: null,
+    hlist: null,
+    /* 日历状态 */
+    today: null,
+    calY: 0,
+    calM: 0,
+    /* 签筒状态 */
+    busy: false,
+    /* 音效 */
+    actx: null,
+    /* 隐藏的情境索引 */
+    QIAN_INDEX: {}
+};
+
+main_pray();
+</script>
+</body>
+</html>
