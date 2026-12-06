@@ -30,12 +30,12 @@ function day_index_pray(y, m, d) {
     let blno=day_of_year_b(validdate_b([y,m,d].join('-')));
     return blno;
     
-    let n = y * 10000 + m * 100 + d;
-    let h = (n * 2654435761) % 4294967296;
-    h = (h ^ (h >>> 13)) >>> 0;
-    h = (h * 1274126177) % 4294967296;
-    h = (h ^ (h >>> 16)) >>> 0;
-    return (h % 366 + 366) % 366 + 1;
+    //let n = y * 10000 + m * 100 + d;
+    //let h = (n * 2654435761) % 4294967296;
+    //h = (h ^ (h >>> 13)) >>> 0;
+    //h = (h * 1274126177) % 4294967296;
+    //h = (h ^ (h >>> 16)) >>> 0;
+    //return (h % 366 + 366) % 366 + 1;
 }
 
 function qian_by_no_pray(no) {
@@ -174,14 +174,14 @@ function do_draw_pray() {
     }, 2100);
 }
 
-function copy_text_pray(){
-    copy_2_clipboard_b('诗句：\n'+PRAY.qpPoem.innerText+'\n\n意思：'+PRAY.qpJie.innerText+'\n\n要求：首先查看诗句是否押韵（第三句无须押韵）、通顺、平仄、与意思是否相符。没有问题就不用修改。如须修改，在意思不变的情况下，修改诗句使得诗句押韵、通顺，可以直接复制名人诗句，也可以自己编写。');
+function copy_text_pray(csno){
+    copy_2_clipboard_b('诗句：\n'+QIANS[csno-1]['poem']+'\n\n意思：'+QIANS[csno-1]['jie']+'\n\n要求：首先查看诗句是否押韵（第三句无须押韵）、通顺、平仄、与意思是否相符。没有问题就不用修改。如须修改，在意思不变的情况下，修改诗句使得诗句押韵、通顺，可以直接复制名人诗句，也可以自己编写。');
 }
 
 /* ================= 展示签纸 ================= */
 function show_paper_pray(q, opt) {
     opt = opt || {};
-    PRAY.qpNo.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray();'>第" + q.no + "签</span>";
+    PRAY.qpNo.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray("+q.no+");'>第" + q.no + "签</span>";
     PRAY.qpLevel.textContent = q.level + "签";
     PRAY.qpPoem.textContent = "";
     for (let i = 0; i < q.poem.length; i++) {
@@ -210,12 +210,19 @@ function show_paper_pray(q, opt) {
 }
 
 /* ================= 日历取签 ================= */
-function open_day_pray(y, m, d) {
-    let no = day_index_pray(y, m, d);
+function open_day_pray(y=0, m=0, d=0,no=false) {
+    if (no===false){
+        no = day_index_pray(y, m, d);
+    }
+    
     let q = qian_by_no_pray(no);
-    let cnt = history_by_day_pray()[day_key_pray(y, m, d)] || 0;
-    let note = cnt ? "此日曾求得 " + cnt + " 签" : "未曾于此日求签 · 点上方「摇签」可求";
-    show_paper_pray(q, { dateLabel: cn_date_pray(y, m, d), note: note });
+    if (y===0 || m===0 || d===0){
+        show_paper_pray(q);    
+    } else {
+        let cnt = history_by_day_pray()[day_key_pray(y, m, d)] || 0;
+        let note = cnt ? "此日曾求得 " + cnt + " 签" : "未曾于此日求签 · 点上方「摇签」可求";
+        show_paper_pray(q, { dateLabel: cn_date_pray(y, m, d), note: note });
+    }
 }
 
 /* ================= 求签记录 ================= */
@@ -227,8 +234,12 @@ function load_history_pray() {
 function save_history_pray(q) {
     let list = load_history_pray();
     list.unshift({ no: q.no, level: q.level, theme: q.theme, ts: Date.now() });
-    if (list.length > 12) list.length = 12;
-    try { localStorage.setItem(PRAY.HKEY, JSON.stringify(list)); } catch (e) {}
+    if (list.length > 12){
+        list.length = 12;
+    }
+    try {
+        localStorage.setItem(PRAY.HKEY, JSON.stringify(list));
+    } catch (e) {}
     render_history_pray();
 }
 
@@ -249,7 +260,8 @@ function render_history_pray() {
         let it = document.createElement("div");
         it.className = "hitem";
         let a = document.createElement("span");
-        a.textContent = "第" + list[i].no + "签";
+        a.innerHTML = "<span style='cursor:pointer;' onclick='open_day_pray(0,0,0,"+list[i].no+");'>第" + list[i].no + "签</span>";
+        
         let b = document.createElement("span");
         b.className = "lv";
         b.textContent = list[i].level;
@@ -273,6 +285,7 @@ function find_by_tag_pray(tag) {
 /* ================= 初始化 DOM refs ================= */
 function init_dom_pray() {
     PRAY.themeBtn = document.getElementById("themeBtn");
+    PRAY.allBtn = document.getElementById("allBtn");    
     PRAY.tabDraw = document.getElementById("tabDraw");
     PRAY.tabCal = document.getElementById("tabCal");
     PRAY.viewDraw = document.getElementById("viewDraw");
@@ -324,6 +337,9 @@ function bind_events_pray() {
         for (let i = 0; i < PRAY.THEMES.length; i++) if (PRAY.THEMES[i].id === cur) idx = i;
         apply_theme_pray(PRAY.THEMES[(idx + 1) % PRAY.THEMES.length].id);
     });
+    PRAY.allBtn.addEventListener("click", function () {
+        show_qian_range_pray(1, 366, 6);
+    });
     PRAY.tabDraw.addEventListener("click", function () { set_mode_pray("draw"); });
     PRAY.tabCal.addEventListener("click", function () { set_mode_pray("cal"); });
     PRAY.calPrev.addEventListener("click", function () {
@@ -358,6 +374,7 @@ function build_qian_index_pray() {
 /* ================= 入口 ================= */
 function main_pray() {
     init_dom_pray();
+    character_2_icon_b('🙏');    
     PRAY.today = new Date();
     PRAY.calY = PRAY.today.getFullYear();
     PRAY.calM = PRAY.today.getMonth() + 1;
@@ -373,4 +390,167 @@ function main_pray() {
     window.showPaper = show_paper_pray;
     window.openDay = open_day_pray;
     window.dayIndex = day_index_pray;
+    window.showQianRange = show_qian_range_pray;
+}
+
+
+/* ================= 全部展示指定 no 范围的签（整页铺开，样式同单签） =================
+ * startNo : 起始签号（可省略，默认 1）
+ * endNo   : 结束签号（可省略，则只展示 startNo 一支；传 "all" 展示全部）
+ * col     : 每行列数；0/省略 = 自动铺满
+ * opt     : { minW: 200 } 自动模式下每张签的基准宽度
+ * ------------------------------------------------------------------
+ * showQianRange();                  // 全部
+ * showQianRange(1, 10);             // 第 1~10 签
+ * showQianRange(1, 100, 4);         // 固定 4 列
+ * showQianRange(1, 100, 0, {minW:260});
+ */
+function show_qian_range_pray(startNo, endNo, col, opt) {
+    opt = opt || {};
+    var minW = Number(opt.minW) > 0 ? Number(opt.minW) : 200;
+
+    var lo, hi;
+    if (startNo === undefined || startNo === null || startNo === "") { lo = 1; hi = null; }
+    else if (endNo === "all") { lo = Number(startNo) || 1; hi = null; }
+    else { lo = Number(startNo); hi = Number(endNo); }
+    if (isNaN(lo)) lo = 1;
+    if (hi === null || isNaN(hi)) hi = 100000;
+    if (lo > hi) { var t = lo; lo = hi; hi = t; }
+
+    var picked = [];
+    for (let i = 0; i < QIANS.length; i++) {
+        var no = Number(QIANS[i].no);
+        if (no >= lo && no <= hi) picked.push(QIANS[i]);
+    }
+    picked.sort(function (a, b) { return Number(a.no) - Number(b.no); });
+    if (!picked.length) { alert("该范围内没有签"); return picked; }
+
+    var mask = document.getElementById("qianWallMask");
+    if (!mask) {
+        mask = document.createElement("div");
+        mask.id = "qianWallMask";
+        mask.className = "qian-wall-mask";
+        document.body.appendChild(mask);
+    }
+    mask.textContent = "";
+
+    /* 顶栏 */
+    var bar = document.createElement("div");
+    bar.className = "qian-wall-bar";
+    var title = document.createElement("b");
+    title.textContent = "第 " + lo + " ~ " + (hi > 90000 ? "末" : hi) +" 签 · 共 " + picked.length + " 支";
+    var sp = document.createElement("span");
+    sp.className = "sp";
+    var colLabel = document.createElement("span");
+    colLabel.className = "col";
+    colLabel.textContent = " 每行 " + (col && col > 0 ? col : "自动") + " 列 · 宽 " + minW + "px ";
+    
+    var quit = document.createElement("button");
+    quit.type = "button";
+    quit.textContent = "QUIT";
+    quit.onclick = function () { mask.hidden = true; };
+
+    var close = document.createElement("button");
+    close.type = "button";
+    close.textContent = "CLOSE";
+    close.onclick = function () { this.parentNode.parentNode.removeChild(this.parentNode); };
+    
+    bar.appendChild(title); 
+    bar.appendChild(sp); 
+    bar.appendChild(colLabel); 
+    bar.appendChild(quit);
+    bar.appendChild(close);
+    mask.appendChild(bar);
+
+    /* 签纸墙 */
+    var wall = document.createElement("div");
+    wall.className = "qian-wall";
+    wall.style.setProperty("--qw-min", minW + "px");
+    if (col && col > 0) {
+        wall.style.gridTemplateColumns = "repeat(" + col + ",minmax(0,1fr))";
+    }
+    for (let j = 0; j < picked.length; j++) {
+        wall.appendChild(build_qian_paper_pray(picked[j]));
+    }
+    mask.appendChild(wall);
+    mask.hidden = false;                       // 先显示，浏览器才会排版
+
+    equalize_qpaper_height_pray(wall);         // 再统一高度
+
+    var rt;
+    window.addEventListener("resize", function () {
+        clearTimeout(rt);
+        rt = setTimeout(function () {
+            if (mask.hidden) return;           // 关闭状态下量出来全是 0，跳过
+            equalize_qpaper_height_pray(wall);
+        }, 150);
+    });
+
+    return picked;
+}
+
+/* 造一张与单签同构的签纸。不克隆、不设 id，避免 getElementById 只命中第一份 */
+function build_qian_paper_pray(q) {
+    var paper = document.createElement("div");
+    paper.className = "qpaper";
+
+    var no = document.createElement("div");
+    no.className = "qp-no";
+    no.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray("+q.no+");'>第" + q.no + "签</span>";
+
+    var lv = document.createElement("div");
+    lv.className = "qp-level";
+    lv.textContent = (q.level || "") + "签";
+
+    var poem = document.createElement("div");
+    poem.className = "qp-poem";
+    var lines = q.poem || [];
+    for (let i = 0; i < lines.length; i++) {
+        var s = document.createElement("span");
+        s.className = "pline";
+        s.textContent = lines[i];
+        poem.appendChild(s);
+    }
+
+    var story = document.createElement("div");
+    story.className = "qp-story";
+    story.textContent = "所 问 · " + (q.theme || "—");
+
+    var jie = document.createElement("div");
+    jie.className = "qp-jie";
+    jie.textContent = q.jie || "";
+
+    paper.appendChild(no);
+    paper.appendChild(lv);
+    paper.appendChild(poem);
+    paper.appendChild(story);
+    paper.appendChild(jie);
+
+    paper.addEventListener("click", function () {
+        show_paper_pray(q, { note: "第" + q.no + "签 · " + (q.level || "") + "签" });
+    });
+    return paper;
+}
+
+/* 让墙内每张 .qpaper 高度都等于最高那一张（全局等高） */
+function equalize_qpaper_height_pray(wall) {
+    var cards = wall.querySelectorAll(".qpaper");
+    if (!cards.length) return;
+
+    for (let i = 0; i < cards.length; i++) {   // 1) 清掉上次写死的高度
+        cards[i].style.height = "";
+        cards[i].style.minHeight = "";
+    }
+    void wall.offsetHeight;                    // 2) 强制重排，读到真实高度
+
+    var max = 0;                               // 3) 量最高
+    for (let j = 0; j < cards.length; j++) {
+        let h = cards[j].getBoundingClientRect().height;
+        if (h > max) max = h;
+    }
+    if (max < 1) return;
+
+    for (let k = 0; k < cards.length; k++) {   // 4) 统一 min-height，只撑不压
+        cards[k].style.minHeight = Math.ceil(max) + "px";
+    }
 }

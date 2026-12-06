@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <script src="../hard_ln_io/klbase.js"></script>
 <script>
-klbase_addons_import_js_b(['date'],[],['pray_data.js'],['pray_code.js']);
+klbase_addons_import_js_b(['css','date'],[],['pray_data.js'],['pray_code.js']);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#33200f">
-<title>🙏 关圣帝君灵签 · 求签</title>
+<title>关圣帝君灵签 · 求签</title>
 <style>
 /* ============ 基础 ============ */
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -445,6 +445,39 @@ body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
 .hempty { color: var(--faint); font-size: 13px; padding: 8px 2px; }
 .footer { margin-top: 34px; font-size: 12px; color: var(--faint); letter-spacing: .1em; text-align: center; line-height: 2; max-width: 760px; }
 [hidden] { display: none !important; }
+
+
+
+
+
+/* ===== 全部展示：全屏签纸墙 ===== */
+.qian-wall-mask{position:fixed;inset:0;z-index:999;overflow:auto;
+  background:rgba(0,0,0,.45);padding:24px;box-sizing:border-box;
+  display:block;width:100%;height:100%;}
+.qian-wall-mask[hidden]{display:none !important;}
+
+.qian-wall-bar{align-items:center;
+  gap:12px;margin:-24px -24px 16px;padding:10px 16px;
+  background:var(--paper,#fffdf6);border-bottom:1px solid var(--line,#d8c9a8);}
+.qian-wall-bar b{font-size:15px;}
+.qian-wall-bar .sp{flex:1;}
+.qian-wall-bar span.col{opacity:.7;font-size:13px;}
+.qian-wall-bar button{cursor:pointer;padding:4px 12px;border-radius:6px;
+  border:1px solid var(--line,#d8c9a8);background:transparent;}
+
+/* grid + stretch：列数自动，同行等高 */
+.qian-wall{display:grid;gap:18px;width:100%;box-sizing:border-box;
+  grid-template-columns:repeat(auto-fill,minmax(var(--qw-min,200px),1fr));
+  align-items:stretch;}
+
+/* 单张签纸：样式沿用单签 .qpaper，只解除绝对定位并允许被拉伸 */
+.qian-wall .qpaper{position:static;transform:none;cursor:pointer;
+  margin:0;box-sizing:border-box;width:100% !important;
+  min-width:0 !important;max-width:none !important;
+  height:100%;display:flex;flex-direction:column;
+  transition:transform .15s;}
+.qian-wall .qpaper:hover{transform:translateY(-4px);}
+
 </style>
 </head>
 <body data-theme="classic">
@@ -456,6 +489,7 @@ body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
         <button class="tab" id="tabCal" role="tab">日 历</button>
     </div>
     <button class="theme-btn" id="themeBtn">配色 · 古典</button>
+    <button class="theme-btn" id="allBtn">ALL</button>
 </div>
 
 <!-- SECTION: header -->
@@ -551,6 +585,7 @@ let PRAY = {
     HKEY: "guandi-qian-history",
     /* DOM refs */
     themeBtn: null,
+    allBtn: null,
     tabDraw: null,
     tabCal: null,
     viewDraw: null,
