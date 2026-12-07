@@ -338,7 +338,7 @@ function bind_events_pray() {
         apply_theme_pray(PRAY.THEMES[(idx + 1) % PRAY.THEMES.length].id);
     });
     PRAY.allBtn.addEventListener("click", function () {
-        show_qian_range_pray(1, 366, 6);
+        show_qian_range_pray(1, 366, (ismobile_b()?1:6));
     });
     PRAY.tabDraw.addEventListener("click", function () { set_mode_pray("draw"); });
     PRAY.tabCal.addEventListener("click", function () { set_mode_pray("cal"); });
