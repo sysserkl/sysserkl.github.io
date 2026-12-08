@@ -1231,6 +1231,9 @@ function menu_offline_file_browser(){
     var group_list=[
     ['文件列表','file_list_offline_file_browser();',true],
     ['坐标导出','lat_lng_date_get_offline_file_browser();',true],
+    ['横向图片','horizontal_vertical_imgs_offline_file_browser(true);',true],
+    ['纵向图片','horizontal_vertical_imgs_offline_file_browser(false);',true],
+
     ];    
     klmenu1.push(menu_container_b(str_t,group_list,'当前结果：'));
 
@@ -1294,7 +1297,7 @@ function menu_offline_file_browser(){
     ];    
     klmenu_link.push(menu_container_b(str_t,group_list,'光盘柜：'));
     
-    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'💾','20rem','','1rem')+klmenu_b(klmenu2,'🔀','10rem','','1rem')+klmenu_b(klmenu_statistics,'🧮','14rem','','1rem')+klmenu_b(klmenu_config,'⚙','18rem','','1rem')+(is_local_b()?klmenu_b(klmenu_link,'L','16rem','','1rem'):''),'','0rem')+' ');
+    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'💾','26rem','','1rem')+klmenu_b(klmenu2,'🔀','10rem','','1rem')+klmenu_b(klmenu_statistics,'🧮','14rem','','1rem')+klmenu_b(klmenu_config,'⚙','18rem','','1rem')+(is_local_b()?klmenu_b(klmenu_link,'L','16rem','','1rem'):''),'','0rem')+' ');
     
     klmenu_check_b('span_kmg_ofb',true);            
     klmenu_check_b('span_reg_ofb',true);       
@@ -1459,6 +1462,23 @@ function filelist_2_virtual_path_offline_file_browser(only_list=false){
     document.getElementById('div_sub_statistics').innerHTML='<textarea>'+result_t.join('\n').replace(/^wikiuploads\//mg,'{{wikiuploads}}')+'</textarea>';
 }
 
+function horizontal_vertical_imgs_offline_file_browser(is_horizontal=true){
+    if (offline_file_data_current_global.length==0){return;}
+    var result_t=[];
+    for (let item of offline_file_data_current_global){
+        let list_t=item[5].split(/\s+/).slice(0,2);
+        if (list_t.length<2){continue;}
+        list_t[0]=parseInt(list_t[0]);
+        list_t[1]=parseInt(list_t[1]);
+        if (isNaN(list_t[0]) || isNaN(list_t[1])){continue;}
+        if (is_horizontal && list_t[0]<list_t[1]){continue;}
+        if (!is_horizontal && list_t[0]>list_t[1]){continue;}
+        
+        result_t.push(item[0]+'/'+item[1]+item[2]+' /// '+list_t[0]+' '+list_t[1]);
+    }
+    textarea_generate_offline_file_browser(result_t,'textarea_horizontal_vertical_imgs_ofb');
+}
+
 function lat_lng_date_get_offline_file_browser(){
     if (offline_file_data_current_global.length==0){return;}
     var result_t=[];
@@ -1469,18 +1489,23 @@ function lat_lng_date_get_offline_file_browser(){
     }
     result_t.sort();
     
+    let buttons='<span class="aclick" onclick="gpx_offline_file_browser();">保存为GPX文件</span>';
+    textarea_generate_offline_file_browser(result_t,'textarea_lat_lng_date_ofb',buttons);
+}
+
+function textarea_generate_offline_file_browser(csresult,textarea_id,buttons=''){
     var left_str='<p>';
     left_str=left_str+close_button_b('div_statistics','');
-    left_str=left_str+'<span class="aclick" onclick="gpx_offline_file_browser();">保存为GPX文件</span>';
-    var right_str='('+result_t.length+' '+(result_t.length*100/offline_file_data_current_global.length).toFixed(2)+'%)</p>';
+    left_str=left_str+buttons;
+    var right_str='('+csresult.length+' '+(csresult.length*100/offline_file_data_current_global.length).toFixed(2)+'%)</p>';
 
-    var bljg=textarea_with_form_generate_b('textarea_lat_lng_date_ofb','height:10rem;',left_str,'清空,复制,发送到临时记事本,发送地址',right_str);
+    var bljg=textarea_with_form_generate_b(textarea_id,'height:10rem;',left_str,'清空,复制,发送到临时记事本,发送地址',right_str);
 
     var odiv=document.getElementById('div_statistics');
     odiv.innerHTML=bljg;
     odiv.style.display='block';
     odiv.scrollIntoView();
-    document.getElementById('textarea_lat_lng_date_ofb').value=result_t.join('\n');
+    document.getElementById(textarea_id).value=csresult.join('\n');
 }
 
 function gpx_offline_file_browser(){
