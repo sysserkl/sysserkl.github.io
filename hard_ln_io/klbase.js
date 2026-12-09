@@ -495,6 +495,33 @@ function object2array_b(cs_object_array,add_key=false,prefix_remove_len=0){
     return list_t;
 }
 
+function dict_and_list_search_b(csdict,cskey='',csreg=false){
+    [cskey,csreg]=str_reg_check_b(cskey,csreg,true);
+        
+    let result_t=[];
+    let blfound;
+    for (let key in csdict){
+        if (cskey!==''){
+            blfound=str_reg_search_b(key,cskey,csreg);
+            if (blfound==-1){break;}
+            if (blfound){
+                result_t=result_t.concat(csdict[key]);
+            } else {
+                for (let item of csdict[key]){
+                    blfound=str_reg_search_b(item.toString(),cskey,csreg);
+                    if (blfound==-1){break;}
+                    if (blfound){
+                        result_t.push(item); 
+                    }
+                }
+            }
+        } else {
+            result_t=result_t.concat(csdict[key]);
+        }
+    }
+    return result_t;
+}
+
 function create_element_b(cstype,csidname,csstyle,o_div,csafter=true){
     if (csidname!==''){
         var o_new = document.getElementById(csidname);

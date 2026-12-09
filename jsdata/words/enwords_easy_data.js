@@ -2512,6 +2512,18 @@ minifig
 waterscape
 Addison
 Edison
+internationalization
+jellylike
+maiden name
+Nichole
+Nicole
+Ophelia
+semiformal
+southeasterly
+amputee
+factorise
+factorisation
+mini-golf
 
 
 `.trim().split('\n');

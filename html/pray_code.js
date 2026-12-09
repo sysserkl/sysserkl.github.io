@@ -4,7 +4,7 @@ function apply_theme_pray(id) {
     let t = PRAY.THEMES[0];
     for (let i = 0; i < PRAY.THEMES.length; i++) if (PRAY.THEMES[i].id === id) t = PRAY.THEMES[i];
     document.body.setAttribute("data-theme", t.id);
-    PRAY.themeBtn.textContent = "配色 · " + t.name;
+    PRAY.themeBtn.textContent = t.name;
     try { localStorage.setItem(PRAY.TKEY, t.id); } catch (e) {}
 }
 
@@ -26,16 +26,15 @@ function set_mode_pray(mode) {
 
 /* ================= 日签：按日期取签 ================= */
 function day_index_pray(y, m, d) {
-    console.log(y,m,d);
-    let blno=day_of_year_b(validdate_b([y,m,d].join('-')));
-    return blno;
-    
-    //let n = y * 10000 + m * 100 + d;
-    //let h = (n * 2654435761) % 4294967296;
-    //h = (h ^ (h >>> 13)) >>> 0;
-    //h = (h * 1274126177) % 4294967296;
-    //h = (h ^ (h >>> 16)) >>> 0;
-    //return (h % 366 + 366) % 366 + 1;
+    let blno=day_of_year_b(validdate_b([y,m,d].join('-'))); //从1开始 - 保留注释
+    let result_t=[blno];
+    let bllen=QIANS.length;
+    while (blno+366<=bllen){
+        blno=blno+366;
+        result_t.push(blno);
+    }
+    result_t.sort(randomsort_b);
+    return result_t[0];
 }
 
 function qian_by_no_pray(no) {
@@ -137,7 +136,16 @@ function rattle_pray(times, gap) {
 
 /* ================= 加权抽签 ================= */
 function pick_qian_pray() {
-    let total = 0, i;
+    let wish=PRAY.wishInput.value.trim();
+    if (wish.match(/^[0-9]+$/)){
+        let blno=parseInt(wish)-1;
+        if (blno>=0 && blno<QIANS.length){
+            PRAY.wishInput.value='';
+            return QIANS[blno];
+        }
+    }
+    
+    let total = 0;
     for (let i = 0; i < QIANS.length; i++) {
         total += (PRAY.LEVEL_WEIGHT[QIANS[i].level] || 1);
     }
@@ -286,6 +294,7 @@ function find_by_tag_pray(tag) {
 function init_dom_pray() {
     PRAY.themeBtn = document.getElementById("themeBtn");
     PRAY.allBtn = document.getElementById("allBtn");    
+    PRAY.miniBtn = document.getElementById("miniBtn");    
     PRAY.tabDraw = document.getElementById("tabDraw");
     PRAY.tabCal = document.getElementById("tabCal");
     PRAY.viewDraw = document.getElementById("viewDraw");
@@ -337,17 +346,25 @@ function bind_events_pray() {
         for (let i = 0; i < PRAY.THEMES.length; i++) if (PRAY.THEMES[i].id === cur) idx = i;
         apply_theme_pray(PRAY.THEMES[(idx + 1) % PRAY.THEMES.length].id);
     });
+    
     PRAY.allBtn.addEventListener("click", function () {
-        show_qian_range_pray(1, 366, (ismobile_b()?1:6));
+        show_qian_range_pray(1, -1);
     });
+    
+    PRAY.miniBtn.addEventListener("click", function () {
+        mini_qian_pray();
+    });
+    
     PRAY.tabDraw.addEventListener("click", function () { set_mode_pray("draw"); });
     PRAY.tabCal.addEventListener("click", function () { set_mode_pray("cal"); });
     PRAY.calPrev.addEventListener("click", function () {
-        PRAY.calM--; if (PRAY.calM < 1) { PRAY.calM = 12; PRAY.calY--; }
+        PRAY.calM--; 
+        if (PRAY.calM < 1) { PRAY.calM = 12; PRAY.calY--; }
         render_calendar_pray();
     });
     PRAY.calNext.addEventListener("click", function () {
-        PRAY.calM++; if (PRAY.calM > 12) { PRAY.calM = 1; PRAY.calY++; }
+        PRAY.calM++; 
+        if (PRAY.calM > 12) { PRAY.calM = 1; PRAY.calY++; }
         render_calendar_pray();
     });
     PRAY.closeBtn.addEventListener("click", function () {
@@ -375,6 +392,8 @@ function build_qian_index_pray() {
 function main_pray() {
     init_dom_pray();
     character_2_icon_b('🙏');    
+    document.getElementById('footer').innerHTML='共 '+QIANS.length+' 签 · 签诗四句竖排，由右向左读，解曰列于诗右 · 每签一题，凡事业、财货、学业、婚姻、家庭、身心、交游、居止、行旅、讼事、心性诸事皆有对应<br>依传统签诗体裁新撰，押平声韵，供民俗文化与自我省思参考 · 仅以 HTML/CSS/JavaScript 绘制，未使用任何图片';
+    document.getElementById('hint').innerHTML='民间旧俗：求签前先净手静心，心中只问一事。共 '+QIANS.length+' 签，每签四句七言，依签旨给出可行的方法与心法，供民俗文化与自我省思参考，不构成任何现实决策依据。';
     PRAY.today = new Date();
     PRAY.calY = PRAY.today.getFullYear();
     PRAY.calM = PRAY.today.getMonth() + 1;
@@ -393,6 +412,12 @@ function main_pray() {
     window.showQianRange = show_qian_range_pray;
 }
 
+function mini_qian_pray(query_str='div.qp-levelrow, #closeBtn, #qpStory'){
+    var odoms=document.querySelectorAll(query_str);
+    for (let one_dom of odoms){
+        one_dom.style.display=(one_dom.style.display=='none'?'':'none');
+    }
+}
 
 /* ================= 全部展示指定 no 范围的签（整页铺开，样式同单签） =================
  * startNo : 起始签号（可省略，默认 1）
@@ -405,23 +430,66 @@ function main_pray() {
  * showQianRange(1, 100, 4);         // 固定 4 列
  * showQianRange(1, 100, 0, {minW:260});
  */
-function show_qian_range_pray(startNo, endNo, col, opt) {
+function show_qian_range_pray(startNo, endNo=-1, col=false, opt={},wish=false) {
+    if (endNo===-1){
+        endNo=QIANS.length;
+    }
+    
+    if (wish===false){
+        wish=PRAY.wishInput.value.trim();
+    }
+    let num=wish.match(/^[0-9]+/);  //开头数字表示列数 - 保留注释
+    if (num){
+        col=parseInt(num[0]);
+        wish=wish.slice(num[0].length,);    //获取过滤关键词 - 保留注释
+    }
+    let csreg=false;
+    [wish,csreg]=str_reg_check_b(wish,csreg,true);
+
+    if (col===false){
+        col=(ismobile_b()?1:6);
+    }    
+    
     opt = opt || {};
     var minW = Number(opt.minW) > 0 ? Number(opt.minW) : 200;
 
     var lo, hi;
-    if (startNo === undefined || startNo === null || startNo === "") { lo = 1; hi = null; }
-    else if (endNo === "all") { lo = Number(startNo) || 1; hi = null; }
-    else { lo = Number(startNo); hi = Number(endNo); }
+    if (startNo === undefined || startNo === null || startNo === "") {
+        lo = 1; 
+        hi = null;
+    }
+    else if (endNo === "all") {
+        lo = Number(startNo) || 1; 
+        hi = null;
+    }
+    else {
+        lo = Number(startNo); 
+        hi = Number(endNo);
+    }
+    
     if (isNaN(lo)) lo = 1;
-    if (hi === null || isNaN(hi)) hi = 100000;
-    if (lo > hi) { var t = lo; lo = hi; hi = t; }
+    if (hi === null || isNaN(hi)){
+        hi = 100000;
+    }
+    if (lo > hi) {
+        var t = lo; 
+        lo = hi; 
+        hi = t;
+    }
 
     var picked = [];
     for (let i = 0; i < QIANS.length; i++) {
         var no = Number(QIANS[i].no);
-        if (no >= lo && no <= hi) picked.push(QIANS[i]);
+        if (no >= lo && no <= hi){
+            if (wish!==''){
+                let blfound=str_reg_search_b(object2array_b(QIANS[i]),wish,csreg);
+                if (blfound==-1){break;}
+                if (!blfound){continue;}
+            }
+            picked.push(QIANS[i]);
+        }
     }
+    
     picked.sort(function (a, b) { return Number(a.no) - Number(b.no); });
     if (!picked.length) { alert("该范围内没有签"); return picked; }
 
@@ -444,6 +512,13 @@ function show_qian_range_pray(startNo, endNo, col, opt) {
     var colLabel = document.createElement("span");
     colLabel.className = "col";
     colLabel.textContent = " 每行 " + (col && col > 0 ? col : "自动") + " 列 · 宽 " + minW + "px ";
+
+    var mini = document.createElement("button");
+    mini.type = "button";
+    mini.textContent = "MINI";
+    mini.onclick = function () {
+        mini_qian_pray('#qianWallMask div.qp-level, #qianWallMask div.qp-story')
+    };
     
     var quit = document.createElement("button");
     quit.type = "button";
@@ -458,8 +533,9 @@ function show_qian_range_pray(startNo, endNo, col, opt) {
     bar.appendChild(title); 
     bar.appendChild(sp); 
     bar.appendChild(colLabel); 
-    bar.appendChild(quit);
+    bar.appendChild(mini);
     bar.appendChild(close);
+    bar.appendChild(quit);
     mask.appendChild(bar);
 
     /* 签纸墙 */
@@ -554,3 +630,63 @@ function equalize_qpaper_height_pray(wall) {
         cards[k].style.minHeight = Math.ceil(max) + "px";
     }
 }
+
+function random_god_pray(){
+    let deityNames = {
+        '关帝':[
+        '關聖帝君', 
+        '協天大帝', '伏魔大帝', '三界伏魔大帝', '翊漢天尊', '崇富真君',
+        '武安尊王', '恩主公', '文衡帝君', '關壯繆侯',
+        '伽藍菩薩', '蓋天古佛', '蕩魔天尊',
+        ],
+        '道教':[
+        '玉皇大帝', '三清道祖', '元始天尊', '靈寶天尊',
+        '道德天尊', '太上老君', 
+        '玄天上帝', '真武大帝', '文昌帝君', '呂祖純陽帝君', '純陽祖師',
+        '王重陽祖師', '丘長春祖師', '葛仙翁', '許真君',
+        '東華帝君',
+        '太乙救苦天尊','太乙真人',
+        ],
+        '民间':[
+        '觀音菩薩', '觀世音菩薩',
+        '保生大帝', '清水祖師', '廣澤尊王', '開漳聖王',
+        '三山國王', '福德正神',
+        '五路財神', '月老星君', '月下老人', '註生娘娘',
+        '九天玄女', '聖母娘娘',
+        '陳十四娘娘',
+        ],
+        '西游记':['鬥戰神佛','天蓬大元帥',],
+        '反封神榜':['千手老怪','獅首力士','陳十四娘娘','和事大老','五洋龍母','水金書生','鴻鈞老祖','燃燈古佛',],
+
+        '佛教':[
+        '釋迦牟尼佛', '彌勒佛',
+        '文殊菩薩', '普賢菩薩', '地藏王菩薩', '大勢至菩薩', '準提菩薩',
+        '韋馱菩薩', '達摩祖師', '濟公活佛',
+        ],
+        '儒家':[
+        '至聖先師', '魁星星君', '閻羅天子','東嶽大帝',
+        ],
+        '现实':['川普大帝',],
+        '金庸':['一燈大師','黃藥師','金蛇郎君','金輪法王','滅絕師太','天山童姥','血刀老祖','建寧公主',],
+        '古龙':['西門吹雪','邀月宮主',],
+        '梁羽生':['納蘭明慧','冰川天女',],
+        '圣经':['亞伯拉罕','以實瑪利','施洗約翰',],
+        '希腊罗马':['普羅米修斯','拉達曼迪斯','阿喀琉斯','奧德修斯','阿伽門農','西西弗斯'],
+        '日漫':['妮可羅賓','旗木卡卡西','宇智波鼬','自來也','宇智波斑','波風水門','魔人布歐','藍染惣右介','京樂春水','兩面宿儺','竈門炭治郎','煉獄杏壽郎','鬼舞辻無慘','樞木朱雀','葛城美裏','草薙素子','格裏菲斯','野比大雄','娜烏西卡',],
+    };
+    
+    let wish=PRAY.wishInput.value.trim();
+    let result_t=dict_and_list_search_b(deityNames,wish);
+   
+    result_t.sort(randomsort_b);
+    //result_t.sort(function (a,b){return a.length>b.length?-1:1;});  //测试用 - 保留注释
+    let blname=result_t[0];
+    document.title=blname+'靈簽';
+    let odoms=document.querySelectorAll('div.plaque, span.qp-title');
+    for (let one_dom of odoms){
+        one_dom.innerHTML=blname+'靈簽';        
+    }   
+}
+
+
+
