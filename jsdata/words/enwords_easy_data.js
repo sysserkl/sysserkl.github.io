@@ -2524,6 +2524,15 @@ amputee
 factorise
 factorisation
 mini-golf
+courtesy call
+Falkner
+formalwear
+Gantt chart
+Langdon
+survivability
+uneconomical
+zero tolerance
+Gatsby
 
 
 `.trim().split('\n');
