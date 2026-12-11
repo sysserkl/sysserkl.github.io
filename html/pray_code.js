@@ -677,7 +677,9 @@ function random_god_pray(){
     
     let wish=PRAY.wishInput.value.trim();
     let result_t=dict_and_list_search_b(deityNames,wish);
-   
+    if (result_t.length==0){
+        result_t=['匿名神君'];
+    }
     result_t.sort(randomsort_b);
     //result_t.sort(function (a,b){return a.length>b.length?-1:1;});  //测试用 - 保留注释
     let blname=result_t[0];
