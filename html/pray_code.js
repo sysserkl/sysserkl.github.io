@@ -38,7 +38,10 @@ function day_index_pray(y, m, d) {
 }
 
 function qian_by_no_pray(no) {
-    for (let i = 0; i < QIANS.length; i++) if (QIANS[i].no === no) return QIANS[i];
+    if (no>=1 && no<=QIANS.length){
+        return QIANS[no-1];
+    }
+    //for (let i = 0; i < QIANS.length; i++) if (QIANS[i].no === no) return QIANS[i];   //此行保留 - 保留注释
     return QIANS[0];
 }
 
@@ -134,6 +137,52 @@ function rattle_pray(times, gap) {
     } catch (e) {}
 }
 
+function temp_qian_pray(){
+    let wish=PRAY.wishInput.value.trim();
+    if (!wish.match(/^{.*},$/)){
+        alert('不符合正则表达式^{.*},$');
+        return;
+    }
+    
+    let tmp_dict={};
+    try {
+        tmp_dict=eval('['+wish+'];')[0];
+    } catch (e) {
+        alert(e);
+        return;
+    }
+    console.log(tmp_dict);  //此行保留 - 保留注释
+
+    let keys=Object.keys(QIANS[0]);
+    for (let one_key of keys){
+        if (tmp_dict[one_key]==undefined){
+            alert('未发现key: '+one_key);
+            return;
+        }
+    }
+    
+    let blfound=false;
+    for (let item of QIANS){
+        if (item['poem']==tmp_dict['poem']){
+            alert('已存在：'+item['poem']);
+            blfound=true;
+            break;
+        }
+        if (item['jie']==tmp_dict['jie']){
+            alert('已存在：'+item['jie']);
+            blfound=true;
+            break;
+        }
+    }  
+      
+    if (!blfound){
+        tmp_dict['no']=QIANS.length+1;
+        tmp_dict['tags'].push('temp');        
+        QIANS.push(tmp_dict);
+        alert('添加为第'+tmp_dict['no']+'签');
+    }
+}
+
 /* ================= 加权抽签 ================= */
 function pick_qian_pray() {
     let wish=PRAY.wishInput.value.trim();
@@ -142,7 +191,7 @@ function pick_qian_pray() {
         if (blno>=0 && blno<QIANS.length){
             PRAY.wishInput.value='';
             return QIANS[blno];
-        }
+        }   
     }
     
     let total = 0;
@@ -189,7 +238,7 @@ function copy_text_pray(csno){
 /* ================= 展示签纸 ================= */
 function show_paper_pray(q, opt) {
     opt = opt || {};
-    PRAY.qpNo.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray("+q.no+");'>第" + q.no + "签</span>";
+    PRAY.qpNo.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray("+q.no+");'>第" + (q.tags.includes('temp')?asc_sum_b(q.poem+q.jie).toString().slice(0,5):q.no) + "签</span>";
     PRAY.qpLevel.textContent = q.level + "签";
     PRAY.qpPoem.textContent = "";
     for (let i = 0; i < q.poem.length; i++) {
@@ -295,6 +344,7 @@ function init_dom_pray() {
     PRAY.themeBtn = document.getElementById("themeBtn");
     PRAY.allBtn = document.getElementById("allBtn");    
     PRAY.miniBtn = document.getElementById("miniBtn");    
+    PRAY.tempBtn = document.getElementById("tempBtn");    
     PRAY.tabDraw = document.getElementById("tabDraw");
     PRAY.tabCal = document.getElementById("tabCal");
     PRAY.viewDraw = document.getElementById("viewDraw");
@@ -353,6 +403,10 @@ function bind_events_pray() {
     
     PRAY.miniBtn.addEventListener("click", function () {
         mini_qian_pray();
+    });
+    
+    PRAY.tempBtn.addEventListener("click", function () {
+        temp_qian_pray();
     });
     
     PRAY.tabDraw.addEventListener("click", function () { set_mode_pray("draw"); });

@@ -628,6 +628,7 @@ body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
     <button class="theme-btn" id="themeBtn">古典</button>
     <button class="theme-btn" id="allBtn">A</button>
     <button class="theme-btn" id="miniBtn">M</button>
+    <button class="theme-btn" id="tempBtn">T</button>
 </div>
 
 <!-- SECTION: header -->
@@ -648,7 +649,7 @@ body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
         <div class="ask">
             <h2>焚 香 祈 告</h2>
             <label for="wish">心中默念所求之事（可写下，也可留空）：</label>
-            <input id="wish" type="text" maxlength="40" placeholder="例：今年事业运如何？">
+            <input id="wish" type="text" placeholder="例：今年事业运如何？">
             <div class="btns">
                 <button class="primary" id="drawBtn">求 签</button>
             </div>
@@ -730,6 +731,7 @@ let PRAY = {
     themeBtn: null,
     allBtn: null,
     miniBtn: null,
+    tempBtn: null,
     tabDraw: null,
     tabCal: null,
     viewDraw: null,
