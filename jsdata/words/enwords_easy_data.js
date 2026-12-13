@@ -2544,5 +2544,10 @@ repurchase
 twenty-two
 unimpressive
 unfindable
+unicolored
+cross-examine
+chatterbox
+complex number
+
 
 `.trim().split('\n');
