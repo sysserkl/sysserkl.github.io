@@ -2537,7 +2537,7 @@ won ton
 antiracist
 botanical garden
 moonscape
-motioinlessly
+motionlessly
 nineteenth
 orphanhood
 repurchase
@@ -2548,6 +2548,16 @@ unicolored
 cross-examine
 chatterbox
 complex number
-
+depressing
+high-heeled
+honeyeater
+hovercar
+kindliness
+parenthood
+Romania
+shish kebab
+sparsely
+fanbase
+father image
 
 `.trim().split('\n');

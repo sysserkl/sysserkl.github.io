@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <script src="../hard_ln_io/klbase.js"></script>
 <script>
-klbase_addons_import_js_b(['css','date'],[],['pray_data.js'],['pray_code.js']);
+klbase_addons_import_js_b(['css','date','en_de_str'],[],['pray_data.js'],['pray_code.js']);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#33200f">
@@ -13,290 +13,13 @@ klbase_addons_import_js_b(['css','date'],[],['pray_data.js'],['pray_code.js']);
 /* ============ 基础 ============ */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-    --font-main: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
-    --font-paper: "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+    --font-paper: "";
     --radius: 10px;
 }
-/* ---------- 配色：古典（朱金木） ---------- */
-body[data-theme="classic"] {
-    --bg:
-        radial-gradient(ellipse at 50% -10%, rgba(216,178,92,.18), transparent 55%),
-        repeating-linear-gradient(90deg, #2c1a10 0 3px, transparent 3px 120px),
-        linear-gradient(180deg, #33200f, #241207 60%, #1a0d05);
-    --fg: #f5e3a8;
-    --muted: rgba(240,214,138,.62);
-    --faint: rgba(240,214,138,.4);
-    --line: rgba(216,178,92,.35);
-    --panel: rgba(0,0,0,.28);
-    --panel-line: rgba(216,178,92,.25);
-    --hover: rgba(216,178,92,.12);
-    --accent: #a4231f;
-    --accent-deep: #7c1512;
-    --gold: #d8b25c;
-    --gold-light: #f0d68a;
-    --btn-fg: #f0d68a;
-    --plaque-bg: linear-gradient(180deg, #a4231f, #7c1512);
-    --plaque-fg: #f0d68a;
-    --plaque-border: #d8b25c;
-    --plaque-shadow: 0 6px 24px rgba(0,0,0,.5), inset 0 0 18px rgba(0,0,0,.35);
-    --paper-bg: radial-gradient(circle at 12% 8%, rgba(0,0,0,.05), transparent 40%), linear-gradient(180deg, #f7e7b0, #eeda9a);
-    --paper-solid: #f7e7b0;
-    --paper-ink: #2b1d10;
-    --paper-accent: #a4231f;
-    --paper-line: rgba(43,29,16,.45);
-    --paper-ring: #e3c98a;
-    --paper-edge: #2b1d10;
-    --weight-1-a: #f1e2b4; --weight-1-b: #d9c289; --weight-2-a: #efe0ad; --weight-2-b: #d3ba7e;
-    --tube-a: #4a2c17; --tube-b: #8a5a33; --tube-c: #b07c46; --tube-line: #2f1a0c;
-    --band-a: #b8322c; --band-b: #8c1d18;
-    --stick-a: #e9c98a; --stick-b: #d9b877; --stick-c: #c9a45e; --stick-line: #8a6a35;
-}
-/* ---------- 配色：现代简约 ---------- */
-body[data-theme="minimal"] {
-    --font-main: -apple-system, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
-    --font-paper: "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
-    --bg: linear-gradient(180deg, #ffffff, #f2f2f0 55%, #ebebe9);
-    --fg: #1b1b1d;
-    --muted: #86868b;
-    --faint: #8b8b90;
-    --line: rgba(0,0,0,.1);
-    --panel: rgba(0,0,0,.035);
-    --panel-line: rgba(0,0,0,.08);
-    --hover: rgba(0,0,0,.05);
-    --accent: #1b1b1d;
-    --accent-deep: #000;
-    --gold: #b3b3b8;
-    --gold-light: #6e6e73;
-    --btn-fg: #fff;
-    --plaque-bg: #1b1b1d;
-    --plaque-fg: #ffffff;
-    --plaque-border: #1b1b1d;
-    --plaque-shadow: 0 10px 30px rgba(0,0,0,.14);
-    --paper-bg: #ffffff;
-    --paper-solid: #ffffff;
-    --paper-ink: #17171a;
-    --paper-accent: #c0392b;
-    --paper-line: rgba(0,0,0,.16);
-    --paper-ring: #e8e8e6;
-    --paper-edge: #1b1b1d;
-    --weight-1-a: #ffffff; --weight-1-b: #f4f4f2; --weight-2-a: #fafaf8; --weight-2-b: #ededeb;
-    --tube-a: #efefed; --tube-b: #fafaf8; --tube-c: #ffffff; --tube-line: #d6d6d3;
-    --band-a: #1b1b1d; --band-b: #000000;
-    --stick-a: #ffffff; --stick-b: #f4f4f1; --stick-c: #e9e9e5; --stick-line: #d9d9d5;
-}
-/* ---------- 配色：神秘夜色 ---------- */
-body[data-theme="mystic"] {
-    --bg:
-        radial-gradient(1px 1px at 18% 22%, rgba(255,255,255,.55), transparent 60%),
-        radial-gradient(1px 1px at 72% 12%, rgba(200,220,255,.5), transparent 60%),
-        radial-gradient(1.5px 1.5px at 42% 38%, rgba(255,255,255,.35), transparent 60%),
-        radial-gradient(1px 1px at 86% 62%, rgba(190,210,255,.45), transparent 60%),
-        radial-gradient(1px 1px at 28% 76%, rgba(255,255,255,.32), transparent 60%),
-        radial-gradient(ellipse at 50% 0%, rgba(120,90,220,.35), transparent 60%),
-        linear-gradient(180deg, #0e0b22, #171034 55%, #0b0818);
-    --fg: #ddd8f5;
-    --muted: rgba(206,196,255,.62);
-    --faint: rgba(200,190,255,.38);
-    --line: rgba(150,138,230,.32);
-    --panel: rgba(255,255,255,.05);
-    --panel-line: rgba(150,138,230,.28);
-    --hover: rgba(160,148,255,.14);
-    --accent: #8b74f0;
-    --accent-deep: #5a3fc0;
-    --gold: #9fd8d2;
-    --gold-light: #d8f2ee;
-    --btn-fg: #0e0b22;
-    --plaque-bg: linear-gradient(180deg, #241b4d, #150f30);
-    --plaque-fg: #cfe9e6;
-    --plaque-border: #8b74f0;
-    --plaque-shadow: 0 0 24px rgba(139,116,240,.45), inset 0 0 24px rgba(139,116,240,.2);
-    --paper-bg: radial-gradient(circle at 80% 10%, rgba(139,116,240,.20), transparent 55%), linear-gradient(180deg, #2b2450, #1f1938);
-    --paper-solid: #2b2450;
-    --paper-ink: #f4f1ff;
-    --paper-accent: #a9e6df;
-    --paper-line: rgba(190,180,255,.3);
-    --paper-ring: #3a2f60;
-    --paper-edge: #6a53c8;
-    --weight-1-a: #2c2452; --weight-1-b: #1c1638; --weight-2-a: #251e46; --weight-2-b: #191331;
-    --tube-a: #120f26; --tube-b: #2a2154; --tube-c: #4a3a8c; --tube-line: #0a0716;
-    --band-a: #6f5bd4; --band-b: #43339c;
-    --stick-a: #d6cfee; --stick-b: #bdb4e4; --stick-c: #a49ad8; --stick-line: #6a5aa8;
-}
-/* ---------- 配色：青瓷 ---------- */
-body[data-theme="celadon"] {
-    --bg:
-        radial-gradient(ellipse at 50% -20%, rgba(255,255,255,.9), transparent 60%),
-        linear-gradient(180deg, #f2f6f3, #e6ede8 60%, #dde6e0);
-    --fg: #26362f;
-    --muted: #6d8179;
-    --faint: #8b9c95;
-    --line: rgba(47,107,95,.22);
-    --panel: rgba(255,255,255,.62);
-    --panel-line: rgba(47,107,95,.16);
-    --hover: rgba(47,107,95,.08);
-    --accent: #2f6b5f;
-    --accent-deep: #204f46;
-    --gold: #a6865a;
-    --gold-light: #f4f9f6;
-    --btn-fg: #f4f9f6;
-    --plaque-bg: linear-gradient(180deg, #356f63, #24564b);
-    --plaque-fg: #eef6f2;
-    --plaque-border: #a6865a;
-    --plaque-shadow: 0 8px 26px rgba(32,79,70,.28);
-    --paper-bg: linear-gradient(180deg, #fbfdfa, #eff5f1);
-    --paper-solid: #fbfdfa;
-    --paper-ink: #22322d;
-    --paper-line: rgba(34,50,45,.35);
-    --paper-ring: #cfded8;
-    --paper-edge: #2f6b5f;
-    --weight-1-a: #f2f7f4; --weight-1-b: #e2ece7; --weight-2-a: #eef5f1; --weight-2-b: #dbe7e1;
-    --tube-a: #b9cdc6; --tube-b: #dbe8e2; --tube-c: #f4f9f6; --tube-line: #9db5ac;
-    --band-a: #3c7b6d; --band-b: #26604f;
-    --stick-a: #f6faf7; --stick-b: #e8f0ea; --stick-c: #d7e4dd; --stick-line: #b3c8c0;
-}
-
-/* ---------- 配色：水墨宣纸（inkwash） ---------- */
-/* 灰白宣纸底 + 浓淡墨色 + 一抹朱砂印 */
-body[data-theme="inkwash"] {
-    --bg:
-        radial-gradient(ellipse at 50% -10%, rgba(0,0,0,.05), transparent 60%),
-        repeating-linear-gradient(90deg, rgba(0,0,0,.02) 0 1px, transparent 1px 80px),
-        linear-gradient(180deg, #f4f2ec, #e9e6de 55%, #ded9cf);
-    --fg: #1e1d1a;
-    --muted: rgba(30,29,26,.55);
-    --faint: rgba(30,29,26,.32);
-    --line: rgba(30,29,26,.18);
-    --panel: rgba(255,255,255,.55);
-    --panel-line: rgba(30,29,26,.12);
-    --hover: rgba(30,29,26,.06);
-    --accent: #b03a2e;
-    --accent-deep: #7d2419;
-    --gold: #8a7a5c;
-    --gold-light: #cdbfa3;
-    --btn-fg: #f7f5ef;
-    --plaque-bg: linear-gradient(180deg, #2b2a26, #171612);
-    --plaque-fg: #f2eee5;
-    --plaque-border: #8a7a5c;
-    --plaque-shadow: 0 8px 24px rgba(0,0,0,.22), inset 0 0 14px rgba(0,0,0,.3);
-    --paper-bg: radial-gradient(circle at 15% 10%, rgba(0,0,0,.04), transparent 45%), linear-gradient(180deg, #fbf9f3, #f1ede3);
-    --paper-solid: #fbf9f3;
-    --paper-ink: #1c1b18;
-    --paper-accent: #b03a2e;
-    --paper-line: rgba(28,27,24,.4);
-    --paper-ring: #d8d2c4;
-    --paper-edge: #1c1b18;
-    --weight-1-a: #fbf9f3; --weight-1-b: #eee9df; --weight-2-a: #f6f3ec; --weight-2-b: #e7e2d6;
-    --tube-a: #cfc8ba; --tube-b: #e6e1d5; --tube-c: #f4f1ea; --tube-line: #a9a192;
-    --band-a: #2b2a26; --band-b: #141310;
-    --stick-a: #f4f1ea; --stick-b: #e8e4da; --stick-c: #d9d3c6; --stick-line: #a9a192;
-}
-
-/* ---------- 配色：松烟墨（水墨国风） ---------- */
-body[data-theme="ink"] {
-    --bg:
-        radial-gradient(ellipse at 50% -10%, rgba(100,100,100,.12), transparent 55%),
-        linear-gradient(180deg, #f4f4f4, #e9e9e9 60%, #ddd);
-    --fg: #222222;
-    --muted: rgba(80,80,80,.65);
-    --faint: rgba(100,100,100,.4);
-    --line: rgba(60,60,60,.25);
-    --panel: rgba(0,0,0,.06);
-    --panel-line: rgba(60,60,60,.18);
-    --hover: rgba(0,0,0,.08);
-    --accent: #2c2c2c;
-    --accent-deep: #111111;
-    --gold: #999999;
-    --gold-light: #bbbbbb;
-    --btn-fg: #ffffff;
-    --plaque-bg: linear-gradient(180deg, #383838, #1f1f1f);
-    --plaque-fg: #f0f0f0;
-    --plaque-border: #888888;
-    --plaque-shadow: 0 6px 20px rgba(0,0,0,.25);
-    --paper-bg: linear-gradient(180deg, #fcfcfc, #f3f3f3);
-    --paper-solid: #fcfcfc;
-    --paper-ink: #1a1a1a;
-    --paper-accent: #444444;
-    --paper-line: rgba(30,30,30,.35);
-    --paper-ring: #e6e6e6;
-    --paper-edge: #333333;
-    --weight-1-a: #ffffff; --weight-1-b: #f6f6f6; --weight-2-a: #f8f8f8; --weight-2-b: #eeeeee;
-    --tube-a: #e5e5e5; --tube-b: #f1f1f1; --tube-c: #f9f9f9; --tube-line: #cccccc;
-    --band-a: #333333; --band-b: #1a1a1a;
-    --stick-a: #ffffff; --stick-b: #f4f4f4; --stick-c: #e8e8e8; --stick-line: #b8b8b8;
-}
-
-/* ---------- 配色：落日橘（暖调氛围） ---------- */
-body[data-theme="sunset"] {
-    --bg:
-        radial-gradient(ellipse at 50% -10%, rgba(255,150,80,.22), transparent 55%),
-        linear-gradient(180deg, #4b2820, #301812 60%, #1e0f0b);
-    --fg: #ffddb8;
-    --muted: rgba(255,198,140,.62);
-    --faint: rgba(255,198,140,.38);
-    --line: rgba(255,160,90,.32);
-    --panel: rgba(255,255,255,.06);
-    --panel-line: rgba(255,160,90,.22);
-    --hover: rgba(255,140,70,.14);
-    --accent: #ff8844;
-    --accent-deep: #c85a22;
-    --gold: #ffc88c;
-    --gold-light: #ffe7c8;
-    --btn-fg: #1e0f0b;
-    --plaque-bg: linear-gradient(180deg, #d4642c, #9b4218);
-    --plaque-fg: #ffe7c8;
-    --plaque-border: #ffb270;
-    --plaque-shadow: 0 6px 24px rgba(255,110,50,.35), inset 0 0 14px rgba(255,130,60,.15);
-    --paper-bg: radial-gradient(circle at 12% 8%, rgba(255,130,60,.08), transparent 40%), linear-gradient(180deg, #ffe9cd, #f8d6a8);
-    --paper-solid: #ffe9cd;
-    --paper-ink: #381c13;
-    --paper-accent: #e06628;
-    --paper-line: rgba(56,28,19,.4);
-    --paper-ring: #f2c890;
-    --paper-edge: #b84e1a;
-    --weight-1-a: #ffe9cd; --weight-1-b: #f2c890; --weight-2-a: #fbdfb8; --weight-2-b: #ecbc80;
-    --tube-a: #381c13; --tube-b: #773c24; --tube-c: #b85c30; --tube-line: #22110c;
-    --band-a: #ff7b38; --band-b: #b84e1a;
-    --stick-a: #ffe7c8; --stick-b: #f8d2a0; --stick-c: #ecbc80; --stick-line: #a85628;
-}
-
-/* ---------- 配色：深海蓝（冷静科技） ---------- */
-body[data-theme="deepsea"] {
-    --bg:
-        radial-gradient(ellipse at 50% -10%, rgba(100,180,230,.18), transparent 55%),
-        linear-gradient(180deg, #0f2233, #091724 60%, #050f18);
-    --fg: #c6e4f7;
-    --muted: rgba(160,210,240,.62);
-    --faint: rgba(160,210,240,.38);
-    --line: rgba(90,170,220,.3);
-    --panel: rgba(255,255,255,.05);
-    --panel-line: rgba(90,170,220,.2);
-    --hover: rgba(80,160,210,.12);
-    --accent: #38a0e8;
-    --accent-deep: #1868a8;
-    --gold: #88d8f0;
-    --gold-light: #c6edfb;
-    --btn-fg: #050f18;
-    --plaque-bg: linear-gradient(180deg, #164468, #0b2840);
-    --plaque-fg: #c6edfb;
-    --plaque-border: #48b0f0;
-    --plaque-shadow: 0 6px 24px rgba(50,150,220,.3), inset 0 0 14px rgba(60,160,230,.12);
-    --paper-bg: radial-gradient(circle at 12% 8%, rgba(50,150,220,.08), transparent 40%), linear-gradient(180deg, #d8ecf8, #b8d8ee);
-    --paper-solid: #d8ecf8;
-    --paper-ink: #081a28;
-    --paper-accent: #2890d8;
-    --paper-line: rgba(8,26,40,.35);
-    --paper-ring: #a0c8e4;
-    --paper-edge: #1868a8;
-    --weight-1-a: #d8ecf8; --weight-1-b: #a0c8e4; --weight-2-a: #c6e4f7; --weight-2-b: #88b8d8;
-    --tube-a: #081a28; --tube-b: #18486c; --tube-c: #2878b0; --tube-line: #030a10;
-    --band-a: #38a0e8; --band-b: #1868a8;
-    --stick-a: #c6edfb; --stick-b: #98d4f2; --stick-c: #68b8e4; --stick-line: #2878b0;
-}
-
 
 html, body { min-height: 100%; }
 body {
-    font-family: var(--font-main);
+    font-family: var(--font-paper);
     background: var(--bg);
     background-attachment: fixed;
     color: var(--fg);
@@ -322,8 +45,7 @@ body {
     min-height: 34px;
 }
 .tab.active { background: var(--accent); color: var(--btn-fg); }
-body[data-theme="minimal"] .tab.active { background: #1b1b1d; }
-body[data-theme="celadon"] .tab.active { background: var(--accent); color: #fff; }
+
 .theme-btn {
     font-family: inherit; font-size: 13px; letter-spacing: .1em; cursor: pointer;
     padding: 8px 14px; border-radius: 999px; min-height: 34px;
@@ -384,8 +106,7 @@ body[data-theme="celadon"] .tab.active { background: var(--accent); color: #fff;
     color: var(--gold-light); font-size: 13px; z-index: 3;
     text-shadow: 0 1px 2px rgba(0,0,0,.35);
 }
-body[data-theme="minimal"] .tube-label { color: #fff; }
-body[data-theme="celadon"] .tube-label { color: #f4f9f6; }
+
 /* 签支 */
 .sticks { position: absolute; left: 50%; bottom: 190px; transform: translateX(-50%); width: 150px; height: 90px; z-index: 2; pointer-events: none; }
 .stick {
@@ -397,6 +118,7 @@ body[data-theme="celadon"] .tube-label { color: #f4f9f6; }
     box-shadow: inset -2px 0 3px rgba(0,0,0,.12);
 }
 .stick .tip { position: absolute; top: 2px; left: 50%; transform: translateX(-50%); width: 7px; height: 14px; border-radius: 2px; background: var(--accent); }
+
 /* 摇签动画 */
 .tube.shaking { animation: shakeT .12s linear 18; }
 @keyframes shakeT {
@@ -502,12 +224,10 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     padding: 16px; z-index: 50; overflow-y: auto;
     backdrop-filter: blur(2px);
 }
-.overlay.show { align-items: flex-start; }
+.overlay.show { align-items: flex-start; display: flex; }
 .qpaper { margin: auto; }
-.overlay.show { display: flex; }
 .qpaper {
     width: min(820px, 96vw);
-    max-height: 92vh; overflow: auto;
     background: var(--paper-bg);
     color: var(--paper-ink);
     border: 2px solid var(--paper-edge);
@@ -549,7 +269,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
 .qp-story { text-align: center; font-size: 15px; color: var(--paper-accent); margin: 6px 0 12px; letter-spacing: .15em; opacity: .85; }
 .qp-sec { border-top: 1px dashed var(--paper-line); padding-top: 10px; margin-top: 10px; }
 .qp-sec h3 { font-size: 14px; letter-spacing: .3em; color: var(--paper-accent); margin-bottom: 6px; }
-.qp-sec p { font-size: 15px; line-height: 1.95; text-align: justify; }
+.qp-sec p { font-size: 15px; line-height: 1.9; text-align: justify; }
 .qp-wish { margin-top: 12px; font-size: 13px; color: var(--paper-accent); opacity: .8; text-align: center; }
 .qp-close {
     display: block; margin: 16px auto 0; padding: 10px 30px;
@@ -581,40 +301,48 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     border-radius: 10px; padding: 10px 14px; font-size: 14px;
 }
 .hitem .lv { color: var(--accent); font-weight: 700; }
-body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
 .hitem .t { color: var(--faint); font-size: 12px; margin-left: auto; }
 .hempty { color: var(--faint); font-size: 13px; padding: 8px 2px; }
 #footer { margin-top: 34px; font-size: 12px; color: var(--faint); letter-spacing: .1em; text-align: center; line-height: 2; max-width: 760px; }
 [hidden] { display: none !important; }
 
 /* ===== 全部展示：全屏签纸墙 ===== */
-.qian-wall-mask{position:fixed;inset:0;z-index:999;overflow:auto;
-  background:rgba(0,0,0,.45);padding:24px;box-sizing:border-box;
-  display:block;width:100%;height:100%;}
+.qian-wall-mask{
+    position:fixed;inset:0;z-index:999;overflow:auto;
+    background:rgba(0,0,0,.45);padding:24px;box-sizing:border-box;
+    display:block;width:100%;height:100%;
+}
 .qian-wall-mask[hidden]{display:none !important;}
 
-.qian-wall-bar{align-items:center;
-  gap:12px;margin:-24px -24px 16px;padding:10px 16px;
-  background:var(--paper,#fffdf6);border-bottom:1px solid var(--line,#d8c9a8);}
+.qian-wall-bar{
+    display:flex;align-items:center;
+    gap:12px;margin:-24px -24px 16px;padding:10px 16px;
+    background:var(--paper-bg);border-bottom:1px solid var(--line);
+}
 .qian-wall-bar b{font-size:15px;}
 .qian-wall-bar .sp{flex:1;}
 .qian-wall-bar span.col{opacity:.7;font-size:13px;}
-.qian-wall-bar button{cursor:pointer;padding:4px 12px;border-radius:6px;
-  border:1px solid var(--line,#d8c9a8);background:transparent;}
+.qian-wall-bar button{
+    cursor:pointer;padding:4px 12px;border-radius:6px;
+    border:1px solid var(--line);background:transparent;color:var(--fg);
+}
 
 /* grid + stretch：列数自动，同行等高 */
-.qian-wall{display:grid;gap:18px;width:100%;box-sizing:border-box;
-  grid-template-columns:repeat(auto-fill,minmax(var(--qw-min,200px),1fr));
-  align-items:stretch;}
+.qian-wall{
+    display:grid;gap:18px;width:100%;box-sizing:border-box;
+    grid-template-columns:repeat(auto-fill,minmax(var(--qw-min,200px),1fr));
+    align-items:stretch;
+}
 
 /* 单张签纸：样式沿用单签 .qpaper，只解除绝对定位并允许被拉伸 */
-.qian-wall .qpaper{position:static;transform:none;cursor:pointer;
-  margin:0;box-sizing:border-box;width:100% !important;
-  min-width:0 !important;max-width:none !important;
-  height:100%;display:flex;flex-direction:column;
-  transition:transform .15s;}
+.qian-wall .qpaper{
+    position:static;transform:none;cursor:pointer;
+    margin:0;box-sizing:border-box;width:100% !important;
+    min-width:0 !important;max-width:none !important;
+    height:100%;display:flex;flex-direction:column;
+    transition:transform .15s;
+}
 .qian-wall .qpaper:hover{transform:translateY(-4px);}
-
 </style>
 </head>
 <body data-theme="classic">
@@ -712,19 +440,42 @@ body[data-theme="mystic"] .hitem .lv { color: var(--gold); }
 /* ================= 全局状态字典（QIANS 除外，所有全局变量/常量归入此处） ================= */
 let PRAY = {
     /* 权重（上上/下下稀见，中平常多，合民间签簿吉凶配比） */
-    LEVEL_WEIGHT: { "上上": 6, "大吉": 8, "上吉": 5, "中吉": 4, "中平": 2, "下下": 1 },
+    //LEVEL_WEIGHT: { "上上": 6, "大吉": 8, "上吉": 5, "中吉": 4, "中平": 2, "下下": 1 },
     /* 主题配色 */
     THEMES: [
-        { id: "classic", name: "古典" },
-        { id: "minimal", name: "简约" },
+        { id: "classic_yellow", name: "古典黄" },
+        { id: "classic_white", name: "古典白" },
+        { id: "grave", name: "凄灰" },
         { id: "mystic",  name: "神秘" },
         { id: "celadon", name: "青瓷" },
-        { id: "inkwash", name: "水墨" },
-        { id: "ink", name: "松烟" },
-        { id: "sunset", name: "落日" },
         { id: "deepsea", name: "深海" },
-
+        {id:'ink_blue',name: '青墨',},
+        {id:'sakura',name: '樱花粉笺',},
+        {id:'graphite',name: '石墨冷夜',},
+        {id:'lavender_light',name: '熏衣浅紫'},
     ],
+
+    // 主题种子数据源，id与PRAY.THEMES一一对应
+    THEME_SEEDS: {
+        'classic_yellow': { base: '#33200f', fg: '#f5e3a8', accent: '#a4231f', gold: '#d8b25c', paper: '#f7e7b0' },
+        'classic_white': { base: '#33200f', fg: '#f5e3a8', accent: '#a4231f', gold: '#d8b25c', paper: '#ffffff' },
+        'grave': { base: '#f2f2f0', fg: '#1b1b1d', accent: '#1b1b1d', gold: '#8e8e93', paper: '#ffffff' },
+        'mystic': { base: '#0e0b22', fg: '#ddd8f5', accent: '#8b74f0', gold: '#9fd8d2', paper: '#2b2450' },
+        'celadon': { base: '#e6ede8', fg: '#26362f', accent: '#2f6b5f', gold: '#a6865a', paper: '#fbfdfa' },
+        'deepsea': { base: '#0f2233', fg: '#c6e4f7', accent: '#38a0e8', gold: '#88d8f0', paper: '#d8ecf8' },
+        'ink_blue': { base: '#f3f5f7', fg: '#1a2436', accent: '#244770', gold: '#627b99', paper: '#f8fafc' },
+        'sakura': { base: '#f7ecee', fg: '#4b2c32', accent: '#d46478', gold: '#c8949c', paper: '#fff4f6' },
+        'graphite': { base: '#181a1f', fg: '#c5c8d1', accent: '#526078', gold: '#7c8699', paper: '#2a2d36' },
+        'lavender_light': { base: '#efedf6', fg: '#38304c', accent: '#8468b3', gold: '#a894c2', paper: '#f7f5fc' },        
+    },    
+    //字段	色值	中文含义	用途说明
+    //base	页面基底底色	整个网页的背景主底色。古典主题是深棕褐色。会被加工成渐变作为 --bg。深色 / 浅色模式判断也是靠这个颜色的亮度。
+    //fg	Foreground 前景文字色	页面普通正文、说明文字基础颜色。古典主题是米黄。派生：--muted（半透明文字）、--faint（更淡辅助文字）都是基于这个颜色降低透明度得到。
+    //accent	强调色	按钮、牌匾边框、高亮、选中状态、tab 激活色。古典主题为暗红色。会生成 --accent / --accent‑deep（加深版本）。按钮文字颜色会自动反算：如果 accent 颜色暗，文字就取亮色；accent 亮则文字取深色。
+    //gold	描边 / 装饰金色	边框、签筒木纹、分割线、牌匾阴影高光。古典是黄铜金色。衍生：--gold‑light（加亮金色）；面板边框、hover 悬浮底色都是用 gold 做透明度混合。
+    //paper（可选）	签纸底色	弹出签纸弹窗的纸张底色。
+    //如果不写这个字段，代码会自动：tint_pray(gold,0.75)，把 gold 加白自动生成纸张色。古典是泛黄旧宣纸米黄色。签纸上的墨色文字 --paper‑ink 会根据 paper 的明暗自动取深或者浅。
+
     TKEY: "qian-theme",
     HKEY: "guandi-qian-history",
     /* DOM refs */
@@ -767,6 +518,14 @@ let PRAY = {
     /* 隐藏的情境索引 */
     QIAN_INDEX: {}
 };
+
+let THEME_TOKENS = {};
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", domReadyHandler_pray);
+} else {
+    domReadyHandler_pray();
+}
 
 main_pray();
 </script>

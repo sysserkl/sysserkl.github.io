@@ -1,17 +1,21 @@
 
 /* ================= 主题配色 ================= */
 function apply_theme_pray(id) {
-    let t = PRAY.THEMES[0];
-    for (let i = 0; i < PRAY.THEMES.length; i++) if (PRAY.THEMES[i].id === id) t = PRAY.THEMES[i];
-    document.body.setAttribute("data-theme", t.id);
-    PRAY.themeBtn.textContent = t.name;
-    try { localStorage.setItem(PRAY.TKEY, t.id); } catch (e) {}
+    setTheme_pray(id);
+    let tname=id;
+    for (let item of PRAY.THEMES){
+        if (item['id']==id){
+            tname=item['name'];
+            break;
+        }
+    }
+    PRAY.themeBtn.textContent = tname;
 }
 
-function init_theme_pray() {
-    let saved = null;
-    try { saved = localStorage.getItem(PRAY.TKEY); } catch (e) {}
-    apply_theme_pray(saved || "classic");
+function load_theme_pray() {
+    init_theme_pray();
+    const cur = document.body.dataset.theme || "classic";
+    apply_theme_pray(cur);
 }
 
 /* ================= 视图切换 ================= */
@@ -193,17 +197,29 @@ function pick_qian_pray() {
             return QIANS[blno];
         }   
     }
+
+    let csreg=false;
+    [wish,csreg]=str_reg_check_b(wish,csreg,true);
     
-    let total = 0;
-    for (let i = 0; i < QIANS.length; i++) {
-        total += (PRAY.LEVEL_WEIGHT[QIANS[i].level] || 1);
+    var bllen=QIANS.length;
+    var picked=[];
+    if (wish!==''){
+        picked = qians_sub_pray(wish,csreg);
+        if (picked.length>0){
+            bllen=picked.length;
+        }
     }
-    let r = Math.random() * total;
-    for (let i = 0; i < QIANS.length; i++) {
-        r -= (PRAY.LEVEL_WEIGHT[QIANS[i].level] || 1);
-        if (r <= 0) return QIANS[i];
+
+    let list_t=randint_list_b(0,bllen-1,bllen);
+    for (let blxl=0,lent=randint_b(5,10);blxl<lent;blxl++){
+        list_t.sort(randomsort_b);
     }
-    return QIANS[QIANS.length - 1];
+    
+    if (picked.length>0){
+        return picked[list_t[0]];
+    } else {
+        return QIANS[list_t[0]];
+    }
 }
 
 /* ================= 求签流程 ================= */
@@ -263,7 +279,8 @@ function show_paper_pray(q, opt) {
     } else {
         PRAY.qpWish.textContent = opt.note || "";
     }
-    PRAY.overlay.classList.add("show");
+    //PRAY.overlay.classList.add("show");
+    overlay_show_hide(false);
 }
 
 /* ================= 日历取签 ================= */
@@ -422,13 +439,32 @@ function bind_events_pray() {
         render_calendar_pray();
     });
     PRAY.closeBtn.addEventListener("click", function () {
-        PRAY.overlay.classList.remove("show");
+        overlay_show_hide(true);
     });
-    PRAY.overlay.addEventListener("click", function (e) {
-        if (e.target === PRAY.overlay) PRAY.overlay.classList.remove("show");
-    });
+    
+    //PRAY.overlay.addEventListener("click", function (e) {
+        
+        //if (e.target === PRAY.overlay){
+            //overlay_show_hide(true);
+        //} else {
+            //overlay_show_hide(false);
+        //}
+    //});
     PRAY.drawBtn.addEventListener("click", do_draw_pray);
     PRAY.tube.addEventListener("click", do_draw_pray);
+}
+
+function overlay_show_hide(do_remove=true){
+    let blstyle='';
+    if (do_remove){
+        PRAY.overlay.classList.remove("show");
+    } else {
+        PRAY.overlay.classList.add("show");
+        blstyle='none';
+    }
+    for (let item of ['div.topbar','div.plaque','div.motto','#viewDraw','div.history','#footer','#viewCal']){
+        document.querySelector(item).style.display=blstyle;
+    }
 }
 
 /* ================= 构建情境索引 ================= */
@@ -454,7 +490,7 @@ function main_pray() {
     PRAY.QIAN_INDEX = build_qian_index_pray();
     build_sticks_pray();
     bind_events_pray();
-    init_theme_pray();
+    load_theme_pray();
     render_calendar_pray();
     render_history_pray();
     window.QIANS = QIANS;
@@ -471,6 +507,22 @@ function mini_qian_pray(query_str='div.qp-levelrow, #closeBtn, #qpStory'){
     for (let one_dom of odoms){
         one_dom.style.display=(one_dom.style.display=='none'?'':'none');
     }
+}
+
+function qians_sub_pray(wish,csreg,lo=-1,hi=-1){
+    var picked = [];
+    for (let i = 0; i < QIANS.length; i++) {
+        var no = Number(QIANS[i].no);
+        if ((lo===-1 || no >= lo) && (hi===-1 || no <= hi)){
+            if (wish!==''){
+                let blfound=str_reg_search_b(object2array_b(QIANS[i]),wish,csreg);
+                if (blfound==-1){break;}
+                if (!blfound){continue;}
+            }
+            picked.push(QIANS[i]);
+        }
+    }
+    return picked;
 }
 
 /* ================= 全部展示指定 no 范围的签（整页铺开，样式同单签） =================
@@ -531,18 +583,18 @@ function show_qian_range_pray(startNo, endNo=-1, col=false, opt={},wish=false) {
         hi = t;
     }
 
-    var picked = [];
-    for (let i = 0; i < QIANS.length; i++) {
-        var no = Number(QIANS[i].no);
-        if (no >= lo && no <= hi){
-            if (wish!==''){
-                let blfound=str_reg_search_b(object2array_b(QIANS[i]),wish,csreg);
-                if (blfound==-1){break;}
-                if (!blfound){continue;}
-            }
-            picked.push(QIANS[i]);
-        }
-    }
+    var picked = qians_sub_pray(wish,csreg,lo,hi);
+    //for (let i = 0; i < QIANS.length; i++) {
+        //var no = Number(QIANS[i].no);
+        //if (no >= lo && no <= hi){
+            //if (wish!==''){
+                //let blfound=str_reg_search_b(object2array_b(QIANS[i]),wish,csreg);
+                //if (blfound==-1){break;}
+                //if (!blfound){continue;}
+            //}
+            //picked.push(QIANS[i]);
+        //}
+    //}
     
     picked.sort(function (a, b) { return Number(a.no) - Number(b.no); });
     if (!picked.length) { alert("该范围内没有签"); return picked; }
@@ -690,7 +742,7 @@ function random_god_pray(){
         '关帝':[
         '關聖帝君', 
         '協天大帝', '伏魔大帝', '三界伏魔大帝', '翊漢天尊', '崇富真君',
-        '武安尊王', '恩主公', '文衡帝君', '關壯繆侯',
+        '武安尊王', '文衡帝君', '關壯繆侯',
         '伽藍菩薩', '蓋天古佛', '蕩魔天尊',
         ],
         '道教':[
@@ -709,7 +761,7 @@ function random_god_pray(){
         '九天玄女', '聖母娘娘',
         '陳十四娘娘',
         ],
-        '西游记':['鬥戰神佛','天蓬大元帥',],
+        '西游记':['鬥戰聖佛','天蓬大元帥',],
         '反封神榜':['千手老怪','獅首力士','陳十四娘娘','和事大老','五洋龍母','水金書生','鴻鈞老祖','燃燈古佛',],
 
         '佛教':[
@@ -744,5 +796,187 @@ function random_god_pray(){
     }   
 }
 
+// 颜色运算原子函数
+function hexToRgb_pray(hex) {
+    const h = String(hex).replace('#', '');
+    const s = h.length === 3 ? h.replace(/(.)/g, '$1$1') : h;
+    const n = parseInt(s.slice(0, 6), 16);
+    return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 };
+}
 
+function mix_pray(a, b, t) {
+    const x = hexToRgb_pray(a);
+    const y = hexToRgb_pray(b);
+    const to_pray = function (v) {
+        return ('0' + Math.round(v).toString(16)).slice(-2);
+    };
+    return '#' + to_pray(x.r + (y.r - x.r) * t) + to_pray(x.g + (y.g - x.g) * t) + to_pray(x.b + (y.b - x.b) * t);
+}
 
+function shade_pray(c, t) {
+    return mix_pray(c, '#000000', t);
+}
+
+function tint_pray(c, t) {
+    return mix_pray(c, '#ffffff', t);
+}
+
+function rgba_pray(c, a) {
+    const x = hexToRgb_pray(c);
+    return 'rgba(' + x.r + ',' + x.g + ',' + x.b + ',' + a + ')';
+}
+
+function luminance_pray(c) {
+    const x = hexToRgb_pray(c);
+    return (0.2126 * x.r + 0.7152 * x.g + 0.0722 * x.b) / 255;
+}
+
+// 由4个种子推导整套css变量，只输出页面实际用到的令牌
+function deriveTheme_pray(seed) {
+    const base = seed.base;
+    const fg = seed.fg;
+    const accent = seed.accent;
+    const gold = seed.gold;
+    const paper = seed.paper || tint_pray(gold, 0.75);
+    const darkBg = luminance_pray(base) < 0.5;
+    const paperLight = luminance_pray(paper) >= 0.5;
+    const accentLight = luminance_pray(accent) >= 0.5;
+
+    const panel = darkBg ? 'rgba(0,0,0,.28)' : 'rgba(255,255,255,.55)';
+    const paperInk = paperLight ? shade_pray(base, 0.45) : tint_pray(fg, 0.6);
+    const paperEdge = paperLight ? mix_pray(base, '#000000', 0.4) : gold;
+    const onAccent = accentLight ? base : tint_pray(gold, 0.4);
+
+    return {
+        '--bg': 'radial-gradient(ellipse at 50% -10%, ' + rgba_pray(gold, 0.18) +
+            ', transparent 55%), linear-gradient(180deg, ' + base + ', ' +
+            shade_pray(base, 0.35) + ' 60%, ' + shade_pray(base, 0.6) + ')',
+        '--fg': fg,
+        '--muted': rgba_pray(fg, 0.62),
+        '--faint': rgba_pray(fg, 0.40),
+        '--line': rgba_pray(gold, 0.35),
+        '--panel': panel,
+        '--panel-line': rgba_pray(gold, 0.25),
+        '--hover': rgba_pray(gold, 0.12),
+        '--accent': accent,
+        '--accent-deep': shade_pray(accent, 0.28),
+        '--gold': gold,
+        '--gold-light': tint_pray(gold, 0.35),
+        '--btn-fg': onAccent,
+        '--plaque-bg': 'linear-gradient(180deg, ' + accent + ', ' + shade_pray(accent, 0.3) + ')',
+        '--plaque-fg': onAccent,
+        '--plaque-border': (luminance_pray(gold) > 0.6) ? gold : accent,
+        '--plaque-shadow': '0 6px 24px ' + rgba_pray(accent, 0.35) +
+            ', inset 0 0 18px ' + rgba_pray(accent, 0.18),
+        '--paper-bg': 'radial-gradient(circle at 12% 8%, ' + rgba_pray(accent, 0.08) +
+            ', transparent 40%), linear-gradient(180deg, ' + paper + ', ' +
+            shade_pray(paper, 0.08) + ')',
+        '--paper-solid': paper,
+        '--paper-ink': paperInk,
+        '--paper-accent': accent,
+        '--paper-line': rgba_pray(paperInk, 0.4),
+        '--paper-ring': paperLight ? shade_pray(paper, 0.12) : tint_pray(base, 0.25),
+        '--paper-edge': paperEdge,
+        '--tube-a': shade_pray(base, 0.2),
+        '--tube-b': mix_pray(base, gold, 0.35),
+        '--tube-c': mix_pray(base, gold, 0.6),
+        '--tube-line': shade_pray(base, 0.55),
+        '--band-a': accent,
+        '--band-b': shade_pray(accent, 0.3),
+        '--stick-a': tint_pray(gold, 0.45),
+        '--stick-b': gold,
+        '--stick-c': shade_pray(gold, 0.12),
+        '--stick-line': shade_pray(gold, 0.45)
+    };
+}
+
+// 根据种子构建单套主题tokens
+function buildThemeFromSeed_pray(name) {
+    const seed = PRAY.THEME_SEEDS[name];
+    if (!seed) return null;
+    return deriveTheme_pray(seed);
+}
+
+// 构建全部主题
+function buildAllFromSeeds_pray() {
+    const out = {};
+    for (const name in PRAY.THEME_SEEDS) {
+        out[name] = buildThemeFromSeed_pray(name);
+    }
+    return out;
+}
+
+// 生成body[data-theme] CSS文本
+function buildThemeRule_pray(name, tokens) {
+    const lines = [];
+    for (const key in tokens) {
+        lines.push('  ' + key + ': ' + tokens[key] + ';');
+    }
+    return 'body[data-theme="' + name + '"] {\n' + lines.join('\n') + '\n}';
+}
+
+function buildThemesCSS_pray() {
+    const list = [];
+    for (const id in THEME_TOKENS) {
+        list.push(buildThemeRule_pray(id, THEME_TOKENS[id]));
+    }
+    return list.join('\n\n');
+}
+
+// 注入style标签到head
+function injectThemesCSS_pray(styleId) {
+    const id = styleId || 'theme-vars';
+    let el = document.getElementById(id);
+    if (!el) {
+        el = document.createElement('style');
+        el.id = id;
+        document.head.appendChild(el);
+    }
+    el.textContent = buildThemesCSS_pray();
+    return el;
+}
+
+// 设置主题，保存localStorage，更新body属性，派发事件
+function setTheme_pray(name, opt) {
+    opt = opt || {};
+    if (!THEME_TOKENS[name]) {
+        console.warn('[theme] 未注册主题：' + name);
+        return false;
+    }
+    document.body.dataset.theme = name;
+    if (opt.persist !== false && window.localStorage) {
+        try {
+            localStorage.setItem(opt.storageKey || PRAY.TKEY, name);
+        } catch (e) { }
+    }
+    document.dispatchEvent(new CustomEvent('themechange', { detail: { theme: name } }));
+    return true;
+}
+
+// 获取css变量计算值
+//function getVar_pray(key, el) {
+    //return getComputedStyle(el || document.body).getPropertyValue(key).trim();
+//}
+
+// 初始化：构建全部主题、注入样式、读取本地存储恢复主题
+function init_theme_pray(opt) {
+    opt = opt || {};
+    THEME_TOKENS = buildAllFromSeeds_pray();
+    injectThemesCSS_pray();
+
+    let saved = null;
+    if (window.localStorage) {
+        try {
+            saved = localStorage.getItem(opt.storageKey || PRAY.TKEY);
+        } catch (e) { }
+    }
+    const target = saved || opt.defaultTheme || "classic";
+    setTheme_pray(target, { persist: false });
+    return target;
+}
+
+// DOM就绪自动初始化
+function domReadyHandler_pray() {
+    //ThemeManager.init
+    init_theme_pray({ defaultTheme: "classic" });
+}
