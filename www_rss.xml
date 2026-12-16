@@ -8,306 +8,345 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Tue, 15 Dec 2026 08:49:28 +0800</lastBuildDate>
-<item><title>Tkinter Colors: Names, Hex Values, and Checks - AskPython</title><link>https://www.askpython.com/python-modules/tkinter/tkinter-colors</link></item>
-<item><title>Python Regex for Case-Insensitive Matching - AskPython</title><link>https://www.askpython.com/python-modules/python-regex-for-case-insensitive-text-matching</link></item>
-<item><title>How to Calculate Dot Product in Python? - AskPython</title><link>https://www.askpython.com/python-modules/numpy/dot-product</link></item>
-<item><title>How to Build a Game Using Python - AskPython</title><link>https://www.askpython.com/resources/how-build-game-using-python</link></item>
-<item><title>NumPy full_like: Same Shape and Type, Your Fill Value - AskPython</title><link>https://www.askpython.com/python-modules/numpy/numpy-full_like</link></item>
-<item><title>How to Convert a Dictionary to a String in Python? - AskPython</title><link>https://www.askpython.com/python/string/dictionary-to-a-string</link></item>
-<item><title>How to Peek in Front of a Deque Without Popping? - AskPython</title><link>https://www.askpython.com/python/built-in-methods/peek-in-front-of-deque</link></item>
-<item><title>NumPy nansum: Sum an Array with NaN Values - AskPython</title><link>https://www.askpython.com/python-modules/numpy/numpy-nansum</link></item>
-<item><title>Pandas Excel: Write a DataFrame to an XLSX File - AskPython</title><link>https://www.askpython.com/python-modules/pandas/pandas-write-to-excel</link></item>
-<item><title>Python Break Statement: How to Exit a Loop - AskPython</title><link>https://www.askpython.com/course/python-course-break-statement</link></item>
-<item><title>Double-decker solar cells could add thousands of miles to EV range - New Atlas</title><link>https://newatlas.com/technology/double-decker-solar-cells-extend-ev-range/</link></item>
-<item><title>Tiny, inflatable 2+1 tent camper balloons into a full 7-sleeper - New Atlas</title><link>https://newatlas.com/camping-trailers/opus-ultralight-cirro-tent-camper/</link></item>
-<item><title>Nissan’s 14th-gen Skyline will get petrolheads twitching in 2027 - New Atlas</title><link>https://newatlas.com/automotive/nissan-14th-gen-skyline-2027-infiniti-q50/</link></item>
-<item><title>LiveWire files for bankruptcy as Harley-Davidson eyes its assets - New Atlas</title><link>https://newatlas.com/motorcycles/livewire-electric-motorcycles-chapter-eleven/</link></item>
-<item><title>Illuminated alarm clock wakes skiers up early on powder days - New Atlas</title><link>https://newatlas.com/outdoors/powder-oracle-alarm-clock-skiers-powder-days/</link></item>
-<item><title>World&amp;#39;s oldest wild bird and prolific mother is back on the nest at age 75 - New Atlas</title><link>https://newatlas.com/biology/world-oldest-wild-bird-wisdom/</link></item>
-<item><title>Kodak revives microfilm that hackers can&amp;#39;t touch – and can last 500 years - New Atlas</title><link>https://newatlas.com/technology/kodak-microfilm-genus-archival-storage/</link></item>
-<item><title>US Senate advances bill to lift supersonic ban after 53 years - New Atlas</title><link>https://newatlas.com/aircraft/us-senate-lifts-supersonic-ban-after-half-century/</link></item>
-<item><title>Inventor rides DIY electric hoverboard over city and through river canyons - New Atlas</title><link>https://newatlas.com/engineering/inventor-marvel-hoverboard-china-song-xingyu/</link></item>
-<item><title>Tiny house brings studio apartment comfort to small living - New Atlas</title><link>https://newatlas.com/tiny-houses/nest-mint/</link></item>
-<item><title>Standalone system gives an instant, objective assessment of Parkinson&amp;#39;s - New Atlas</title><link>https://newatlas.com/medical-tech/prims-parkinsons-assessment-system/</link></item>
-<item><title>Quantum weirdness could generate a kind of antigravity - New Atlas</title><link>https://newatlas.com/physics/quantum-weirdness-antigravity/</link></item>
-<item><title>Single operator controls a 30+ drone swarm via voice command - New Atlas</title><link>https://newatlas.com/military/lockheed-martin-drone-swarm-control-voice/</link></item>
-<item><title>Hot Mercedes electric simulates palpable gear changes &amp; engine growl - New Atlas</title><link>https://newatlas.com/automotive/mercedes-amg-c53-electric-sedan/</link></item>
-<item><title>McLaren declares the V8 as dead - New Atlas</title><link>https://newatlas.com/automotive/mclaren-ditches-v8/</link></item>
-<item><title>Dolphin-like fins could make wave-powered robot boats go forever - New Atlas</title><link>https://newatlas.com/marine/university-michigan-flexible-fin-wave-propulsion-usv/</link></item>
-<item><title>Spiderweb designs make robotic touch sensors 22% more accurate - New Atlas</title><link>https://newatlas.com/electronics/spiderweb-shapes-better-sensors/</link></item>
-<item><title>Robotic pitstop cleans out busy driverless taxis between rides - New Atlas</title><link>https://newatlas.com/transport/robotic-pitstop-cleans-robotaxis-aseon-labs-pods/</link></item>
-<item><title>Engineers design a mechanical computer that uses waves to think - New Atlas</title><link>https://newatlas.com/technology/mechanical-computer-uses-waves-to-perceive/</link></item>
-<item><title>Review: Slimline personal assistant has one advantage over its competition - New Atlas</title><link>https://newatlas.com/consumer-tech/comu-action-pro-ai-meeting-note-taker-review/</link></item>
-<item><title>US camper van builder brings back the small, cheap pop-up daily camper - New Atlas</title><link>https://newatlas.com/campervans/peace-promaster-city-small-camper-van/</link></item>
-<item><title>Innovative tech turns clothing into &amp;#39;wearable stethoscope&amp;#39; - New Atlas</title><link>https://newatlas.com/medical-devices/fiwas-wireless-wearable-stethoscope-clothing/</link></item>
-<item><title>Night vision camera shoots full-color video in pitch darkness - New Atlas</title><link>https://newatlas.com/photography/night-vision-camera-color-orioier-omninight/</link></item>
-<item><title>40-ft shipping container becomes surprisingly comfortable tiny house - New Atlas</title><link>https://newatlas.com/tiny-houses/shipping-container-tiny-house-listings/</link></item>
-<item><title>Review: Tiny 1-oz thermal camera makes everyday life fascinating - New Atlas</title><link>https://newatlas.com/consumer-tech/review-thermal-master-p3-lite/</link></item>
-<item><title>Former Dyson and Bentley designer tackles handlebar flex on folding bikes - New Atlas</title><link>https://newatlas.com/bicycles/foray-folding-carbon-bikes-handlebar-flex/</link></item>
-<item><title>Self-driving sedan with a vanishing steering wheel enters production - New Atlas</title><link>https://newatlas.com/automotive/tensor-robocar-series-production-vinfast/</link></item>
-<item><title>Slide-out micro-camper pod creates a cozy camping wagon in 30 seconds - New Atlas</title><link>https://newatlas.com/campervans/dream-in-car-camper-drawer/</link></item>
-<item><title>Razory utility knife sneaks 11 other functions into your EDC kit - New Atlas</title><link>https://newatlas.com/knives-multitools/cardon-x1-utility-knife-multitool/</link></item>
-<item><title>Slim micro van power-pedals its way through city centers - New Atlas</title><link>https://newatlas.com/urban-transport/minimal-pedal-4-electric-delivery-vehicle/</link></item>
-<item><title>DARPA drones mimic eagles to squeeze 2x the range out of small battery - New Atlas</title><link>https://newatlas.com/aircraft/darpa-albatross-software-drone-flight-endurance/</link></item>
-<item><title>Insta360&amp;#39;s snap-on screen transforms basic phone into video powerhouse - New Atlas</title><link>https://newatlas.com/photography/insta360-snap-inspo-remote-bundle-vlogging-selfie-screen/</link></item>
-<item><title>Best natural world photos of 2026 have been unveiled - New Atlas</title><link>https://newatlas.com/photography/2026-international-landscape-photographer/</link></item>
-<item><title>&amp;#39;Glowing&amp;#39; cells reveal how herpes raises the risk of Alzheimer&amp;#39;s disease - New Atlas</title><link>https://newatlas.com/brain/alzheimers-dementia/glowing-cells-herpes-risk-alzheimers/</link></item>
-<item><title>Japanese glamping icon sends travel trailer-size air tent to the USA - New Atlas</title><link>https://newatlas.com/tents/snow-peak-aero-inflatable-tent/</link></item>
-<item><title>Sun-soaking rugged laptop pops a magnetic camera up top - New Atlas</title><link>https://newatlas.com/laptops/oukitel-rg14p-solar-rugged-laptop/</link></item>
-<item><title>BMW Designworks leads design of stair-climbing luxury AI wheelchair - New Atlas</title><link>https://newatlas.com/urban-transport/pixelwerks-one-bmw-designworks-ai-wheelchair/</link></item>
-<item><title>24-ft tiny house squeezes in flexible six-seater living room - New Atlas</title><link>https://newatlas.com/tiny-houses/restoration-modern-tiny-living/</link></item>
-<item><title>Feral tracked crawler rises from the dead as driverless snow machine - New Atlas</title><link>https://newatlas.com/automotive/einride-autonomous-electric-tracked-crawler-sweden-demo/</link></item>
-<item><title>Enzyme that acts like a radio lets cells tune into stress - New Atlas</title><link>https://newatlas.com/biology/enzyme-acts-like-radio-tunes-stress/</link></item>
-<item><title>Always wanted an electric Ducati Diavel? Meet the Rezon Bohemia - New Atlas</title><link>https://newatlas.com/motorcycles/rezon-bohemia-electric-muscle-cruiser/</link></item>
-<item><title>Chassis-free hoistable camper cube is base for cheap DIY micro-camping - New Atlas</title><link>https://newatlas.com/camping-trailers/freedom-cuboid-camper-pod/</link></item>
-<item><title>World-first experiment shows light can bounce backward in time - New Atlas</title><link>https://newatlas.com/physics/time-reversal-waves-optical-light/</link></item>
-<item><title>Rugged SUV doubles as its own hydraulic jack - New Atlas</title><link>https://newatlas.com/automotive/denza-b8/</link></item>
-<item><title>This caviar is made from ingredients no one would suspect - New Atlas</title><link>https://newatlas.com/good-thinking/caviar-substitute-food-waste/</link></item>
-<item><title>American drivers lose out again as Honda takes its EV future to India - New Atlas</title><link>https://newatlas.com/automotive/honda-india-alpha-electric-suv/</link></item>
-<item><title>Compact A-frame tiny house makes space for the essentials - New Atlas</title><link>https://newatlas.com/tiny-houses/brda-2-mini-domy-a-frame/</link></item>
-<item><title>‘Squeeze’ experiment comes close to putting visible object in quantum state - New Atlas</title><link>https://newatlas.com/physics/squeeze-experiment-visible-object-quantum-state/</link></item>
-<item><title>This electric café racer channels the spirit of &amp;#39;70s rock &amp;#39;n&amp;#39; roll - New Atlas</title><link>https://newatlas.com/motorcycles/lyric-vinyl/</link></item>
-<item><title>Blood donations could transfer dementia-fighting benefits of exercise - New Atlas</title><link>https://newatlas.com/brain/alzheimers-dementia/blood-donations-dementia-benefits-exercise/</link></item>
-<item><title>This clever ceiling upgrade makes old apartments cooler and quieter - New Atlas</title><link>https://newatlas.com/architecture/combisound-soundproofing-insulation-old-buildings/</link></item>
-<item><title>Concept phone sharpens photos via a spinning lens turntable - New Atlas</title><link>https://newatlas.com/mobile-technology/tecno-lenses-turntable-one-sensor-full-focal-architecture/</link></item>
-<item><title>Supercharged Ozempic pill for diabetes hits the US next month - New Atlas</title><link>https://newatlas.com/diabetes/suprecharged-oral-ozempic-diabetes-fda/</link></item>
-<item><title>$20,000 robot butler helps you with your household chores - New Atlas</title><link>https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/</link></item>
-<item><title>Human brain replaces game controller in new approach to mind control - New Atlas</title><link>https://newatlas.com/technology/gamers-ditched-joystick-steered-with-their-brains/</link></item>
-<item><title>950-lb plastic teardrop camper is a simple hitchable escape plan - New Atlas</title><link>https://newatlas.com/camping-trailers/custom-compacts-s-micro-camper/</link></item>
-<item><title>Electric SUV smashes Guinness World Record for longest journey - New Atlas</title><link>https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/</link></item>
-<item><title>Rustic off-grid tiny house makes 238 sq ft go a long way - New Atlas</title><link>https://newatlas.com/tiny-houses/thoreau-indigo-river-tiny-homes/</link></item>
-<item><title>Indian sticks a 12.3-inch touchscreen on a motorcycle - New Atlas</title><link>https://newatlas.com/motorcycles/indian-motorcycle-2027-powerplus-scout-models/</link></item>
-<item><title>Insta360 drops the world&amp;#39;s first autofocus action cam - New Atlas</title><link>https://newatlas.com/photography/insta360-acepro3-action-camera-autofocus-variable-aperture/</link></item>
-<item><title>秦四清：学者的为人师表 - 科学网博客</title><link>https://blog.sciencenet.cn/blog-575926-1565060.html</link></item>
-<item><title>宁笔：华人引文桂冠奖获得者黄大卫的博士论文 - 科学网博客</title><link>https://blog.sciencenet.cn/blog-408109-1565032.html</link></item>
-<item><title>是什么造就人类皮肤的独有特征？科… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-41174-1564985.html</link></item>
-<item><title>从创新项目看本科生科研导向热度 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-729911-1564852.html</link></item>
-<item><title>研究揭示关节炎老年人居家和… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3650976-1565135.html</link></item>
-<item><title>独家专访 | 郑州大学张毅教… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3574014-1565118.html</link></item>
-<item><title>Water期刊专题研讨会：水环… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1565126.html</link></item>
-<item><title>100 本人文社科 SSCI 好刊！… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3462448-1565108.html</link></item>
-<item><title>“智能治理与公共事务（IGPA… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3563286-1565096.html</link></item>
-<item><title>[转载]2027年工业人工智能与… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3652364-1565093.html</link></item>
-<item><title>《复杂系统建模与仿真（英文… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3534092-1565070.html</link></item>
-<item><title>NML文章集锦|析氧电催化(四) - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3411509-1565062.html</link></item>
-<item><title>Photon Science文章速览 | … - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3529677-1563399.html</link></item>
-<item><title>科学网2026年11月十佳博文榜单公布！ - 科学网博客</title><link>http://blog.sciencenet.cn/blog-45-1564560.html</link></item>
-<item><title>封面文章丨真菌“钥匙”CREP1叩开植物共生之门 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-45-1564462.html</link></item>
-<item><title>园艺为什么是稀有植物保护的关键 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-38998-1565137.html</link></item>
-<item><title>稿件桌据(desk rejection)的意见该怎么柔和些？ - 科学网博客</title><link>http://blog.sciencenet.cn/blog-60980-1565134.html</link></item>
-<item><title>科研随笔：一种被低估的写作体裁 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3380716-1565130.html</link></item>
-<item><title>MDPI 优秀编委奖中国区获奖名单公布！ - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1565117.html</link></item>
-<item><title>2026年Power and Energy Future青年学者论坛成功召开 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3563286-1565073.html</link></item>
-<item><title>考研倒计时｜我发现刷手机根本停不下来 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3383728-1565064.html</link></item>
-<item><title>NML文章集锦|析氧电催化(三) - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3411509-1565061.html</link></item>
-<item><title>那方水土那方人34. 九 行在当年（1） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3622817-1565023.html</link></item>
-<item><title>2026年漂亮银杏-7（落叶归根） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3370941-1565039.html</link></item>
-<item><title>酱文化漫谈：豆瓮飘酱香，厨房藏药方 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-437607-1565140.html</link></item>
-<item><title>NATURE REVIEWS ENDOCRINOLOGY 发文概况 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-2724438-1565045.html</link></item>
-<item><title>奶奶做的米酒（故乡童年回忆之十七） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-708326-1565069.html</link></item>
-<item><title>从1万到70万千瓦 他们为三峡奋… - 科学网博客</title><link>https://blog.sciencenet.cn/blog.php?mod=vinfo&amp;pid=6050</link></item>
-<item><title>向深海再进一步！我国载人深潜… - 科学网博客</title><link>https://blog.sciencenet.cn/blog.php?mod=vinfo&amp;pid=6049</link></item>
-<item><title>2004.8米！中国深海钻探刷新这… - 科学网博客</title><link>https://blog.sciencenet.cn/blog.php?mod=vinfo&amp;pid=6048</link></item>
-<item><title>猪吃得少还长得快 大脑或在发… - 科学网博客</title><link>https://blog.sciencenet.cn/blog.php?mod=vinfo&amp;pid=6047</link></item>
-<item><title>科研工作者的实用型创作：以高价值信息… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3380716-1564870.html</link></item>
-<item><title>作者专访 | 中国科学院杨新春：材料研… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3574014-1564626.html</link></item>
-<item><title>更新版！科研人员如何负责任地使用AI工… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3411312-1564742.html</link></item>
-<item><title>顾客是上帝，但传菜时你是下游--看懂职… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3464286-1565041.html</link></item>
-<item><title>AI 时代，工科未必长青，文科未必无路 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3464286-1564720.html</link></item>
-<item><title>滑向新天坑的计算机专业该如何自救？--… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3464286-1564410.html</link></item>
-<item><title>孩子越辅导越&amp;quot;笨&amp;quot;？问题可能不在孩… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-42659-1564074.html</link></item>
-<item><title>植物札记之马尾松（松科松属） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-57129-1564863.html</link></item>
-<item><title>人体内维生素C的浓度梯度是如何形成的… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-526326-1564774.html</link></item>
-<item><title>黄苞蝎尾蕉：翠叶迎风尤俊俏，金翎翘尾… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-437607-1564628.html</link></item>
-<item><title>听雪：北京雪落无声背后的声学物理AI问… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-1375795-1564053.html</link></item>
-<item><title>爷爷の手迹（The 120th Anniversary of… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-2048045-1564926.html</link></item>
-<item><title>我国科学家的代际图谱与历史责任 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-279293-1564829.html</link></item>
-<item><title>读已死之人的书之202：科塞的《理念人… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-829-1564542.html</link></item>
-<item><title>湖畔铁路上的求学记忆——我的青少年时… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3234816-1563693.html</link></item>
-<item><title>创新的魅力：孟德尔的先驱—药剂师科拉… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-526326-1563239.html</link></item>
-<item><title>那方水土那方人33. 八 当年的住（4） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3622817-1564843.html</link></item>
-<item><title>那方水土那方人32. 八 当年的住（3） - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3622817-1564584.html</link></item>
-<item><title>周末到崇明岛看碉堡/掩体 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-71964-1564914.html</link></item>
-<item><title>美洲古代文明大展观后记 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-374215-1564457.html</link></item>
-<item><title>NML文章集锦|固态电池(一) - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3411509-1564874.html</link></item>
-<item><title>最新研究|广西大学王开拓副教授团队：… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3563286-1564819.html</link></item>
-<item><title>NML文章集锦|析氧电催化(一) - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3411509-1564745.html</link></item>
-<item><title>Photon Science | 上海同步辐射光源：… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3529677-1564730.html</link></item>
-<item><title>当智能变得廉价，我们的核心竞争力还剩… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3567318-1565013.html</link></item>
-<item><title>保护园艺如何把“养活植物”变成一门专… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-38998-1565007.html</link></item>
-<item><title>保护园艺不是项目，而是植物园的根本 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-38998-1564885.html</link></item>
-<item><title>关于科研业绩考核的思考 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-213646-1564866.html</link></item>
-<item><title>从Email到微信看社会演变 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-729911-1564850.html</link></item>
-<item><title>科学家将普通木材转化为可媲美铝的透明… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-41174-1565116.html</link></item>
-<item><title>规律运动显著改善房颤等心律失常 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-41174-1564940.html</link></item>
-<item><title>核糖体成熟的过程比科学家长期以为的要… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-41174-1564426.html</link></item>
-<item><title>线粒体移植：一场跑在证据前面的竞赛《… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-41174-1564713.html</link></item>
-<item><title>2026年漂亮银杏-6（化学馆前的两棵银杏… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3370941-1564731.html</link></item>
-<item><title>题建刚兄阳光明媚明教寺诸照 - 科学网博客</title><link>http://blog.sciencenet.cn/blog-595906-1563986.html</link></item>
-<item><title>MDPI Polymers奖学金颁奖仪式在武汉理… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1564826.html</link></item>
-<item><title>年度盘点| Frontiers 前沿星球奖在 202… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3465500-1564751.html</link></item>
-<item><title>首届 Michele Parrinello 奖圆桌论坛回… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1564543.html</link></item>
-<item><title>曼迪匹艾（MDPI）应邀参加2026 年广东… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1564363.html</link></item>
-<item><title>GPT-6 论文指令，强到无可替代（附超全… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3652364-1564346.html</link></item>
-<item><title>封面文章丨《盐湖研究》：咪… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-45-1562604.html</link></item>
-<item><title>Molecules–四川大学青年学… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-3516770-1562962.html</link></item>
-<item><title>从「存起来」到「跑起来」：… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-377709-1562961.html</link></item>
-<item><title>师生同一办公室办公是什么体… - 科学网博客</title><link>http://blog.sciencenet.cn/blog-1129566-1562880.html</link></item>
-<item><title>Crystal Lake Scores Season 2 Renewal Amid Friday The 13th Prequel Streaming Success - Empire</title><link>https://www.empireonline.com/tv/news/crystal-lake-scores-season-2-renewal-amid-friday-the-13th-prequel-streaming-success/</link></item>
-<item><title>Alex Kurtzman To Exit As Head Of Star Trek On TV At The End Of 2026 - Empire</title><link>https://www.empireonline.com/tv/news/alex-kurtzman-to-exit-as-head-of-star-trek-on-tv-at-the-end-of-2026/</link></item>
-<item><title>Cate Blanchett, Penélope Cruz And Fernanda Torres Circling Todd Haynes Movie The Maids - Empire</title><link>https://www.empireonline.com/movies/news/cate-blanchett-penelope-cruz-and-fernanda-torres-circling-todd-haynes-movie-the-maids/</link></item>
-<item><title>Gore Verbinski To Direct ‘The Saint’ Reboot At Paramount - Empire</title><link>https://www.empireonline.com/movies/news/gore-verbinski-to-direct-the-saint-reboot-at-paramount/</link></item>
-<item><title>The Best TV Shows Of 2026 - Empire</title><link>https://www.empireonline.com/tv/features/best-tv-2026/</link></item>
-<item><title>The Lord Of The Rings: The Hunt For Gollum Reveals Jamie Dornan Aragorn In Andy Serkis’ Fantasy Epic - Empire</title><link>https://www.empireonline.com/movies/news/the-lord-of-the-rings-the-hunt-for-gollum-reveals-jamie-dornan-aragorn-in-andy-serkis-fantasy-epic/</link></item>
-<item><title>Your Friendly Neighborhood Spider-Man Season 2 Trailer Teases A Peter Parker With More Venom - Empire</title><link>https://www.empireonline.com/tv/news/your-friendly-neighborhood-spider-man-season-2-trailer-teases-a-peter-parker-with-more-venom/</link></item>
-<item><title>Star Wars: Starfighter Has ‘No Homework Required’ For Audiences, Says Shawn Levy - Empire</title><link>https://www.empireonline.com/movies/news/star-wars-starfighter-no-homework-required-exclusive/</link></item>
-<item><title>Daredevil: Born Again Season 3 Will Close Out The Show ‘On Our Terms’, Says Charlie Cox - Empire</title><link>https://www.empireonline.com/tv/news/daredevil-born-again-season-3-close-out-the-show-on-our-terms-charlie-cox-exclusive/</link></item>
-<item><title>Varanasi Will Be ‘Five Times Bigger’ Than RRR With ‘A Very Indiana Jones Vibe’ - Empire</title><link>https://www.empireonline.com/movies/news/varanasi-five-times-bigger-than-rrr-ss-rajamouli-mahesh-babu-exclusive/</link></item>
-<item><title>Timothée Chalamet And Luca Guadagnino Eye Reteam On WWII Detective Movie Five Decembers - Empire</title><link>https://www.empireonline.com/movies/news/timothee-chalamet-and-luca-guadagnino-eye-reteam-on-wwii-detective-movie-five-decembers/</link></item>
-<item><title>Ahsoka Is Haunted By ‘A Terrible Memory’ In Season 2, Teases Rosario Dawson - Empire</title><link>https://www.empireonline.com/tv/news/ahsoka-season-2-haunted-by-terrible-memory-rosario-dawson-exclusive/</link></item>
-<item><title>Spaceballs 2 Takes ‘A Lot Of Inspiration From The Force Awakens’, Says Josh Gad - Empire</title><link>https://www.empireonline.com/movies/news/spaceballs-2-inspiration-from-star-wars-force-awakens-josh-gad-exclusive/</link></item>
-<item><title>Matt Damon And The Draken Crew Look Back On The Odyssey: ‘I Gave Everything I Had’ - Empire</title><link>https://www.empireonline.com/movies/news/the-odyssey-matt-damon-looks-back-i-gave-everything-exclusive/</link></item>
-<item><title>How To Train Your Dragon 2: Dean DeBlois Teases More Dragons, Hiccup’s Growth, And Story Changes - Empire</title><link>https://www.empireonline.com/movies/features/how-to-train-your-dragon-2-trailer-interview-dean-deblois/</link></item>
-<item><title>Bioshock Memento Mori Revealed As Fourth Game In First-Person Shooter Franchise — See The Teaser - Empire</title><link>https://www.empireonline.com/movies/news/bioshock-memento-mori-revealed-as-fourth-game-in-first-person-shooter-franchise-see-the-teaser/</link></item>
-<item><title>The Simpsons: Hit &amp; Run Remaster Is Officially Happening — And It’s Coming Summer 2027 - Empire</title><link>https://www.empireonline.com/movies/news/the-simpsons-hit-run-remaster-is-officially-happening-and-its-coming-summer-2027/</link></item>
-<item><title>Lord Of The Rings: Legolas Game Revealed From Tomb Raider Survivor Trilogy Devs — Watch The Trailer - Empire</title><link>https://www.empireonline.com/movies/news/lord-of-the-rings-legolas-game-revealed-from-tomb-raider-survivor-trilogy-devs-watch-the-trailer/</link></item>
-<item><title>Knights Of The Old Republic Remake Trailer Reveals Saber Interactive’s Star Wars RPG Rebuild - Empire</title><link>https://www.empireonline.com/movies/news/knights-of-the-old-republic-remake-trailer-reveals-saber-interactives-star-wars-rpg-rebuild/</link></item>
-<item><title>Kingdom Hearts Collection &amp;#92;[I-III&amp;#92;] - Empire</title><link>https://www.empireonline.com/gaming/reviews/kingdom-hearts-collection-i-iii/</link></item>
-<item><title>The Land Of Nod Trailer Teases Mysterious A24 Horror From Skinamarink Director Kyle Edward Ball - Empire</title><link>https://www.empireonline.com/movies/news/land-of-nod-trailer-teases-mysterious-a24-horror-from-skinamarink-director-kyle-edward-ball/</link></item>
-<item><title>The Trip To The Northern Lights - Empire</title><link>https://www.empireonline.com/tv/reviews/the-trip-to-the-northern-lights/</link></item>
-<item><title>The Odyssey: Christopher Nolan ‘Instantly Loved’ Robert Pattinson’s Iconic ‘Beggars’ Line Delivery - Empire</title><link>https://www.empireonline.com/movies/news/the-odyssey-christopher-nolan-instantly-loved-robert-pattinson-beggars-line-exclusive/</link></item>
-<item><title>Michael B Jordan Brings The Thomas Crown Affair Into The 21st Century – After Loving The Brosnan One - Empire</title><link>https://www.empireonline.com/movies/news/michael-b-jordan-thomas-crown-affair-loved-the-brosnan-version/</link></item>
-<item><title>A Knight Of The Seven Kingdoms Season 2 Trailer Sends Dunk And Egg To Dorne — And Lady Rohanne - Empire</title><link>https://www.empireonline.com/tv/news/a-knight-of-the-seven-kingdoms-season-2-trailer-sends-dunk-and-egg-to-dorne-and-lady-rohanne/</link></item>
-<item><title>Empire’s The Thomas Crown Affair Cover Leads The 2027 Preview Issue - Empire</title><link>https://www.empireonline.com/movies/news/thomas-crown-affair-cover-2027-preview-issue/</link></item>
-<item><title>Avengers: Doomsday Will Officially See The Return Of Iman Vellani As Ms. Marvel - Empire</title><link>https://www.empireonline.com/movies/news/avengers-doomsday-will-officially-see-the-return-of-iman-vellani-as-ms-marvel/</link></item>
-<item><title>Dune: Part Three - Empire</title><link>https://www.empireonline.com/movies/reviews/dune-part-three/</link></item>
-<item><title>Twin Peaks: The Game On Its Way With Full Series Cast Returning — Set Between Seasons 2 And 3 - Empire</title><link>https://www.empireonline.com/tv/news/twin-peaks-the-game-on-its-way-with-full-series-cast-returning-set-between-seasons-2-and-3/</link></item>
-<item><title>Spaceballs: The New One Trailer Spoofs Dune, Star Wars And Avatar As Somehow, Dark Helmet Returns - Empire</title><link>https://www.empireonline.com/movies/news/spaceballs-the-new-one-trailer-spoofs-dune-star-wars-and-avatar-as-somehow-dark-helmet-returns/</link></item>
-<item><title>Only Murders In The Building: Season 6 - Empire</title><link>https://www.empireonline.com/tv/reviews/only-murders-in-the-building-season-6/</link></item>
-<item><title>Sonic 4 Trailer Sees Team Sonic And Amy Rose Face Dr. Robotnik In A Battle Across Time - Empire</title><link>https://www.empireonline.com/movies/news/sonic-4-trailer-teases-metal-sonic-amy-rose-dr-robotniks-return-and-wild-time-travel-hijinks/</link></item>
-<item><title>Russo Brothers Ask Avengers: Doomsday Fans To Not Share Spoilers In Letter: ‘Doom Demands Silence’ - Empire</title><link>https://www.empireonline.com/movies/news/russo-brothers-ask-avengers-doomsday-fans-to-not-share-spoilers-in-letter-doom-demands-silence/</link></item>
-<item><title>Jordan Peele’s Next Movie Sets Summer 2027 Shoot — First Casting Details Revealed - Empire</title><link>https://www.empireonline.com/movies/news/jordan-peeles-next-movie-sets-summer-2027-shoot-first-casting-details-revealed/</link></item>
-<item><title>Warhammer 40,000: Dawn of War IV - Empire</title><link>https://www.empireonline.com/gaming/reviews/warhammer-40000-dawn-of-war-iv/</link></item>
-<item><title>Godzilla X Kong: Supernova Trailer: Kong Goes Ape As SpaceGodzilla Emerges In MonsterVerse Sequel - Empire</title><link>https://www.empireonline.com/movies/news/godzilla-x-kong-supernova-trailer-kong-goes-ape-as-spacegodzilla-emerges-in-monsterverse-sequel/</link></item>
-<item><title>Frank Miller, Iconic Comics Writer Of The Dark Knight Returns, 300, Sin City And More, Dies Aged 69 - Empire</title><link>https://www.empireonline.com/movies/news/frank-miller-iconic-comics-writer-of-the-dark-knight-returns-300-sin-city-and-more-dies-aged-69/</link></item>
-<item><title>Jake Gyllenhaal Is Having A Brawl In Action-Packed Road House 2 Trailer - Empire</title><link>https://www.empireonline.com/movies/news/jake-gyllenhaal-is-having-a-brawl-in-action-packed-road-house-2-trailer/</link></item>
-<item><title>The Simpsons Vs The Future: The Movie Confirms September 2027 Release With Avengers Parody Trailer - Empire</title><link>https://www.empireonline.com/movies/news/the-simpsons-vs-the-future-the-movie-confirms-september-2027-release-with-avengers-parody-trailer/</link></item>
-<item><title>Spider-Man: Beyond The Spider-Verse Trailer Sees Miles Morales Try To Save His Dad’s Life - Empire</title><link>https://www.empireonline.com/movies/news/spider-man-beyond-the-spider-verse-trailer-miles-morales-save-his-dad/</link></item>
-<item><title>The Twin Trailer: Jamie Dornan And Mackenzie Davis Hide A Killer Secret In Netflix Thriller - Empire</title><link>https://www.empireonline.com/tv/news/the-twin-trailer-jamie-dornan-and-mackenzie-davis-hide-a-killer-secret-in-netflix-thriller/</link></item>
-<item><title>Tom Waits Is One-Of-A-Kind. Who Better To Voice A Hardboiled Alien Detective In Ray Gunn? - Empire</title><link>https://www.empireonline.com/movies/features/tom-waits-interview-ray-gunn-alien-detective/</link></item>
-<item><title>The Cat In The Hat (2026) - Empire</title><link>https://www.empireonline.com/movies/reviews/the-cat-in-the-hat-2026/</link></item>
-<item><title>Zack Snyder 300 Prequel Series ‘Sparta’ Finally Nears Production Start At Netflix - Empire</title><link>https://www.empireonline.com/tv/news/zack-snyder-300-prequel-series-nears-production-start-at-netflix/</link></item>
-<item><title>Wes Anderson Casts Waiting For The Out Star Josh Finan In Next Movie - Empire</title><link>https://www.empireonline.com/movies/news/wes-anderson-casts-waiting-for-the-out-star-josh-finan-in-next-movie/</link></item>
-<item><title>Godzilla Minus Zero: The Inside Story On The ‘Scarier’ Black-And-White Minus Colour Version - Empire</title><link>https://www.empireonline.com/movies/features/godzilla-minus-zero-minus-color-inside-story-on-scarier-black-and-white-minus-version/</link></item>
-<item><title>Violent Night 2 - Empire</title><link>https://www.empireonline.com/movies/reviews/violent-night-2/</link></item>
-<item><title>I See Buildings Fall Like Lightning - Empire</title><link>https://www.empireonline.com/movies/reviews/i-see-buildings-fall-like-lightning/</link></item>
-<item><title>Pride And Prejudice (2026) - Empire</title><link>https://www.empireonline.com/tv/reviews/pride-and-prejudice-2026/</link></item>
-<item><title>Star Wars: Episode X Screen Tests Start As The Skywalker Saga Seeks Next Generation Of Heroes - Empire</title><link>https://www.empireonline.com/movies/news/star-wars-episode-x-screen-tests-start-as-the-skywalker-saga-seeks-next-generation-of-heroes/</link></item>
-<item><title>River Trailer Teases Gnarly Masked Killer Slasher Movie From Blumhouse Atomic - Empire</title><link>https://www.empireonline.com/movies/news/river-trailer-teases-gnarly-masked-killer-slasher-movie-from-blumhouse-atomic/</link></item>
-<item><title>David Jonsson And Paul Dano Team On Psychological Horror Movie I Am The River - Empire</title><link>https://www.empireonline.com/movies/news/david-jonsson-and-paul-dano-team-on-psychological-horror-movie-i-am-the-river/</link></item>
-<item><title>The Man With The Bag - Empire</title><link>https://www.empireonline.com/movies/reviews/the-man-with-the-bag/</link></item>
-<item><title>Marvel’s Iron Man Trailer Teases Tony Stark Taking Flight In EA’s Long Awaited Superhero Game - Empire</title><link>https://www.empireonline.com/movies/news/marvels-iron-man-trailer-teases-tony-stark-taking-flight-in-eas-long-awaited-superhero-game/</link></item>
-<item><title>Emma D’Arcy To Star Alongside Zendaya In Alex Garland A24 Sci-Fi Movie - Empire</title><link>https://www.empireonline.com/movies/news/emma-darcy-to-star-alongside-zendaya-in-alex-garland-a24-sci-fi-movie/</link></item>
-<item><title>Christopher Nolan Shares Tribute To Michael Caine: ‘He Was My Lucky Charm’ - Empire</title><link>https://www.empireonline.com/movies/news/christopher-nolan-tribute-to-michael-caine/</link></item>
-<item><title>Michael Caine Dies Aged 93 - Empire</title><link>https://www.empireonline.com/movies/news/michael-caine-dies-aged-93/</link></item>
-<item><title>Harry Potter Series Confirms Episode Release Timings: When To Watch On Christmas Day - Empire</title><link>https://www.empireonline.com/tv/news/harry-potter-series-confirms-episode-release-timings-when-to-watch-on-christmas-day/</link></item>
-<item><title>The Take Trailer: Robert Pattinson Goes On The Rob With Denzel Washington In Netflix Heist Thriller - Empire</title><link>https://www.empireonline.com/movies/news/the-take-trailer-robert-pattinson-goes-on-the-rob-with-denzel-washington-in-netflix-heist-thriller/</link></item>
-<item><title>The Studio Season 2 Confirms 2027 Release Date – And Unveils Star-Packed First Trailer - Empire</title><link>https://www.empireonline.com/tv/news/the-studio-season-2-release-date-confirmed-2027-trailer/</link></item>
-<item><title>Quentin Tarantino Reconsiders His 10-Movie Rule: ‘I’m Officially Gonna Be Making Old Man Movies’ - Empire</title><link>https://www.empireonline.com/movies/news/quentin-tarantino-reconsiders-his-10-movie-rule-im-officially-gonna-be-making-old-man-movies/</link></item>
-<item><title>Dave Bautista Confirms Star Wars: Starfighter Role After Trailer Teases New Alien Character - Empire</title><link>https://www.empireonline.com/movies/news/dave-bautista-confirms-star-wars-starfighter-role-after-trailer-teases-new-alien-character/</link></item>
-<item><title>Star Wars: Starfighter Trailer Introduces Ryan Gosling’s Rogue Hero, New Planets And Villains - Empire</title><link>https://www.empireonline.com/movies/news/star-wars-starfighter-trailer-ryan-gosling-heroes-planets-villains/</link></item>
-<item><title>Denis Villeneuve Won’t ‘Change The DNA Of James Bond’ In His 007 Movie: ‘I Love Traditions’ - Empire</title><link>https://www.empireonline.com/movies/news/denis-villeneuve-wont-change-the-dna-of-james-bond-in-his-007-movie-i-love-traditions/</link></item>
-<item><title>Denis Villeneuve ‘Disappointed’ By Dune And Doomsday Joint Release Date: ‘It Was Impossible To Move’ - Empire</title><link>https://www.empireonline.com/movies/news/denis-villeneuve-disappointed-by-dune-and-doomsday-joint-release-date-it-was-impossible-to-move/</link></item>
-<item><title>Empire Gift Guide 2026: The Ultimate Movie Fan Edit - Empire</title><link>https://www.empireonline.com/movies/features/movie-gift-guide-2026-ultimate-film-fan-edit/</link></item>
-<item><title>Grand Theft Auto VI Isn’t Just A Crime Story, It’s A Killer Love Story Too - Empire</title><link>https://www.empireonline.com/movies/features/grand-theft-auto-6-killer-love-story/</link></item>
-<item><title>The Lord Of The Rings: The Hunt For Gollum Wraps Filming Ahead Of 2027 Cinema Release - Empire</title><link>https://www.empireonline.com/movies/news/lord-of-the-rings-hunt-for-gollum-wraps-filming/</link></item>
-<item><title>Will Ferrell Comedy The Hawk Cancelled After One Season By Netflix - Empire</title><link>https://www.empireonline.com/tv/news/will-ferrell-comedy-the-hawk-cancelled-after-one-season-by-netflix/</link></item>
-<item><title>Hunger Games Producer Would Adapt Mockingjay ‘All In One’ Today: ‘Audiences Find It Cynical’ - Empire</title><link>https://www.empireonline.com/movies/news/hunger-games-producer-would-adapt-mockingjay-all-in-one-today-exclusive/</link></item>
-<item><title>The Lord Of The Rings: The Rings Of Power Scores Season 4 Renewal Ahead Of Spring 2027 Shoot - Empire</title><link>https://www.empireonline.com/tv/news/the-lord-of-the-rings-the-rings-of-power-scores-season-4-renewal-ahead-of-spring-2027-shoot/</link></item>
-<item><title>Ted Lasso Season 5 Officially Confirmed At Apple TV Following Season 4 Cliffhanger - Empire</title><link>https://www.empireonline.com/tv/news/ted-lasso-season-5-officially-confirmed-at-apple-tv-following-season-4-cliffhanger/</link></item>
-<item><title>Steven Spielberg’s Western Movie Is The Heart Of Winter — And Paul Thomas Anderson Wrote The Script - Empire</title><link>https://www.empireonline.com/movies/news/steven-spielbergs-western-movie-is-the-heart-of-winter-and-paul-thomas-anderson-wrote-the-script/</link></item>
-<item><title>Focker-In-Law - Empire</title><link>https://www.empireonline.com/movies/reviews/focker-in-law/</link></item>
-<item><title>Blade Runner 2099 - Empire</title><link>https://www.empireonline.com/tv/reviews/blade-runner-2099/</link></item>
-<item><title>Avengers: Doomsday Final Trailer Sees Steve Rogers Recruited By The Fantastic Four - Empire</title><link>https://www.empireonline.com/movies/news/avengers-doomsday-final-trailer-steve-rogers-recruited-by-fantastic-four/</link></item>
-<item><title>You Can See Everything Scores Historic UK Box Office Open As Global Total Breezes Past $100 Million - Empire</title><link>https://www.empireonline.com/movies/news/you-can-see-everything-scores-historic-uk-box-office-open-as-global-total-breezes-past-100-million/</link></item>
-<item><title>Sterling K. Brown Circling Starring Role In New Longlegs Movie Opposite Nicolas Cage - Empire</title><link>https://www.empireonline.com/movies/news/sterling-k-brown-circling-starring-role-in-new-longlegs-movie-opposite-nicolas-cage/</link></item>
-<item><title>Home Alone Legacy Sequel In The Works From Macaulay Culkin, Seth Rogen And Evan Goldberg - Empire</title><link>https://www.empireonline.com/movies/news/home-alone-legacy-sequel-in-the-works-from-macaulay-culkin-seth-rogen-and-evan-goldberg/</link></item>
-<item><title>Make The Fockers: The Full Story Behind The Meet The Parents Movies - Empire</title><link>https://www.empireonline.com/movies/features/meet-the-parents-complete-making-of-oral-history/</link></item>
-<item><title>Pikmin 4 Switch 2 Edition + Dandori Academy - Empire</title><link>https://www.empireonline.com/gaming/reviews/pikmin-4-switch-2-edition-dandori-academy/</link></item>
-<item><title>Rick Moranis On Stepping In To Direct Some Little Shop Of Horrors Scenes: ‘Frank Oz Still Teases Me’ - Empire</title><link>https://www.empireonline.com/movies/news/rick-moranis-interview-directing-on-little-shop-of-horrors-exclusive/</link></item>
-<item><title>Werwulf’s Aaron Taylor-Johnson Spent Time With Real Wolves: ‘I Wanted To Hear The Way They’d Howl’ - Empire</title><link>https://www.empireonline.com/movies/news/werwulf-aaron-taylor-johnson-spent-time-with-real-wolves-exclusive/</link></item>
-<item><title>Meta Destroys Books in Project Vellum, Citing ‘Fair Use’ to Train Its AI Models - CNET</title><link>https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/</link></item>
-<item><title>iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again - CNET</title><link>https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/</link></item>
-<item><title>After AI-Driven Cyberattacks Hit Government Agencies, World Leaders Issue Warnings - CNET</title><link>https://www.cnet.com/tech/ai-driven-cyberattacks-government-agencies-world-leaders-g20-warnings/</link></item>
-<item><title>Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 15, #813 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-15-puzzle-813/</link></item>
-<item><title>Nonstick No Fly List: 5 Foods a Cooking Teacher Says to Keep Away From Teflon - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/foods-you-should-never-cook-in-a-nonstick-pan/</link></item>
-<item><title>TikTok Creators Bring ‘Avengers: Doomsday’ Videos to Disney Plus - CNET</title><link>https://www.cnet.com/tech/services-and-software/tiktok-avengers-doomsday-videos-disney-plus/</link></item>
-<item><title>Apple Delays Its Always-Listening Siri Recap and Live Rewind Features - CNET</title><link>https://www.cnet.com/tech/apple-siri-recap-live-rewind-delay/</link></item>
-<item><title>Download iOS 27.3 Now to Bring a Revamped Health App and More to Your iPhone - CNET</title><link>https://www.cnet.com/tech/services-and-software/ios-27-3-features/</link></item>
-<item><title>Was Spinal Tap Wrong About the Drummer Curse? A New Study Has the Answer - CNET</title><link>https://www.cnet.com/culture/entertainment/was-spinal-tap-wrong-about-the-drummer-curse-a-new-study-has-the-answer/</link></item>
-<item><title>I Took Apple’s New ‘Health Age’ Test in iOS 27.3 and It Was Brutally Honest - CNET</title><link>https://www.cnet.com/tech/i-took-apples-new-health-age-test-in-ios-27-3-and-it-was-brutally-honest/</link></item>
-<item><title>OpenAI’s New ChatGPT Tool Skydive Can Quick-Control Your Mac Completely With Voice - CNET</title><link>https://www.cnet.com/tech/services-and-software/openai-chatgpt-skydive-mac-tool-voice-control/</link></item>
-<item><title>Apple’s New Gym Strength Feature Pushes Me Harder Than I Push Myself - CNET</title><link>https://www.cnet.com/tech/mobile/apple-gym-strength-fitness-plus-feature-review/</link></item>
-<item><title>Apple’s Redesigned Health App Is Now Live. Try These Features First - CNET</title><link>https://www.cnet.com/health/apple-redesigned-health-app-now-live/</link></item>
-<item><title>Tired of Sudden Outages? Here’s How to Keep Going When Systems Fail - CNET</title><link>https://www.cnet.com/tech/services-and-software/outage-prep-guide-for-emergencies/</link></item>
-<item><title>Meta Says Technical Issue Caused Outage for Facebook, Instagram, WhatsApp - CNET</title><link>https://www.cnet.com/news/social-media/meta-outage-facebook-instagram-whatsapp/</link></item>
-<item><title>If Consumers Won’t Pay for AI, Who Will? - CNET</title><link>https://www.cnet.com/tech/services-and-software/pay-ai-models-subscriptions-tokens/</link></item>
-<item><title>Merriam-Webster’s 2026 Word of the Year Reminds Us That We Still Have Control in the Age of AI - CNET</title><link>https://www.cnet.com/tech/services-and-software/merriam-websters-2026-word-of-the-year-agency-ai-human/</link></item>
-<item><title>5 Mistakes You’re Probably Making With Your Slow Cooker - CNET</title><link>https://www.cnet.com/home/kitchen-and-household/slow-cooker-mistakes-youre-probably-making/</link></item>
-<item><title>Game of the Year 2026: CNET’s Top 10 Picks - CNET</title><link>https://www.cnet.com/tech/gaming/cnet-game-of-the-year-2026/</link></item>
-<item><title>The Best Skygazing Events of December 2026, From Meteor Showers to a Supermoon - CNET</title><link>https://www.cnet.com/science/space/december-skygazing-guide/</link></item>
-<item><title>Do You Use an Apple Watch, Ray-Ban Meta or Garmin? Vote for Your Favorite Wearable - CNET</title><link>https://www.cnet.com/tech/mobile/peoples-picks-survey-2026/</link></item>
-<item><title>This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look - CNET</title><link>https://www.cnet.com/tech/dji-china-headquarters-sky-city/</link></item>
-<item><title>Apple and Samsung Stole the Show With Their Passport-Size Foldables. Will 2027 Bring More? - CNET</title><link>https://www.cnet.com/tech/mobile/foldable-phones-2027-apple-samsung/</link></item>
-<item><title>Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811 - CNET</title><link>https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/</link></item>
-<item><title>What Should Companies Invest in When AI Models Keep Getting Better? - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/</link></item>
-<item><title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/</link></item>
-<item><title>Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/</link></item>
-<item><title>American Manufacturing Needs You, NVIDIA’s Suppliers Say - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/</link></item>
-<item><title>NVIDIA Open Models Invite Researchers to Break Ground Across Fields - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/neurips-open-models-research/</link></item>
-<item><title>NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’ - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/</link></item>
-<item><title>Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/grid-data-centers/</link></item>
-<item><title>NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/</link></item>
-<item><title>NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/</link></item>
-<item><title>‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/</link></item>
-<item><title>NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/</link></item>
-<item><title>NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’ - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/</link></item>
-<item><title>NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/</link></item>
-<item><title>NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/</link></item>
-<item><title>NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/</link></item>
-<item><title>NVIDIA Advances Wireless Networks as Platforms for Physical AI - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/wireless-networks-physical-ai/</link></item>
-<item><title>NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/geonemo-open-toolkit/</link></item>
-<item><title>NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources - NVIDIA Blog</title><link>https://blogs.nvidia.com/blog/genesis-mission-fusion-research/</link></item>
-<item><title>微软 Azure 云储存服务宕机 11 小时 - Solidot</title><link>https://www.solidot.org/story?sid=86157</link></item>
-<item><title>Meta 旗下服务发生大规模宕机 - Solidot</title><link>https://www.solidot.org/story?sid=86158</link></item>
-<item><title>调查显示 92% 的 Web 开发者使用 AI - Solidot</title><link>https://www.solidot.org/story?sid=86159</link></item>
-<item><title>法国计划新建 14 座核反应堆 - Solidot</title><link>https://www.solidot.org/story?sid=86160</link></item>
-<item><title>比特币的知名投资者纷纷退出 - Solidot</title><link>https://www.solidot.org/story?sid=86161</link></item>
-<item><title>印度要求消息应用新账户绑定手机卡 - Solidot</title><link>https://www.solidot.org/story?sid=86162</link></item>
-<item><title>新织物材料能在热浪下使皮肤降温最高 12 C - Solidot</title><link>https://www.solidot.org/story?sid=86163</link></item>
-<item><title>科学家培育大肠杆菌 6 万代 - Solidot</title><link>https://www.solidot.org/story?sid=86164</link></item>
-<item><title>一亿年前北美出现过一种猫咪大小的鳄鱼 - Solidot</title><link>https://www.solidot.org/story?sid=86165</link></item>
-<item><title>InstaPods Review: One-Click Self-Hosting With SSH Access, Backups and AI Agents - Linux Handbook</title><link>https://linuxhandbook.com/instapods-review/</link></item>
-<item><title>LHB Linux Digest #26.22: Hidden File Hunting, Container Snooping and More - Linux Handbook</title><link>https://linuxhandbook.com/newsletter/26-22/</link></item>
-<item><title>LHB Linux Digest #26.21: Permission Denied Decoded, Container UIDs and Kubernetes Certifications - Linux Handbook</title><link>https://linuxhandbook.com/newsletter/26-21/</link></item>
-<item><title>LHB Linux Digest #26.20: MCP Servers for DevOps, Certification Offer, Code Review in Terminal and More - Linux Handbook</title><link>https://linuxhandbook.com/newsletter/26-20/</link></item>
-<item><title>9 Model Context Protocol (MCP) Servers Every DevOps Engineer Should Know - Linux Handbook</title><link>https://linuxhandbook.com/blog/mcp-servers-for-devops-engineer/</link></item>
-<item><title>LHB Linux Digest #26.19: New n8n Mini-Course, Kubernetes Learning, Managing Server Space and More - Linux Handbook</title><link>https://linuxhandbook.com/newsletter/26-19/</link></item>
-<item><title>Chapter 4: Build a Personal AI Agent with n8n - Linux Handbook</title><link>https://linuxhandbook.com/courses/n8n/build-personal-ai-agent-n8n/</link></item>
-<item><title>Chapter 3: Build Your First Workflow in n8n - Linux Handbook</title><link>https://linuxhandbook.com/courses/n8n/build-your-n8n-workflow/</link></item>
-<item><title>Chapter 2: Basics of n8n - Linux Handbook</title><link>https://linuxhandbook.com/courses/n8n/n8n-basics/</link></item>
-<item><title>Chapter 1: Introduction to AIAutomation - Linux Handbook</title><link>https://linuxhandbook.com/courses/n8n/n8n-intro/</link></item>
-<item><title>AI Automation with n8n - Linux Handbook</title><link>https://linuxhandbook.com/courses/n8n/</link></item>
-<item><title>4 GB of Logs a Minute: A Kafka Monitoring Incident With 20 Minutes to Spare - Linux Handbook</title><link>https://linuxhandbook.com/blog/kafka-monitoring-incident/</link></item>
-<item><title>Truthful Memes (45 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176967-truthful-memes-45-pics.html</link></item>
-<item><title>Random Knowledge (24 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176977-random-knowledge-24-pics.html</link></item>
-<item><title>Memes For &amp;#39;&amp;#39;The Lord Of The Rings&amp;#39;&amp;#39; Fans (18 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176973-memes-for-the-lord-of-the-rings-fans-18-pics.html</link></item>
-<item><title>Kind Memes (38 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176974-kind-memes-38-pics.html</link></item>
-<item><title>Successful Low-Budget Films (12 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176975-successful-low-budget-films-12-pics.html</link></item>
-<item><title>Japanese Covers Of Popular Books (25 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176965-japanese-covers-of-popular-books-25-pics.html</link></item>
-<item><title>This Is Worrying (45 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176970-this-is-worrying-45-pics.html</link></item>
-<item><title>Terrible Architecture (47 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176969-terrible-architecture-47-pics.html</link></item>
-<item><title>What Is Going On Here? (50 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176972-what-is-going-on-here-50-pics.html</link></item>
-<item><title>Photos For Perfectionists (33 pics) - AcidCow.com</title><link>https://acidcow.com/pics/176966-photos-for-perfectionists-33-pics.html</link></item>
+<lastBuildDate>Wed, 16 Dec 2026 08:50:33 +0800</lastBuildDate>
+<item><title>The Pi Hut Christmas Gift Guide 2026 - The Pi Hut</title><link>https://thepihut.com/blogs/raspberry-pi-roundup/the-pi-hut-christmas-gift-guide-2026</link></item>
+<item><title>Make a wall of images with Image Wall - FlowingData</title><link>https://flowingdata.com/2026/12/15/make-a-wall-of-images-with-image-wall/</link></item>
+<item><title>Letting an AI agent earn a college degree - FlowingData</title><link>https://flowingdata.com/2026/12/14/letting-an-ai-agent-earn-a-college-degree/</link></item>
+<item><title>Bankrupt Character.AI is selling personal data - FlowingData</title><link>https://flowingdata.com/2026/12/14/bankrupt-character-ai-is-selling-personal-data/</link></item>
+<item><title>生成式AI时代的读书心境解析 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1565167</link></item>
+<item><title>图书馆界“技术救图”与“人文救图”理念回顾与思考 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564956</link></item>
+<item><title>图书馆事业呼唤什么样的业绩观？ - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564954</link></item>
+<item><title>图书馆界&amp;quot;技术救图&amp;quot;与&amp;quot;人文救图&amp;quot;理念回顾与思考 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564946</link></item>
+<item><title>一份周讯，十二年——民间社群也能完成系统的知识沉淀 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564933</link></item>
+<item><title>关于科研业绩考核的思考 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564866</link></item>
+<item><title>从“图书馆”到“图书馆人员”的尴尬 - 图谋博客 - 王启云</title><link>https://blog.sciencenet.cn/home.php?mod=space&amp;uid=213646&amp;do=blog&amp;id=1564741</link></item>
+<item><title>take a look    at the documentation - Snapcraft</title><link>https://snapcraft.io/docs</link></item>
+<item><title>Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records - TorrentFreak</title><link>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</link></item>
+<item><title>Bato.to Domains Now Redirect Pirates to Legal Manga, Courtesy of CODA - TorrentFreak</title><link>https://torrentfreak.com/bato-to-domains-now-redirect-pirates-to-legal-manga-courtesy-of-coda/</link></item>
+<item><title>Fact-Checking Claims of Addictive Design - ITIF</title><link>https://itif.org/publications/2026/12/14/fact-checking-claims-of-addictive-design/</link></item>
+<item><title>Efforts to Regulate “Addictive Design” Outpace Scientific Evidence, New ITIF Report Finds - ITIF</title><link>https://itif.org/publications/2026/12/14/efforts-to-regulate-addictive-design-outpace-scientific-evidence-new-itif-report-finds/</link></item>
+<item><title>Fact of the Week: Global Semiconductor Exports Surpassed Oil and Gas Exports for the First Time in 2026 - ITIF</title><link>https://itif.org/publications/2026/12/14/global-semiconductor-exports-surpassed-oil-gas-exports-first-time/</link></item>
+<item><title>The Return of the American Chestnut - ITIF</title><link>https://itif.org/publications/2026/12/14/the-return-of-the-american-chestnut/</link></item>
+<item><title>The Future of Transportation Safety and Automation - ITIF</title><link>https://itif.org/events/2026/12/11/the-future-of-transportation-safety-and-automation/</link></item>
+<item><title>The Second China “Shock” Is an Attack on US Industry - ITIF</title><link>https://www.policyarena.org/p/the-second-china-shock-is-an-attack</link></item>
+<item><title>Congress Holds the Keys to Unlocking Driverless Cars Across America - ITIF</title><link>https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/</link></item>
+<item><title>Congress Should Pass the CVSA to Safeguard America’s Vital Automotive Industry - ITIF</title><link>https://itif.org/publications/2026/12/09/congress-should-pass-the-cvsa-to-safeguard-america-s-vital-automotive-industry/</link></item>
+<item><title>Donald Trump, Call Your Office! The Chinese Are Eating Your Lunch. America’s In Trouble. - ITIF</title><link>https://itif.org/publications/2026/12/09/trump-call-your-office-chinese-are-eating-your-lunch-americas-in-trouble/</link></item>
+<item><title>EU’s Designation of AWS and Azure as Core Platform Services Threatens European AI Development, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/12/08/eus-designation-of-aws-azure-core-platform-services-threatens-european-ai-development-says-itif/</link></item>
+<item><title>UK Youth Social Media Ban Restricts Access Without Making the Internet Safer, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/12/08/uk-youth-social-media-ban-restricts-access-without-making-the-internet-safer-says-itif/</link></item>
+<item><title>Fact of the Week: Prescription Drug Prices Declined by 4.5 Percent While Overall Consumer Prices Increased by 3.7 Percent - ITIF</title><link>https://itif.org/publications/2026/12/07/prescription-drug-prices-declined-while-overall-consumer-prices-increased-by-3-7-percent/</link></item>
+<item><title>Starlink’s BEAD Giveback Will Help Close the Digital Divide - ITIF</title><link>https://itif.org/publications/2026/12/07/starlinks-bead-giveback-will-help-close-the-digital-divide/</link></item>
+<item><title>Korea’s Proposed Platform Rules Unfairly Burden American Companies - ITIF</title><link>https://itif.org/publications/2026/12/07/koreas-proposed-platform-rules-unfairly-burden-american-companies/</link></item>
+<item><title>The Government Should Not Restrict AI Encryption Research - ITIF</title><link>https://itif.org/publications/2026/12/07/the-government-should-not-restrict-ai-encryption-research/</link></item>
+<item><title>FTC v. Amazon and the Pitfalls of Narrow Market Definition - ITIF</title><link>https://itif.org/publications/2026/12/07/ftc-v-amazon-and-the-pitfalls-of-narrow-market-definition/</link></item>
+<item><title>Comments to Treasury Department Regarding Subtitle C of the Comprehensive Outbound Investment National Security Act - ITIF</title><link>https://itif.org/publications/2026/12/07/comments-to-treasury-proposing-the-implementation-subtitle-c-of-the-comprehensive-outbound-investment-national-security-act-coins-act/</link></item>
+<item><title>Fourth Annual Georgetown Business and Global Affairs Conference - ITIF</title><link>https://itif.org/events/2026/12/04/fourth-annual-georgetown-business-and-global-affairs-conference/</link></item>
+<item><title>Congress Should Include the ASAP Act in Year-End Package to Bring Alzheimer&amp;#39;s Screening to Rural America, Says ITIF - ITIF</title><link>https://itif.org/publications/2026/12/04/congress-should-include-the-asap-act-in-year-end-package-to-bring-alzheimer-s-screening-to-rural-america-says-itif/</link></item>
+<item><title>In Defense of Golden Geese - ITIF</title><link>https://itif.org/publications/2026/12/04/in-defense-of-golden-geese/</link></item>
+<item><title>Technology Is Determined by the Laws of Science and the Desires of Consumers - ITIF</title><link>https://www.policyarena.org/p/technology-is-determined-by-the-laws</link></item>
+<item><title>Nvidia’s Jensen Huang to Face the US Senate: What to Know, What’s at Stake - ITIF</title><link>https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake</link></item>
+<item><title>New Internet Use Survey Data Confirm the Need to Shift Broadband Policy Priorities - ITIF</title><link>https://itif.org/publications/2026/12/03/new-internet-use-survey-data-confirm-need-shift-broadband-policy-priorities/</link></item>
+<item><title>Comments to the Norwegian Ministry of Digitalisation and Public Governance Regarding the Proposed Act on Digital Markets - ITIF</title><link>https://itif.org/publications/2026/12/03/comments-regarding-norways-proposed-act-on-digital-markets/</link></item>
+<item><title>Microsoft Calls CMA Software Designation ‘Disproportionate’ - ITIF</title><link>https://www.computerweekly.com/news/366655693/Microsoft-calls-CMA-software-designation-disproportionate</link></item>
+<item><title>Space Data Centers: Cisco and Thales Alenia Space Announce 2030 Target, No Power Figure or Orbit - ITIF</title><link>https://www.techtimes.com/articles/332083/20261202/space-data-centers-cisco-thales-alenia-space-announce-2030-target-no-power-figure-orbit.htm</link></item>
+<item><title>The EU’s Regulatory Reflex Will Keep It Playing Catch-Up on AI - ITIF</title><link>https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/</link></item>
+<item><title>China’s Slowdown, India’s Gain? How Global Brands Could Change the Game for Domestic Companies - ITIF</title><link>https://www.news18.com/explainers/chinas-slowdown-indias-gain-how-global-brands-could-change-the-game-for-domestic-companies-shil-ws-cel-10447612.html</link></item>
+<item><title>From Cassville to Tucson, Voters Are United Against Data Centers, and Wall Street Has Already Decided It Doesn&amp;#39;t Care - ITIF</title><link>https://www.latintimes.com/voters-reject-data-center-expansion-2026-midterms-601972</link></item>
+<item><title>Agentic Commerce Needs Better Fraud Controls, Not More Friction - ITIF</title><link>https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/</link></item>
+<item><title>Fact of the Week: The US Bioscience Industry Generated $3.19 Trillion in Economic Output in 2025 - ITIF</title><link>https://itif.org/publications/2026/11/30/us-bioscience-industry-generated-3-trillion-economic-output-2025/</link></item>
+<item><title>Geopolitics and AI Policy: Implications for Corporate Global Strategy - ITIF</title><link>https://www.europeanbusinessreview.com/geopolitics-and-ai-policy-implications-for-corporate-global-strategy/</link></item>
+<item><title>The China Gravy Train Is Running Dry - ITIF</title><link>https://www.businessinsider.com/us-companies-china-economic-slowdown-consumer-spending-recession-2026-11</link></item>
+<item><title>RIP. The Awful, Marvelous Cybertruck Was More Than Just a Culture War on Wheels. - ITIF</title><link>https://www.chicagotribune.com/2026/11/29/editorial-rip-the-awful-marvelous-cybertruck-was-more-than-just-a-culture-war-on-wheels/</link></item>
+<item><title>Shenzhen APEC Summit Crystallizes Tripolar Order, Exposing European Marginalization and Reshaping Asean’s Strategic Calculus - ITIF</title><link>https://www.scoop.my/opinion-analysis/304124/shenzhen-apec-summit-crystallizes-tripolar-order-exposing-european-marginalization-and-reshaping-aseans-strategic-calculus-dr-julia-roknifard/</link></item>
+<item><title>Podcast: Big Business Is Beautiful, With Lawrence Zhang - ITIF</title><link>https://macdonaldlaurier.ca/big-business-is-beautiful-lawrence-zhang-and-peter-copeland-for-inside-policy-talks/</link></item>
+<item><title>Why Isn’t Canada More Innovative? - ITIF</title><link>https://www.researchmoneyinc.com/article/why-isn-t-canada-more-innovative-</link></item>
+<item><title>Huang’s Return Rattles Sacramento and Silicon Valley - ITIF</title><link>https://www.politico.com/news/2026/11/24/huangs-return-rattles-sacramento-and-silicon-valley-01181364</link></item>
+<item><title>FDA Approves First Blood Test To Screen For Multiple Cancers - Slashdot</title><link>https://science.slashdot.org/story/26/12/15/2137237/fda-approves-first-blood-test-to-screen-for-multiple-cancers</link></item>
+<item><title>Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS - Slashdot</title><link>https://news.slashdot.org/story/26/12/15/2121207/canonical-working-to-bring-post-quantum-cryptography-to-ubuntu-2404-lts</link></item>
+<item><title>Stellantis to Pause All North American Production in Early 2027 - Slashdot</title><link>https://tech.slashdot.org/story/26/12/15/2111201/stellantis-to-pause-all-north-american-production-in-early-2027</link></item>
+<item><title>Apple Starts Shipping First US-Made Mac Minis From Houston - Slashdot</title><link>https://news.slashdot.org/story/26/12/15/1937254/apple-starts-shipping-first-us-made-mac-minis-from-houston</link></item>
+<item><title>Telecom Giant Charges Some Alaska Schools $80,000 Or More Per Student For Internet - Slashdot</title><link>https://news.slashdot.org/story/26/12/15/1847224/telecom-giant-charges-some-alaska-schools-80000-or-more-per-student-for-internet</link></item>
+<item><title>Hackers Exploit Microsoft Flaw to Target Federal, State and Local Agencies - Slashdot</title><link>https://it.slashdot.org/story/26/12/15/1730213/hackers-exploit-microsoft-flaw-to-target-federal-state-and-local-agencies</link></item>
+<item><title>iOS Zero-Day &amp;#39;Hotd0g&amp;#39; Lets Malicious Apps Access Private Data From Other Apps - Slashdot</title><link>https://it.slashdot.org/story/26/12/15/1652259/ios-zero-day-hotd0g-lets-malicious-apps-access-private-data-from-other-apps</link></item>
+<item><title>AI Agent Successfully Graduates From College On Behalf of a Student - Slashdot</title><link>https://news.slashdot.org/story/26/12/15/1640218/ai-agent-successfully-graduates-from-college-on-behalf-of-a-student</link></item>
+<item><title>UK Orders Meta To Open WhatsApp To Third-Party AI Agents - Slashdot</title><link>https://news.slashdot.org/story/26/12/15/0338233/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents</link></item>
+<item><title>Eight States Sue Trump Administration Over $1.1 Billion Deal To Cancel Offshore Wind Lease - Slashdot</title><link>https://yro.slashdot.org/story/26/12/15/0354254/eight-states-sue-trump-administration-over-11-billion-deal-to-cancel-offshore-wind-lease</link></item>
+<item><title>&amp;#39;Star Trek&amp;#39; Captain Alex Kurtzman Leaving CBS Studios After 15 Years - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/15/0331240/star-trek-captain-alex-kurtzman-leaving-cbs-studios-after-15-years</link></item>
+<item><title>The Looming Shortage of Astronaut Transportation Is No Longer Theoretical - Slashdot</title><link>https://science.slashdot.org/story/26/12/15/0322243/the-looming-shortage-of-astronaut-transportation-is-no-longer-theoretical</link></item>
+<item><title>Trolls Exploit Xbox Moderation To Get Players Suspended Over GTA VI Achievement - Slashdot</title><link>https://games.slashdot.org/story/26/12/14/230212/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement</link></item>
+<item><title>Wikimedia&amp;#39;s Hardware Costs Have Tripled Since December 2025 - Slashdot</title><link>https://news.slashdot.org/story/26/12/14/2249229/wikimedias-hardware-costs-have-tripled-since-december-2025</link></item>
+<item><title>Cloudflare Signs $8.6 Billion AI Deal, Raises Revenue Forecasts - Slashdot</title><link>https://tech.slashdot.org/story/26/12/14/2239230/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts</link></item>
+<item><title>What’s Wrong with Primaries - Law &amp; Liberty</title><link>https://lawliberty.org/podcast/whats-wrong-with-primaries/</link></item>
+<item><title>Cancel Culture’s Rebound? - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/cancel-cultures-rebound/</link></item>
+<item><title>The Calumnies of Bad Economics - Law &amp; Liberty</title><link>https://lawliberty.org/the-calumnies-of-bad-economics/</link></item>
+<item><title>How Populism Wins—and Loses - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/how-populism-wins-and-loses/</link></item>
+<item><title>Kdenlive 26.12 released - LWN.net</title><link>https://lwn.net/Articles/1114207/</link></item>
+<item><title>Local privilege escalation via AccountsService and shadow-utils - LWN.net</title><link>https://lwn.net/Articles/1114185/</link></item>
+<item><title>[$] Cancellation support in BPF - LWN.net</title><link>https://lwn.net/Articles/1112695/</link></item>
+<item><title>[$] openSUSE governance referendum 2026 - LWN.net</title><link>https://lwn.net/Articles/1112708/</link></item>
+<item><title>Five stable kernels for Monday - LWN.net</title><link>https://lwn.net/Articles/1113853/</link></item>
+<item><title>An overview of Fedora Release Engineering - LWN.net</title><link>https://lwn.net/Articles/1113837/</link></item>
+<item><title>Kernel prepatch 7.4-rc7 - LWN.net</title><link>https://lwn.net/Articles/1113256/</link></item>
+<item><title>Fedora Elections open until January 7 - LWN.net</title><link>https://lwn.net/Articles/1113190/</link></item>
+<item><title>[$] Better response time on heterogeneous systems - LWN.net</title><link>https://lwn.net/Articles/1112689/</link></item>
+<item><title>A critical Home Assistant bug - LWN.net</title><link>https://lwn.net/Articles/1113166/</link></item>
+<item><title>OpenWrt changes its security policy - LWN.net</title><link>https://lwn.net/Articles/1112900/</link></item>
+<item><title>[$] Progress in the slow removal of high memory - LWN.net</title><link>https://lwn.net/Articles/1111617/</link></item>
+<item><title>Microsoft&amp;#39;s disclosure - Slashdot</title><link>https://slashdot.org/story/01/05/14/1858201/microsoft-admits-to-backdoor-in-iis-updated</link></item>
+<item><title>one of several - Slashdot</title><link>https://hardware.slashdot.org/story/26/04/28/041256/trump-administration-will-pay-more-energy-firms-to-cancel-wind-farms</link></item>
+<item><title>agreed to relinquish - Slashdot</title><link>https://hardware.slashdot.org/story/26/08/07/2157219/trump-administration-to-pay-german-firm-12-billion-to-halt-us-wind-projects</link></item>
+<item><title>Are The Bitcoin Faithful Losing Their Religion and Cashing Out? - Slashdot</title><link>https://slashdot.org/story/26/12/14/0328244/are-the-bitcoin-faithful-losing-their-religion-and-cashing-out?sbsrc=md</link></item>
+<item><title>KDE And GNOME Now Have Their Own Linux Distros. Should Ubuntu Be Worried? - Slashdot</title><link>https://tech.slashdot.org/story/26/12/14/0135225/kde-and-gnome-now-have-their-own-linux-distros-should-ubuntu-be-worried?sbsrc=md</link></item>
+<item><title>Anthropic CEO Dario Amodei Says &amp;#39;We Don&amp;#39;t Know How&amp;#39; AI Models Work, But Believes It&amp;#39;s Safer Than Predicted - Slashdot</title><link>https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted?sbsrc=md</link></item>
+<item><title>死亡星系周围仍然有大量气体 - Solidot</title><link>https://www.solidot.org/story?sid=86177</link></item>
+<item><title>超强厄尔尼诺对中国 2027 年的气候意味着什么 - Solidot</title><link>https://www.solidot.org/story?sid=86176</link></item>
+<item><title>韩国全民 AI 服务启用第一天故障频发 - Solidot</title><link>https://www.solidot.org/story?sid=86175</link></item>
+<item><title>甲骨文可能终止了 VirtualBox 项目开发 - Solidot</title><link>https://www.solidot.org/story?sid=86174</link></item>
+<item><title>山东研究发现数学性别刻板印象与数学学习焦虑正相关 - Solidot</title><link>https://www.solidot.org/story?sid=86173</link></item>
+<item><title>减少娱乐性质的屏幕使用有助于改善心理健康 - Solidot</title><link>https://www.solidot.org/story?sid=86172</link></item>
+<item><title>猴子使用类似算法的方法解决背包问题 - Solidot</title><link>https://www.solidot.org/story?sid=86171</link></item>
+<item><title>针对微软 IIS 漏洞的攻击在扩大 - Solidot</title><link>https://www.solidot.org/story?sid=86170</link></item>
+<item><title>AI 如何影响哈佛的 Math 55 课 - Solidot</title><link>https://www.solidot.org/story?sid=86169</link></item>
+<item><title>微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒 - Solidot</title><link>https://www.solidot.org/story?sid=86168</link></item>
+<item><title>维基媒体的硬件成本自 2025 年 12 月以来增至三倍 - Solidot</title><link>https://www.solidot.org/story?sid=86166</link></item>
+<item><title>Pilot program will test firefighting drone aircraft at military bases - Defense News</title><link>https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/</link></item>
+<item><title>Chinese-made Wing Loong III combat drones spotted at Ethiopian air base - Defense News</title><link>https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/</link></item>
+<item><title>South Korea considers new military command amid wartime control talks with US - Defense News</title><link>https://www.defensenews.com/pentagon/2026/12/15/south-korea-considers-new-military-command-amid-wartime-control-talks-with-us/</link></item>
+<item><title>Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria - Defense News</title><link>https://defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/</link></item>
+<item><title>China shows stealth jets, copters, drones at in-your-face air show for the world - Defense News</title><link>https://defensenews.com/global/asia-pacific/2026/12/14/china-shows-stealth-jets-copters-drones-at-in-your-face-air-show-for-the-world/</link></item>
+<item><title>After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue - Defense News</title><link>https://defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/</link></item>
+<item><title>Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Defense News</title><link>https://defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/</link></item>
+<item><title>Protect Your Business From Common Scams | Money Minute - Defense News</title><link>https://www.defensenews.com/video/2026/12/14/protect-your-business-from-common-scams-money-minute/</link></item>
+<item><title>Government funding bill includes $27B boost for military - Defense News</title><link>https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/</link></item>
+<item><title>Automatic draft registration is set to begin Friday. The rollout remains unclear. - Defense News</title><link>https://www.defensenews.com/congress/2026/12/14/automatic-draft-registration-is-set-to-begin-friday-the-rollout-remains-unclear/</link></item>
+<item><title>These robot chefs will take your order now - Defense News</title><link>https://www.defensenews.com/video/2026/12/15/these-robot-chefs-will-take-your-order-now/</link></item>
+<item><title>Automatic draft registration set to begin - Defense News</title><link>https://www.defensenews.com/video/2026/12/15/automatic-draft-registration-set-to-begin/</link></item>
+<item><title>Stealth jets, robots and combat drones headline splashy Chinese air show - Defense News</title><link>https://www.defensenews.com/video/2026/12/14/stealth-jets-robots-and-combat-drones-headline-splashy-chinese-air-show/</link></item>
+<item><title>Pay increases coming for troops? | Defense News Weekly Full Episode 12.15.26 - Defense News</title><link>https://www.defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26/</link></item>
+<item><title>More critical supplies, faster: A conversation with the Army Material Command - Defense News</title><link>https://www.defensenews.com/video/2026/12/14/more-critical-supplies-faster-a-conversation-with-the-army-material-command/</link></item>
+<item><title>Global arms makers notch record sales | Defense Dollars - Defense News</title><link>https://www.defensenews.com/video/2026/12/14/global-arms-makers-notch-record-sales-defense-dollars/</link></item>
+<item><title>Buzz off: US Army wants uniforms to repel insects - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/14/buzz-off-us-army-wants-uniforms-to-repel-insects/</link></item>
+<item><title>All the Surprising Longevity Lessons I Learned from My 102-Year-Old Grandpa - GQ</title><link>https://www.gq.com/story/longevity-lessons-from-102-year-old</link></item>
+<item><title>Are Straight Men Dating Trans Women? I Went on Hinge to Find Out. - GQ</title><link>https://www.gq.com/story/straight-men-trans-women-hinge-experiment</link></item>
+<item><title>The Young Men Who Worship the Crown and the Whale - GQ</title><link>https://www.gq.com/story/peter-millar-vs-vineyard-vines-trend</link></item>
+<item><title>The Best Shearling Coats Cut Through Winter Like a Hot Knife - GQ</title><link>https://www.gq.com/story/best-mens-shearling-coat</link></item>
+<item><title>Brad Pitt Is Selling $500 Bass Pro Shop Hats - GQ</title><link>https://www.gq.com/story/brad-pitt-gods-true-cashmere-bass-pro-shops-12-15-2026</link></item>
+<item><title>The 15 Video Games That Deserve a Remake ASAP - GQ</title><link>https://www.gq.com/story/video-games-remake-list</link></item>
+<item><title>Italy’s Smoothest Jackets Just Got a Brawny American Makeover - GQ</title><link>https://www.gq.com/story/valstar-phipps-collaboration-12-15-2026</link></item>
+<item><title>How to Relieve Stress, According to the World’s Best Athletes - GQ</title><link>https://www.gq.com/story/how-to-manage-stress</link></item>
+<item><title>What It’s Like to Date a Guy Who Really Cares About Clothes - GQ</title><link>https://www.gq.com/story/dating-men-obsessed-with-clothes#intcid=483d5e04-e917-4a6e-8ce6-09e7d458608d</link></item>
+<item><title>The Finnish President Suit-Mogged the Rest of the G20 - GQ</title><link>https://www.gq.com/story/g20-style-president-alexander-stubb-suits-12-14-2026#intcid=483d5e04-e917-4a6e-8ce6-09e7d458608d</link></item>
+<item><title>GQ’s Favorite Things We Watched, Listened to, and Read in 2026 - GQ</title><link>https://www.gq.com/story/best-of-culture-2026</link></item>
+<item><title>The 27 Best Sneakers of 2026 - GQ</title><link>https://www.gq.com/story/best-sneakers-of-2026-1</link></item>
+<item><title>Which Watch Brand Had the Best 2026? 45 Experts Weigh In - GQ</title><link>https://www.gq.com/story/watch-survey-best-brands-according-to-experts-2026</link></item>
+<item><title>How I Forgot My Fitness Goals and Made Exercise Fun Again - GQ</title><link>https://www.gq.com/story/how-i-forgot-my-fitness-goals-and-made-exercise-fun-again</link></item>
+<item><title>The 8 Best Watches of 2026, According to Experts - GQ</title><link>https://www.gq.com/story/watch-survey-best-watch-2026</link></item>
+<item><title>A Record-Shattering 194 Watches Sold for Over $1 Million at Auction This Year - GQ</title><link>https://www.gq.com/story/record-breaking-million-dollar-watches-12-9-26</link></item>
+<item><title>J Balvin Brings Cartier-Inspired Elegance to a G-Shock - GQ</title><link>https://www.gq.com/story/j-balvin-new-g-shock-collaboration-12-7-26</link></item>
+<item><title>The latest in men’s watches, lifestyle, and more delivered straight to your inbox - GQ</title><link>https://www.gq.com/newsletter/box-papers?sourceCode=HPNL</link></item>
+<item><title>Can Botox Give You a Better Boner? - GQ</title><link>https://www.gq.com/story/can-botox-give-you-a-better-boner</link></item>
+<item><title>erectile dysfunction - GQ</title><link>https://www.gq.com/story/9-big-questions-about-erectile-dysfunction</link></item>
+<item><title>Justin Bieber Is Bringing Back the Caesar Cut - GQ</title><link>https://www.gq.com/story/justin-bieber-caesar-haircut</link></item>
+<item><title>Bad Bunny Shaved His Beard—Then Immediately Grew It Back - GQ</title><link>https://www.gq.com/story/bad-bunny-shaved-face</link></item>
+<item><title>How to Style Long Hair - GQ</title><link>https://www.gq.com/story/how-to-style-long-hair</link></item>
+<item><title>Rory Culkin Is Glad He Finally Gets to Play the Good Guy - GQ</title><link>https://www.gq.com/story/rory-culkin-interview-nocturne</link></item>
+<item><title>Chelsea Boots Are Utterly Trend-Proof - GQ</title><link>https://www.gq.com/story/the-best-chelsea-boots-to-wear-with-everything</link></item>
+<item><title>Buying Your First Pair of Selvedge Jeans? Start Here - GQ</title><link>https://www.gq.com/story/selvedge-denim-icons</link></item>
+<item><title>This Is the Only Button-Down Shirt You’ll Ever Need - GQ</title><link>https://www.gq.com/story/best-oxford-shirt-for-men</link></item>
+<item><title>The Best Joggers Make Rest Days Look Good - GQ</title><link>https://www.gq.com/story/best-joggers-for-men</link></item>
+<item><title>High-Waisted Pants Are On the Rise - GQ</title><link>https://www.gq.com/gallery/best-high-waisted-pants</link></item>
+<item><title>The Best New Menswear Under $250 - GQ</title><link>https://www.gq.com/best-new-menswear-under-250</link></item>
+<item><title>The Cold Weather Shop - GQ</title><link>https://www.gq.com/the-fall-winter-shop</link></item>
+<item><title>The Denim Shop - GQ</title><link>https://www.gq.com/denim-shop</link></item>
+<item><title>Kai Cenat on Expanding His Empire, Clipping Culture, and That Amazon Deal - GQ</title><link>https://www.gq.com/story/kai-cenat-gq-hype</link></item>
+<item><title>Skyler Gisondo, Such a Nice Young (Leading) Man - GQ</title><link>https://www.gq.com/story/skyler-gisondo-gq-hype</link></item>
+<item><title>Crying in the Club (and Everywhere Else) With Jordan Firstman - GQ</title><link>https://www.gq.com/story/jordan-firstman-gq-hype</link></item>
+<item><title>Tony Hawk on How Stem Cells (Literally) Saved His Neck - GQ</title><link>https://www.gq.com/story/tony-hawk-one-more-question</link></item>
+<item><title>When Did Sports Movies Get So Bad? - GQ</title><link>https://www.gq.com/story/sports-movies-madden</link></item>
+<item><title>The Luxury Business of Las Vegas F1 Is Booming - GQ</title><link>https://www.gq.com/story/2026-f1-las-vegas-grand-prix-photo-diary</link></item>
+<item><title>Exclusive: Shohei Ohtani Just Signed a Historic Deal With New Balance - GQ</title><link>https://www.gq.com/story/exclusive-shohei-ohtani-new-balance-career-deal-11-19-2026</link></item>
+<item><title>Exclusive: The World’s Top Players Look Back on a Wild Year in Men’s Tennis - GQ</title><link>https://www.gq.com/story/atp-finals-interviews</link></item>
+<item><title>The Miami Heat Dropped Brand-New Jerseys Just in Time for Grand Theft Auto VI - GQ</title><link>https://www.gq.com/story/miami-heat-grand-theft-auto</link></item>
+<item><title>Get the Men of the Year Issue - GQ</title><link>https://www.gq.com/v2/offers/gqa01040?source=Site_0_GQM_EDT_GQM_TICKER_BANNER_HOMEPAGE_0_MOTY__ISSUE_2026_ZZ</link></item>
+<item><title>Latest Video - GQ</title><link>https://www.gq.com/video</link></item>
+<item><title>Emily Blunt: The Reality of Hollywood’s ‘List,’ Panic Attacks &amp; The Almost Avenger - GQ</title><link>https://www.gq.com/video/watch/one-more-question-emily-blunt</link></item>
+<item><title>Tony Hawk Turned Down $500K: “It Was The Best Financial Decision of My Life” - GQ</title><link>https://www.gq.com/video/watch/one-more-question-clip-tony-hawk</link></item>
+<item><title>Kai Cenat Breaks Down His Best &amp; Worst Looks - GQ</title><link>https://www.gq.com/video/watch/style-history-kai-cenat</link></item>
+<item><title>Tony Hawk: From Outcast To The Face of Skateboarding - GQ</title><link>https://www.gq.com/video/watch/one-more-question-tony-hawk</link></item>
+<item><title>Myles Garrett &amp; Chloe Kim Take a Couples Quiz - GQ</title><link>https://www.gq.com/video/watch/couples-quiz-myles-garrett-chloe-kim</link></item>
+<item><title>Hasan Piker Has No Filter—Does The American Right Fear Him? - GQ</title><link>https://www.gq.com/video/watch/one-more-question-clip-hasan-piker</link></item>
+<item><title>How to Create Product Photos with White Backgrounds Using Removal.AI - Our Code World</title><link>https://ourcodeworld.com/articles/read/6306/how-to-create-product-photos-with-white-backgrounds-using-removal-ai</link></item>
+<item><title>OBS Voice Translation Setup: A Two-Track Latency Test on a Mac - Our Code World</title><link>https://ourcodeworld.com/articles/read/6305/obs-voice-translation-setup-a-two-track-latency-test-on-a-mac</link></item>
+<item><title>What a 3D Scanner Captures That a Single Photo Doesn’t - Our Code World</title><link>https://ourcodeworld.com/articles/read/6304/what-a-3d-scanner-captures-that-a-single-photo-doesn-t</link></item>
+<item><title>Ways to Save for a Mac or Find Awesome Deals Online - Our Code World</title><link>https://ourcodeworld.com/articles/read/6303/ways-to-save-for-a-mac-or-find-awesome-deals-online</link></item>
+<item><title>Exploring the Connection Between Cars and Smart Technology - Our Code World</title><link>https://ourcodeworld.com/articles/read/6302/exploring-the-connection-between-cars-and-smart-technology</link></item>
+<item><title>FDA approves unproven blood test for multiple cancers; experts wary - Ars Technica</title><link>https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/</link></item>
+<item><title>Texas lawmakers beg Trump for &amp;quot;Operation Warp Speed approach&amp;quot; to screwworm surge - Ars Technica</title><link>https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/</link></item>
+<item><title>Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/</link></item>
+<item><title>Google announces Lyria 4 music AI with more &amp;quot;creative control&amp;quot; - Ars Technica</title><link>https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/</link></item>
+<item><title>24 states challenge Trump admin&amp;#39;s &amp;quot;unlawful power grab&amp;quot; over sports gambling - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/</link></item>
+<item><title>Neanderthals used ocher to work reindeer hides during the last Ice Age - Ars Technica</title><link>https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/</link></item>
+<item><title>Arctic saw record greening, worsening ocean acidification in 2026 - Ars Technica</title><link>https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/</link></item>
+<item><title>The satellite launch market is broken—how might we fix it? - Ars Technica</title><link>https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/</link></item>
+<item><title>A majestic Aslan is front and center in new Magician&amp;#39;s Nephew trailer - Ars Technica</title><link>https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/</link></item>
+<item><title>Ars is looking to hire a senior AI reporter—apply if that&amp;#39;s you! - Ars Technica</title><link>https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/</link></item>
+<item><title>One of the most critical Windows vulnerabilities ever keeps getting hammered - Ars Technica</title><link>https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/</link></item>
+<item><title>SpaceX&amp;#39;s next Starship flight will shut main engines down 1 second earlier - Ars Technica</title><link>https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/</link></item>
+<item><title>Apple’s messy compliance with Russia sanctions hits developers who left country - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/</link></item>
+<item><title>R.I.P. Lee Majors: Remembering our Six Million Dollar Man - Ars Technica</title><link>https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/</link></item>
+<item><title>The looming shortage of astronaut transportation is no longer theoretical - Ars Technica</title><link>https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/</link></item>
+<item><title>A month after declaring &amp;quot;Code Red,&amp;quot; Microsoft suffers another outage - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/</link></item>
+<item><title>Are those mods California-compliant? Ars visits SEMA&amp;#39;s emissions lab. - Ars Technica</title><link>https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/</link></item>
+<item><title>Trolls exploit Xbox moderation to get players suspended over GTA VI achievement - Ars Technica</title><link>https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/</link></item>
+<item><title>The Nissan Sentra review: Someone remembered how to make a good car - Ars Technica</title><link>https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/</link></item>
+<item><title>Monkeys solve the &amp;quot;knapsack problem&amp;quot; using approaches like algorithms - Ars Technica</title><link>https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/</link></item>
+<item><title>not in the best of spirits - Wrong Hands</title><link>https://wronghands1.com/2026/12/15/not-in-the-best-of-spirits/</link></item>
+<item><title>those cursed utensils - Wrong Hands</title><link>https://wronghands1.com/2026/12/11/those-cursed-utensils/</link></item>
+<item><title>Not Christmas Cookies - Wrong Hands</title><link>https://wronghands1.com/2026/12/08/not-christmas-cookies/</link></item>
+<item><title>Man’s Heirloom 1930 Ford Model A Was Stolen Then Recovered Through Unbelievable Luck - The Drive</title><link>https://www.thedrive.com/news/treasured-1930-ford-model-a-stolen-from-storage-unit-is-recovered-in-a-christmas-miracle</link></item>
+<item><title>Toyota Finally Recalls 122K Tundra and Sequoia Hybrids Over V6 Main Bearing Failures - The Drive</title><link>https://www.thedrive.com/news/toyota-finally-recalls-122k-tundra-and-sequoia-hybrids-over-v6-main-bearing-failures</link></item>
+<item><title>Infiniti Still Considering JDM Skyline Conversion Kit for New Q50S - The Drive</title><link>https://www.thedrive.com/news/infiniti-still-considering-skyline-conversion-kit-for-new-q50s</link></item>
+<item><title>500-HP Police-Spec Chevy Blazer EVs Are Hitting the Used Market at Dangerously Cheap Prices - The Drive</title><link>https://www.thedrive.com/news/500-hp-police-spec-chevy-blazer-evs-are-hitting-the-used-market-at-dangerously-cheap-prices</link></item>
+<item><title>The Infiniti Q50S Only Comes as a 400-HP Sport Sedan. There’s No Lesser Model - The Drive</title><link>https://www.thedrive.com/news/the-infiniti-q50s-only-comes-as-a-400-hp-sport-sedan-theres-no-lesser-model</link></item>
+<item><title>BMW’s Design Chief of 18 Years Is Retiring: TDS - The Drive</title><link>https://www.thedrive.com/news/bmws-design-chief-of-18-years-is-retiring-tds</link></item>
+<item><title>What a $6,400 Toolkit Gets You That Home Depot Can’t: A Year With a Sonic S9 Setup - The Drive</title><link>https://www.thedrive.com/guides-and-gear/what-a-6400-toolkit-gets-you-that-home-depot-cant-a-year-with-a-sonic-s9-setup</link></item>
+<item><title>This Shop Is Cooking Up the First LS Swap Kit for Early Porsche Cayennes and Oh, the Possibilities - The Drive</title><link>https://www.thedrive.com/news/this-shop-is-cooking-up-the-first-ls-swap-kit-for-early-porsche-cayennes-and-oh-the-possibilities</link></item>
+<item><title>Briggs &amp; Stratton Engine Swap Revives Antique Tractor to Work Another 70 Years - The Drive</title><link>https://www.thedrive.com/news/briggs-stratton-engine-swap-revives-antique-tractor-to-work-another-70-years</link></item>
+<item><title>Chrysler Pacifica Versus Australian Shepherd: Testing the New OEM ‘Mopaw’ Dog Kit - The Drive</title><link>https://www.thedrive.com/car-reviews/chrysler-pacifica-versus-australian-shepherd-testing-the-new-oem-mopaw-dog-kit</link></item>
+<item><title>Infiniti Says the Q50 Name Matters in America. We Say Just Call It a Skyline Already - The Drive</title><link>https://www.thedrive.com/news/nissan-couldve-used-the-skyline-name-in-the-us-heres-why-it-didnt</link></item>
+<item><title>Chrysler, Dodge, Jeep, and Ram Will Pause Production in January Due to Oversupply - The Drive</title><link>https://www.thedrive.com/news/chrysler-dodge-jeep-and-ram-will-pause-production-in-january-due-to-oversupply</link></item>
+<item><title>Genesis Better Prove It’s Serious About the Magma GT Supercar Before It’s Too Late - The Drive</title><link>https://www.thedrive.com/news/genesis-needs-to-prove-its-serious-about-the-magma-gt-supercar-before-its-too-late</link></item>
+<item><title>China Hints at Retaliation Against US Carmakers for Congress Ban: TDS - The Drive</title><link>https://www.thedrive.com/news/china-hints-at-retaliation-against-us-carmakers-for-congress-ban-tds</link></item>
+<item><title>Fred Vasseur’s Ferrari F1 Exit Was Always Coming - The Drive</title><link>https://www.thedrive.com/news/fred-vasseurs-ferrari-f1-exit-was-always-coming</link></item>
+<item><title>The New Nissan Skyline Revives the Best Thing About Old Car Design: Restraint - The Drive</title><link>https://www.thedrive.com/news/the-new-nissan-skyline-revives-the-best-thing-about-old-car-design-restraint</link></item>
+<item><title>The Nissan Skyline Is Coming to America as the Infiniti Q50S, Six-Speed Manual Included - The Drive</title><link>https://www.thedrive.com/news/the-infiniti-q50-is-back-with-a-twin-turbo-v6-rwd-and-a-manual-its-a-skyline-for-america</link></item>
+<item><title>The New Nissan Skyline Is Here: Manual, RWD, and R34 Vibes Mashed With Old-School Soul - The Drive</title><link>https://www.thedrive.com/news/new-nissan-skyline-has-a-manual-rwd-and-r34-vibes-its-coming-to-america-as-an-infiniti</link></item>
+<item><title>Give the gift of Science. Starting at 25% off. - Scientific American</title><link>https://www.scientificamerican.com/getsciam/gift/?utm_source=website&amp;utm_medium=internal_link&amp;utm_campaign=holiday26_gift25off&amp;utm_content=banner_anon</link></item>
+<item><title>The U.S. just approved a first-of-its-kind blood test to detect many different cancers - Scientific American</title><link>https://www.scientificamerican.com/article/the-u-s-just-approved-galleri-the-first-blood-test-of-its-kind-to-screen-for-multiple-cancers/</link></item>
+<item><title>The correct way to add fractions incorrectly - Scientific American</title><link>https://www.scientificamerican.com/article/the-correct-way-to-add-fractions-incorrectly-according-to-math/</link></item>
+<item><title>This famous number is irrational, according to AI. Mathematicians have deeper questions - Scientific American</title><link>https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/</link></item>
+<item><title>Anthropic’s game-changing math results verified by independent mathematician - Scientific American</title><link>https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/</link></item>
+<item><title>Can we slow down women’s biological clock? - Scientific American</title><link>https://www.scientificamerican.com/article/can-we-slow-down-womens-biological-clock/</link></item>
+<item><title>Math war erupts as OpenAI undercuts Anthropic proof claims - Scientific American</title><link>https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/</link></item>
+<item><title>People are injecting cadaver fat instead of filler. Is it safe? - Scientific American</title><link>https://www.scientificamerican.com/article/people-are-injecting-cadaver-fat-instead-of-filler-is-it-safe/</link></item>
+<item><title>The sun’s sphere of influence is finally coming into focus - Scientific American</title><link>https://www.scientificamerican.com/article/nasa-reveals-shocking-new-details-about-the-force-field-that-protects-our-solar-system/</link></item>
+<item><title>There’s a dazzlingly effective way to feel less depressed in winter - Scientific American</title><link>https://www.scientificamerican.com/article/feeling-sad-how-to-treat-seasonal-affective-disorder/</link></item>
+<item><title>Measles crisis, climate warnings and surprisingly smart fish - Scientific American</title><link>https://www.scientificamerican.com/podcast/episode/unpacking-americas-measles-crisis-and-new-evidence-of-climates-health-toll/</link></item>
+<item><title>AI helped solve my favorite math problem. Why can’t I celebrate? - Scientific American</title><link>https://www.scientificamerican.com/article/why-ais-proof-of-the-riemann-hypothesis-is-so-bittersweet/</link></item>
+<item><title>SpaceX’s newly approved plan for one million satellites could fundamentally change the heavens and Earth - Scientific American</title><link>https://www.scientificamerican.com/article/astronomers-are-aghast-at-spacexs-one-million-satellite-starmind-plan/</link></item>
+<item><title>Learn more about troubleshooting WordPress.&amp;lt;&amp;#92;/a&amp;gt;&amp;lt;&amp;#92;/p&amp;gt;&amp;quot;,&amp;quot;data&amp;quot;:{&amp;quot;status&amp;quot;:500,&amp;quot;error&amp;quot;:{&amp;quot;type&amp;quot;:1,&amp;quot;message&amp;quot;:&amp;quot;Uncaught Error: Call to undefined function pythoncentral_header_menu() in &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-content&amp;#92;/themes&amp;#92;/pythoncentral&amp;#92;/header.php:171&amp;#92;nStack trace:&amp;#92;n#0 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-includes&amp;#92;/template.php(880): require_once()&amp;#92;n#1 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-includes&amp;#92;/template.php(815): load_template()&amp;#92;n#2 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-includes&amp;#92;/general-template.php(48): locate_template()&amp;#92;n#3 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-content&amp;#92;/themes&amp;#92;/pythoncentral&amp;#92;/index.php(1): get_header()&amp;#92;n#4 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-includes&amp;#92;/template-loader.php(132): include(&amp;#39;&amp;#92;/home&amp;#92;/u17206203...&amp;#39;)&amp;#92;n#5 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-blog-header.php(19): require_once(&amp;#39;&amp;#92;/home&amp;#92;/u17206203...&amp;#39;)&amp;#92;n#6 &amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/index.php(17): require(&amp;#39;&amp;#92;/home&amp;#92;/u17206203...&amp;#39;)&amp;#92;n#7 {main}&amp;#92;n  thrown&amp;quot;,&amp;quot;file&amp;quot;:&amp;quot;&amp;#92;/home&amp;#92;/u172062035&amp;#92;/domains&amp;#92;/pythoncentral.io&amp;#92;/public_html&amp;#92;/wp-content&amp;#92;/themes&amp;#92;/pythoncentral&amp;#92;/header.php&amp;quot;,&amp;quot;line&amp;quot;:171}},&amp;quot;additional_errors&amp;quot;:[]} - Python Central</title><link>https://www.pythoncentral.io/&amp;#92;&amp;quot;https:&amp;#92;/&amp;#92;/wordpress.org&amp;#92;/documentation&amp;#92;/article&amp;#92;/faq-troubleshooting&amp;#92;/&amp;#92;&amp;quot;</link></item>
+<item><title>Alia Bhatt on motherhood, mental health, and finding her own rhythm - Harpers Bazaar</title><link>https://www.harpersbazaar.in/celebrity/story/alia-bhatt-on-motherhood-mental-health-and-finding-her-own-rhythm-1487893-2026-12-15</link></item>
+<item><title>Report: Real-time data architecture separates Agentic AI success from stalled pilot projects - SD Times</title><link>https://sdtimes.com/agentic-ai/report-real-time-data-architecture-separates-agentic-ai-success-from-stalled-pilot-projects/</link></item>
+<item><title>AI Can Help You Test Every Channel, But Only with the Right Data - SD Times</title><link>https://sdtimes.com/automation/ai-can-help-you-test-every-channel-but-only-with-the-right-data/</link></item>
+<item><title>OpenEverest 2.0: Reimagining Kubernetes DBaaS and AI Workload Orchestration - SD Times</title><link>https://sdtimes.com/data/openeverest-2-0-reimagining-kubernetes-dbaas-and-ai-workload-orchestration/</link></item>
+<item><title>The New Shift Left? - SD Times</title><link>https://sdtimes.com/test/the-new-shift-left/</link></item>
+<item><title>Agentic AI, Security, Data Sovereignty: A Q&amp;A with OpenSearch Software Foundation Executive Director Bianca Lewis - SD Times</title><link>https://sdtimes.com/agentic-ai/agentic-ai-security-data-sovereignty-a-qa-with-opensearch-software-foundation-executive-director-bianca-lewis/</link></item>
+<item><title>How IoT Apps Landed on the Island of Misfit Toys - SD Times</title><link>https://sdtimes.com/mobile/how-iot-apps-landed-on-the-island-of-misfit-toys/</link></item>
+<item><title>OpenAI Unveils GPT-6.3 Astra: A Faster, Smarter AI Partner for Complex Work - SD Times</title><link>https://sdtimes.com/ai/openai-unveils-gpt-6-3-astra-a-faster-smarter-ai-partner-for-complex-work/</link></item>
+<item><title>Three Laws of Programming Definitely Aren’t Enough - SD Times</title><link>https://sdtimes.com/softwaredev/three-laws-of-programming-definitely-arent-enough/</link></item>
+<item><title>Linear Unveils AI-Agent Platform Linking Customer Feedback to Code Review - SD Times</title><link>https://sdtimes.com/ai-agents/linear-unveils-ai-agent-platform-linking-customer-feedback-to-code-review/</link></item>
+<item><title>When AI Agents Become Customers: The Next Economic Layer of the Internet - SD Times</title><link>https://sdtimes.com/agentic-ai/when-ai-agents-become-customers-the-next-economic-layer-of-the-internet/</link></item>
+<item><title>Show your rope gun you love them - Alpinist</title><link>https://alpinist.com/features/show-your-rope-gun-you-love-them/</link></item>
+<item><title>Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case - Variety</title><link>https://variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160/</link></item>
+<item><title>So.Gay’s Interview Series ‘Gay Street’ Launches Season 2 (EXCLUSIVE) - Variety</title><link>https://variety.com/2026/digital/columns/so-gay-season-2-gay-street-1236976002/</link></item>
+<item><title>Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura - Variety</title><link>https://variety.com/2026/tv/news/tim-baltz-comedy-series-layover-luke-wilson-tom-segura-1236976037/</link></item>
+<item><title>‘Avengers: Doomsday’ Review: The Avengers Join Half the Characters From the MCU in a Messy but Diverting Piece of Dystopian Fan Service - Variety</title><link>https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/</link></item>
+<item><title>Dressing for ‘Doomsday’: Marvel Goes Big on Fashion With Adidas, Ray-Ban and Pandora Collabs - Variety</title><link>https://variety.com/2026/shopping/news/best-avenger-doomsday-merch-fashion-collabs-shop-online-1236975820/</link></item>
+<item><title>‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE) - Variety</title><link>https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936/</link></item>
+<item><title>Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027 - Variety</title><link>https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/</link></item>
+<item><title>‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’ - Variety</title><link>https://variety.com/2026/tv/news/survivor-51-jeff-probst-finale-open-era-coin-flip-controversy-1236974654/</link></item>
+<item><title>‘Galileo’ Musical to Close After Five Weeks on Broadway - Variety</title><link>https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/</link></item>
+<item><title>Safety Certification - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/safety-certification</link></item>
+<item><title>Synthetic Vision - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/synthetic-vision</link></item>
+<item><title>Counter-UAS - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/counter-uas</link></item>
+<item><title>Power Electronics - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/power-electronics</link></item>
+<item><title>Rugged Computing - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/rugged-computing</link></item>
+<item><title>RF &amp; Microwave - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/rf-and-microwave</link></item>
+<item><title>Signal Processing - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/signal-processing</link></item>
+<item><title>Thermal Management - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/thermal-management</link></item>
+<item><title>Cognitive EW - Military Embedded Systems</title><link>https://militaryembedded.com/ai/cognitive-ew</link></item>
+<item><title>Cognitive Radar - Military Embedded Systems</title><link>https://militaryembedded.com/ai/cognitive-radar</link></item>
+<item><title>Deep Learning - Military Embedded Systems</title><link>https://militaryembedded.com/ai/deep-learning</link></item>
+<item><title>Machine Learning - Military Embedded Systems</title><link>https://militaryembedded.com/ai/machine-learning</link></item>
+<item><title>Cybersecurity - Military Embedded Systems</title><link>https://militaryembedded.com/cyber/cybersecurity</link></item>
+<item><title>Cognitive Radio - Military Embedded Systems</title><link>https://militaryembedded.com/comms/cognitive-radio</link></item>
+<item><title>Communications - Military Embedded Systems</title><link>https://militaryembedded.com/comms/communications</link></item>
+<item><title>Spectrum Management - Military Embedded Systems</title><link>https://militaryembedded.com/comms/spectrum-management</link></item>
+<item><title>View All Avionics - Military Embedded Systems</title><link>https://militaryembedded.com/avionics</link></item>
+<item><title>View All Unmanned - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned</link></item>
+<item><title>View All Radar/EW - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew</link></item>
+<item><title>View All A.I. - Military Embedded Systems</title><link>https://militaryembedded.com/ai</link></item>
+<item><title>View All Cyber - Military Embedded Systems</title><link>https://militaryembedded.com/cyber</link></item>
+<item><title>View All Comms - Military Embedded Systems</title><link>https://militaryembedded.com/comms</link></item>
+<item><title>Newsletters - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters</link></item>
+<item><title>White Papers - Military Embedded Systems</title><link>https://militaryembedded.com/whitepapers</link></item>
+<item><title>The McHale Report - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters/the-mchale-report</link></item>
+<item><title>Avionics Design - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters/avionics-design</link></item>
+<item><title>Radar &amp;                                    Electronic Warfare - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters/radar-electronic-warfare</link></item>
+<item><title>Uncrewed Tech - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters/uncrewed-tech</link></item>
+<item><title>Monthly                                    Newsletter - Military Embedded Systems</title><link>https://militaryembedded.com/newsletters/military-embedded-systems-monthly</link></item>
+<item><title>Kontron, Eizo, Intel TSN-enabled multi-camera video processing setup demo at AUSA 2025 - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/test/kontron-eizo-intel-tsn-enabled-multi-camera-video-processing-setup-demo-at-ausa-2025</link></item>
+<item><title>Signal Shark RF Receiver from Amphenol at AUSA 2025 - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/rf-and-microwave/signal-shark-rf-receiver-from-amphenol-at-ausa-2025</link></item>
+<item><title>Sealevel Systems Discusses their line of embedded computing systems at AUSA 2025 - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/rugged-computing/sealevel-systems-discusses-their-line-of-embedded-computing-systems-at-ausa-2025</link></item>
+<item><title>General Micro Systems debuts Nano cross domain system chassis at AUSA 2025 - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/sigint/general-micro-systems-debuts-nano-cross-domain-system-chassis-at-ausa-2025</link></item>
+<item><title>General Micro Systems announces cross-domain system line at AUSA 2025 - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/rugged-computing/general-micro-systems-announces-cross-domain-system-line-at-ausa-2025</link></item>
+<item><title>Red Cat highlights Black Black Widow™ Short Range Reconnaissance drone at AUSA Annual Meeting - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/isr/red-cat-highlights-black-black-widow-short-range-reconnaissance-drone-at-ausa-annual-meeting</link></item>
+<item><title>Be There for What’s Next: AOC 2026 Brings the Global EW Community Together - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/sensors/be-there-for-whats-next-aoc-2026-brings-the-global-ew-community-together</link></item>
+<item><title>Trident Infosol Unveils Magpie II: A New Benchmark in Compact Rugged Computing - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/rugged-computing/trident-infosol-unveils-magpie-ii-a-new-benchmark-in-compact-rugged-computing</link></item>
+<item><title>Aitech Introduces New C165 Rugged Single Board Computer to Help Defense Programs Build and Modernize Fielded VME Systems - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/rugged-computing/aitech-introduces-new-c165-rugged-single-board-computer-to-help-defense-programs-build-and-modernize-fielded-vme-systems</link></item>
+<item><title>Shadow Box Solutions Launches ShadowBox Charlie for Distributed C2 and Link 16 Integration at the Tactical Edge - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/rugged-computing/shadow-box-solutions-launches-shadowbox-charlie-for-distributed-c2-and-link-16-integration-at-the-tactical-edge</link></item>
+<item><title>Pixus Releases New MIL Rugged N310 Software Defined Radio With Extended Temperature Options - Military Embedded Systems</title><link>https://militaryembedded.com/comms/sdr/pixus-releases-new-mil-rugged-n310-software-defined-radio-with-extended-temperature-options</link></item>
+<item><title>MORE PRESS RELEASES - Military Embedded Systems</title><link>https://militaryembedded.com/press-releases</link></item>
+<item><title>Durabook Introduces the R12 Rugged Tablet Active Edge AI Platform - Military Embedded Systems</title><link>https://militaryembedded.com/ai/machine-learning/durabook-introduces-the-r12-rugged-tablet-active-edge-ai-platform</link></item>
+<item><title>Green Hills Software Announces MCOR MultiCore OpenGL Renderer  for DO-178C Safety-Critical Applications - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/safety-certification/green-hills-software-announces-mcor-multicore-opengl-renderer-for-do-178c-safety-critical-applications</link></item>
+<item><title>Core Systems Now Offers 25GbE Ultra-Low-Latency Networking as a Solution for the ATMOS2 Rugged Computing Platform - Military Embedded Systems</title><link>https://militaryembedded.com/comms/communications/core-systems-now-offers-25gbe-ultra-low-latency-networking-as-a-solution-for-the-atmos2-rugged-computing-platform</link></item>
+<item><title>Holt introduces new MIL-STD-1553/1760 Terminal - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/software/holt-introduces-new-mil-std-15531760-terminal</link></item>
+<item><title>Test solution uses agentic AI to turn natural language prompts into customized instruments - Military Embedded Systems</title><link>https://militaryembedded.com/ai/machine-learning/test-solution-uses-agentic-ai-to-turn-natural-language-prompts-into-customized-instruments</link></item>
+<item><title>MORE PRODUCTS - Military Embedded Systems</title><link>https://militaryembedded.com/products</link></item>
+<item><title>Journey through space and time: A closer look at the powering innovations and milestones that have shaped space exploration - Military Embedded Systems</title><link>https://militaryembedded.com/unmanned/power-electronics/journey-through-space-and-time-a-closer-look-at-the-powering-innovations-and-milestones-that-have-shaped-space-exploration</link></item>
+<item><title>The next frontier: GaN HEMTs for high-reliability space and defense power architectures - Military Embedded Systems</title><link>https://militaryembedded.com/comms/power-electronics/the-next-frontier-gan-hemts-for-high-reliability-space-and-defense-power-architectures-2</link></item>
+<item><title>Direction Finding with Multi-Channel Receivers - Military Embedded Systems</title><link>https://militaryembedded.com/comms/sdr/direction-finding-with-multi-channel-receivers</link></item>
+<item><title>Mitigation of Interference in Multicore Processors for A(M)C 20-193 - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/software/mitigation-of-interference-in-multicore-processors-for-amc-20-193</link></item>
+<item><title>Efficient verification through the DO-178C life cycle - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/safety-certification/efficient-verification-through-the-do-178c-life-cycle</link></item>
+<item><title>Stand-In Attack Weapon completes developmental flight test from F-16 - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/navigation/stand-in-attack-weapon-completes-developmental-flight-test-from-f-16</link></item>
+<item><title>Typhoon fleet sustainment covered by £3.85 billion UK agreement - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/software/typhoon-fleet-sustainment-covered-by-ps385-billion-uk-agreement</link></item>
+<item><title>Time-sensitive networking: It’s about time - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/safety-certification/time-sensitive-networking-its-about-time-2</link></item>
+<item><title>eCASS avionics test stations ordered by U.S. Navy in $827 million contract - Military Embedded Systems</title><link>https://militaryembedded.com/avionics/software/ecass-avionics-test-stations-ordered-by-us-navy-in-827-million-contract</link></item>
+<item><title>LTAMDS radar production capacity expanded at Massachusetts facility - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/sensors/ltamds-radar-production-capacity-expanded-at-massachusetts-facility</link></item>
+<item><title>Military power supplies handle heat, noise, and unstable buses - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/power-electronics/military-power-supplies-handle-heat-noise-and-unstable-buses</link></item>
+<item><title>Designing tactical communications for contested RF environments using directional 60-GHz architectures - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/rf-and-microwave/designing-tactical-communications-for-contested-rf-environments-using-directional-60-ghz-architectures</link></item>
+<item><title>Compact EW systems for small airborne platforms demonstrated by BAE Systems - Military Embedded Systems</title><link>https://militaryembedded.com/radar-ew/sensors/compact-ew-systems-for-small-airborne-platforms-demonstrated-by-bae-systems</link></item>
+<item><title>Digital maintenance systems to be fielded across Army artillery and watercraft - Military Embedded Systems</title><link>https://militaryembedded.com/ai/big-data/digital-maintenance-systems-to-be-fielded-across-army-artillery-and-watercraft</link></item>
+<item><title>Portable mission partner environment with AI and zero-trust networking demonstrated by GDIT - Military Embedded Systems</title><link>https://militaryembedded.com/ai/big-data/portable-mission-partner-environment-with-ai-and-zero-trust-networking-demonstrated-by-gdit</link></item>
+<item><title>Autonomy software selected for Proteus uncrewed rotorcraft development - Military Embedded Systems</title><link>https://militaryembedded.com/ai/machine-learning/autonomy-software-selected-for-proteus-uncrewed-rotorcraft-development</link></item>
+<item><title>Space cybersecurity market to swell to $8.59 billion by 2031, study projects - Military Embedded Systems</title><link>https://militaryembedded.com/cyber/cybersecurity/space-cybersecurity-market-to-swell-to-859-billion-by-2031-study-projects</link></item>
+<item><title>When the vehicle becomes the vault: Closing the data-at-rest security gap in military vehicle and tactical systems - Military Embedded Systems</title><link>https://militaryembedded.com/cyber/cybersecurity/when-the-vehicle-becomes-the-vault-closing-the-data-at-rest-security-gap-in-military-vehicle-and-tactical-systems</link></item>
+<item><title>Acquisition-software firm wins SBIR Phase III contract - Military Embedded Systems</title><link>https://militaryembedded.com/cyber/cybersecurity/acquisition-software-firm-wins-sbir-phase-iii-contract</link></item>
+<item><title>Saitech wins spot on huge NASA SEWP IV contract for IT and comms - Military Embedded Systems</title><link>https://militaryembedded.com/cyber/cybersecurity/saitech-wins-spot-on-huge-nasa-sewp-iv-contract-for-it-and-comms</link></item>
+<item><title>Latest Issue - Military Embedded Systems</title><link>https://militaryembedded.com/magazine/latest</link></item>
+<item><title>FACE Special Edition - Military Embedded Systems</title><link>https://militaryembedded.com/pages/face-special-edition</link></item>
+<item><title>SOSA Special Edition - Military Embedded Systems</title><link>https://militaryembedded.com/pages/sosa-special-edition</link></item>
+<item><title>AUSA Opportunities - Military Embedded Systems</title><link>https://militaryembedded.com/pages/ausa-opportunities</link></item>
+<item><title>DSEI Opportunities - Military Embedded Systems</title><link>https://militaryembedded.com/pages/dsei-opportunities</link></item>
+<item><title>MOSA Industry &amp; Government Summit Opportunities - Military Embedded Systems</title><link>https://militaryembedded.com/pages/mosa-summit-opportunities</link></item>
+<item><title>GVSETS Opportunities - Military Embedded Systems</title><link>https://militaryembedded.com/pages/gvsets-opportunities</link></item>
+<item><title>Air, Space &amp; Cyber Conference - Military Embedded Systems</title><link>https://militaryembedded.com/pages/air-space-opportunities</link></item>
+<item><title>Army Aviation Mission Solutions Summit - Military Embedded Systems</title><link>https://militaryembedded.com/pages/army-aviation-opportunities</link></item>
+<item><title>Eurosatory Opportunities - Military Embedded Systems</title><link>https://militaryembedded.com/pages/eurosatory-opportunities</link></item>
+<item><title>SATShow Week - Military Embedded Systems</title><link>https://militaryembedded.com/pages/satshow-opportunitiies</link></item>
+<item><title>Submit Content - Military Embedded Systems</title><link>https://militaryembedded.com/pages/submit</link></item>
+<item><title>Company Directory - Military Embedded Systems</title><link>https://militaryembedded.com/companies</link></item>
+<item><title>Privacy Policy - Military Embedded Systems</title><link>https://militaryembedded.com/pages/privacy</link></item>
+<item><title>Jenny Slate on Her Favorite Paint, Coffee Table Staple, and Where She Sources Lighting - domino</title><link>https://www.domino.com/style-shopping/jenny-slate-favorite-home-decor/</link></item>
+<item><title>Kristi Hunter - domino</title><link>https://www.domino.com/authors/kristi-hunter/</link></item>
+<item><title>Kaitlin Green - domino</title><link>https://www.domino.com/authors/kaitlin-green/</link></item>
+<item><title>Alessandra Brescia - domino</title><link>https://www.domino.com/authors/alessandra-brescia/</link></item>
+<item><title>Emily Ferretti - domino</title><link>https://www.domino.com/authors/emily-ferretti/</link></item>
+<item><title>Martin and Brockett - domino</title><link>https://www.domino.com/authors/martin-and-brockett/</link></item>
+<item><title>Christian Harder - domino</title><link>https://www.domino.com/authors/christianharder/</link></item>
+<item><title>Charbel Saade - domino</title><link>https://www.domino.com/authors/charbel-saade/</link></item>
+<item><title>Madeline Harper - domino</title><link>https://www.domino.com/authors/madelineharper/</link></item>
+<item><title>Structural limits - Aeon</title><link>https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less</link></item>
+<item><title>Do forests feel? - Aeon</title><link>https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious</link></item>
+<item><title>Liberal absolutism - Aeon</title><link>https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america</link></item>
 </channel></rss>
