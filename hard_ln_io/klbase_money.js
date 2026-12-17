@@ -501,8 +501,9 @@ function elm_get_money_b(csstr,csdate,csaddress,to_line_style=false){
     csstr=csstr.replace(/^\d+天无理由退换$/mg,'');    
     csstr=csstr.replace(/\n¥\n/g,'\n¥');
     csstr=csstr.replace(/^(实付|折|不?支持7天无理由)$/mg,'');
+    csstr=csstr.replace(/^(生产日期|上市日期)\s*\d+年\d+月\d+日$/mg,'');
     csstr=csstr.replace(/\n+/mg,'\n');
-    
+
     console.log(csstr);
     var list_t=csstr.trim().split('\n');
     
