@@ -2594,6 +2594,27 @@ recreational
 Darjeeling
 tribesman
 thoughtlessly
+Appleby
+Jameson
+Leibniz
+melting point
+menopause
+modernize
+awe-struck
+saleswoman
+Sheldon
+Seldon
+awestricken
+awe-stricken
+unplanned
+unfrequently
+horrific
+grief-struck
+laundryman
+Alzheimer's
+ancestress
+annotation
+anti-corporate
 
 
 
