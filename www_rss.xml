@@ -8,555 +8,193 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Sun, 20 Dec 2026 08:56:42 +0800</lastBuildDate>
-<item><title>Doulas at the threshold - Aeon</title><link>https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness</link></item>
-<item><title>Adding custom CodeQL queries to Code Scanning - The GitHub Blog</title><link>https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/</link></item>
-<item><title>How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day - The GitHub Blog</title><link>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</link></item>
-<item><title>How to use evals to make GitHub Copilot more effective - The GitHub Blog</title><link>https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/</link></item>
-<item><title>How GitHub Copilot Fusion can save energy on coding agent tasks - The GitHub Blog</title><link>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</link></item>
-<item><title>Update on the May 2026 GitHub security incident - The GitHub Blog</title><link>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</link></item>
-<item><title>GitHub availability report: November 2026 - The GitHub Blog</title><link>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</link></item>
-<item><title>Creative coding from algoraves to quantum computing - The GitHub Blog</title><link>https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/</link></item>
-<item><title>12 years of the GitHub Security Bug Bounty program - The GitHub Blog</title><link>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</link></item>
-<item><title>Secure your repository in two minutes with gh secure - The GitHub Blog</title><link>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/</link></item>
-<item><title>Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog</title><link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link></item>
-<item><title>Continuous Integration With Python: An Introduction - Real Python</title><link>https://realpython.com/python-continuous-integration/</link></item>
-<item><title>INTELLECT-4 Draws a Python Reading a Book - Real Python</title><link>https://realpython.com/ai-benchmark-intellect-4/</link></item>
-<item><title>Gemini Helium Draws a Python Reading a Book - Real Python</title><link>https://realpython.com/ai-benchmark-gemini-helium/</link></item>
-<item><title>Quiz: Continuous Integration With Python: An Introduction - Real Python</title><link>https://realpython.com/quizzes/python-continuous-integration/</link></item>
-<item><title>Quiz: Django Migrations: A Primer - Real Python</title><link>https://realpython.com/quizzes/django-migrations-a-primer/</link></item>
-<item><title>Mistral 5 Flash Draws a Python Reading a Book - Real Python</title><link>https://realpython.com/ai-benchmark-mistral-5-flash/</link></item>
-<item><title>pandas: How to Read and Write Files - Real Python</title><link>https://realpython.com/pandas-read-write-files/</link></item>
-<item><title>OpenAI&amp;#39;s New Top AI Model Can Watch Video and Hear Sound - Real Python</title><link>https://realpython.com/ai-news-weekly-2026-12-18/</link></item>
-<item><title>Mistral 5 Nano Draws a Python Reading a Book - Real Python</title><link>https://realpython.com/ai-benchmark-mistral-5-nano/</link></item>
-<item><title>NumPy, SciPy, and pandas: Correlation With Python - Real Python</title><link>https://realpython.com/numpy-scipy-pandas-correlation-python/</link></item>
-<item><title>A Python Guide to the Fibonacci Sequence - Real Python</title><link>https://realpython.com/fibonacci-sequence-python/</link></item>
-<item><title>Python&amp;#39;s filter(): Extract Values From Iterables - Real Python</title><link>https://realpython.com/python-filter-function/</link></item>
-<item><title>The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development - Real Python</title><link>https://realpython.com/podcasts/rpp/323/</link></item>
-<item><title>Quiz: Preventing SQL Injection Attacks With Python - Real Python</title><link>https://realpython.com/quizzes/prevent-python-sql-injection/</link></item>
-<item><title>Quiz: How to Run Parallel AI Agents With Git Worktrees - Real Python</title><link>https://realpython.com/quizzes/git-worktree-ai-agents/</link></item>
-<item><title>Quiz: Structuring a Python Application - Real Python</title><link>https://realpython.com/quizzes/structuring-python-application/</link></item>
-<item><title>Quiz: Grow Your Python Developer Career With JavaScript - Real Python</title><link>https://realpython.com/quizzes/python-developer-career-javascript/</link></item>
-<item><title>Quiz: How to Defend a Python RAG App Against Prompt Injection - Real Python</title><link>https://realpython.com/quizzes/prompt-injection-python/</link></item>
-<item><title>Quiz: Python Coding Interviews: Tips &amp; Best Practices - Real Python</title><link>https://realpython.com/quizzes/python-coding-interviews-tips-best-practices/</link></item>
-<item><title>Quiz: Generate Images in Python With OpenAI&amp;#39;s GPT Image API - Real Python</title><link>https://realpython.com/quizzes/generate-images-openai/</link></item>
-<item><title>Understanding Python Namespace Packages - Real Python</title><link>https://realpython.com/courses/understanding-python-namespace-packages/</link></item>
-<item><title>The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring - Real Python</title><link>https://realpython.com/podcasts/rpp/322/</link></item>
-<item><title>Using Python for Data Analysis - Real Python</title><link>https://realpython.com/courses/using-python-for-data-analysis/</link></item>
-<item><title>The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE - Real Python</title><link>https://realpython.com/podcasts/rpp/321/</link></item>
-<item><title>4 Ways Depression Is Tied to Heart Health - Everyday Health</title><link>https://www.everydayhealth.com/depression/ways-depression-is-tied-to-heart-health/</link></item>
-<item><title>How to Prevent Gastroesophageal Reflux Disease (GERD): Diet, Exercise, and More - Everyday Health</title><link>https://www.everydayhealth.com/digestive-health/how-to-prevent-gerd/</link></item>
-<item><title>What Is ‘Diet Stacking,’ and Can It Help Your IBD? - Everyday Health</title><link>https://www.everydayhealth.com/ibd/what-is-diet-stacking-and-can-it-help-ibd/</link></item>
-<item><title>What Is the Semi-Vegetarian Diet for IBD? - Everyday Health</title><link>https://www.everydayhealth.com/ibd/the-semi-vegetarian-diet-for-ibd/</link></item>
-<item><title>Anxiety When You Have COPD: 9 Tips for Coping - Everyday Health</title><link>https://www.everydayhealth.com/copd/anxiety-when-you-have-copd/</link></item>
-<item><title>The FDA Just Approved Glemway, a New GLP-1 for Obesity - Everyday Health</title><link>https://www.everydayhealth.com/obesity/fda-approves-glemway-new-glp-1-for-obesity/</link></item>
-<item><title>7 Easy Food Swaps for Better Metabolic Health - Everyday Health</title><link>https://www.everydayhealth.com/weight-management/easy-food-swaps-for-better-metabolic-health/</link></item>
-<item><title>Bariatric Surgery vs. Weight Loss Drugs Like Ozempic: What’s Better? - Everyday Health</title><link>https://www.everydayhealth.com/weight/weight-loss-surgery-vs-non-surgical-options/</link></item>
-<item><title>How to Manage Fatigue in Advanced Parkinson’s Disease - Everyday Health</title><link>https://www.everydayhealth.com/parkinsons-disease/how-to-manage-fatigue-in-advanced-parkinsons/</link></item>
-<item><title>The Latest At-Home Cancer Screening Tests to Know About - Everyday Health</title><link>https://www.everydayhealth.com/cancer/at-home-cancer-screening-tests/</link></item>
-<item><title>Is ‘Microshifting’ Good for Your Health? - Everyday Health</title><link>https://www.everydayhealth.com/emotional-health/is-microshifting-good-for-your-health/</link></item>
-<item><title>Are You Accidentally Goutmaxxing? How a Protein-Heavy Diet Could Put You at Risk - Everyday Health</title><link>https://www.everydayhealth.com/rheumatic-conditions/protein-heavy-diet-could-put-you-at-risk-of-gout/</link></item>
-<item><title>Zepbound vs. Wegovy: Which Obesity Treatment Might Be Right for You? - Everyday Health</title><link>https://www.everydayhealth.com/obesity/zepbound-vs-wegovy/</link></item>
-<item><title>Is It a Flare or Everyday Fatigue? How to Spot and Track the Subtle Symptoms of IgG4-RD - Everyday Health</title><link>https://www.everydayhealth.com/rare-diseases/igg4-rd-flare-or-everyday-fatigue/</link></item>
-<item><title>OTC Medications to Avoid — and Safer Alternatives — When You Have Systemic Mastocytosis - Everyday Health</title><link>https://www.everydayhealth.com/rare-diseases/otc-medications-to-avoid-with-systemic-mastocytosis/</link></item>
-<item><title>The FDA Just Approved the First Multi-Cancer Blood Test - Everyday Health</title><link>https://www.everydayhealth.com/cancer/fda-just-approved-the-first-multi-cancer-blood-test/</link></item>
-<item><title>How to Respond Quickly and Constructively to a Psoriasis Flare - Everyday Health</title><link>https://www.everydayhealth.com/psoriasis/how-to-respond-quickly-to-a-psoriasis-flare/</link></item>
-<item><title>Nuts Like Walnuts and Almonds May Lower Diabetes Risk, 30-Year Study Finds - Everyday Health</title><link>https://www.everydayhealth.com/diabetes/nuts-like-walnuts-and-almonds-may-lower-diabetes-risk/</link></item>
-<item><title>5 Signs You Should Change Your Bronchiectasis Treatment - Everyday Health</title><link>https://www.everydayhealth.com/lung-respiratory/signs-you-should-change-bronchiectasis-care/</link></item>
-<item><title>5 Ways You Can Help a Loved One With Bipolar Disorder - Everyday Health</title><link>https://www.everydayhealth.com/bipolar-disorder/ways-you-can-help-a-loved-one-with-bipolar-disorder/</link></item>
-<item><title>What’s the Difference Between Depression and Anxiety? - Everyday Health</title><link>https://www.everydayhealth.com/mental-health-conditions/whats-the-difference-between-depression-and-anxiety/</link></item>
-<item><title>Can a Humidifier Help Your Atopic Dermatitis? - Everyday Health</title><link>https://www.everydayhealth.com/eczema/can-a-humidifier-help-your-atopic-dermatitis/</link></item>
-<item><title>Osteoarthritis: Why Your Joints Ache More When the Weather Changes - Everyday Health</title><link>https://www.everydayhealth.com/osteoarthritis/why-joints-ache-more-when-weather-changes/</link></item>
-<item><title>Could You Have a Bowel Obstruction? - Everyday Health</title><link>https://www.everydayhealth.com/digestive-health/could-you-have-a-bowel-obstruction.aspx</link></item>
-<item><title>7 Cozy Breakfast Ideas for Cold Winter Mornings - Everyday Health</title><link>https://www.everydayhealth.com/diet-nutrition/cozy-breakfast-ideas-for-cold-winter-mornings/</link></item>
-<item><title>5 Tips for Managing Anxiety and Depression if You Have Severe Atopic Dermatitis - Everyday Health</title><link>https://www.everydayhealth.com/eczema/severe-eczema-anxiety-depression/</link></item>
-<item><title>Can You Drink Alcohol if You Have GERD? - Everyday Health</title><link>https://www.everydayhealth.com/gerd/can-you-drink-alcohol-if-you-have-gerd/</link></item>
-<item><title>7 Ultra-Processed Foods RDs Keep in Their Kitchens - Everyday Health</title><link>https://www.everydayhealth.com/diet-nutrition/ultra-processed-foods-rds-keep-in-their-kitchens/</link></item>
-<item><title>Your Ultimate GLP-1 Grocery List - Everyday Health</title><link>https://www.everydayhealth.com/weight-management/your-ultimate-glp-1-grocery-list/</link></item>
-<item><title>8 Tips for Caring for a Loved One With Dementia During the Holidays - Everyday Health</title><link>https://www.everydayhealth.com/dementia/tips-for-caring-loved-one-during-holidays/</link></item>
-<item><title>5 Self-Care Tips to Get Through the Holidays Alone - Everyday Health</title><link>https://www.everydayhealth.com/emotional-health/self-care-tips-to-get-through-holidays-alone/</link></item>
-<item><title>Beyond General Cardiology: Why a Specialized Center May Be Key to Managing ATTR-CM - Everyday Health</title><link>https://www.everydayhealth.com/amyloidosis/specialized-centers-may-be-key-to-managing-attr-cm/</link></item>
-<item><title>What’s in the New Kraft PowerMac, and Should You Try It? - Everyday Health</title><link>https://www.everydayhealth.com/diet-nutrition/kraft-powermac/</link></item>
-<item><title>Hepatitis B Treatment: Medication, Surgery, and Lifestyle Changes - Everyday Health</title><link>https://www.everydayhealth.com/infectious-diseases/hepatitis-b-care/</link></item>
-<item><title>7 Signs Your COPD Treatment Is Working - Everyday Health</title><link>https://www.everydayhealth.com/copd/signs-your-copd-care-is-working/</link></item>
-<item><title>Molded Arch Inserts May Do Little to Ease Foot Arthritis - Everyday Health</title><link>https://www.everydayhealth.com/rheumatic-conditions/molded-arch-inserts-may-do-little-to-ease-foot-arthritis/</link></item>
-<item><title>GLP-1 Pill Foundayo Now Approved for Type 2 Diabetes - Everyday Health</title><link>https://www.everydayhealth.com/diabetes/glp-1-pill-foundayo-now-approved-for-type-2-diabetes/</link></item>
-<item><title>Common Side Effects of Targeted Therapy for Metastatic Colorectal Cancer and How to Manage Them - Everyday Health</title><link>https://www.everydayhealth.com/colon-cancer/side-effects-of-targeted-therapy-for-metastatic-colorectal-cancer/</link></item>
-<item><title>5 Ways You Can Help Someone With an Anxiety Disorder - Everyday Health</title><link>https://www.everydayhealth.com/anxiety-disorders/ways-you-can-help-someone-with-an-anxiety-disorder/</link></item>
-<item><title>5 Daily Habits to Lower Bad Cholesterol When Treatment Falls Short - Everyday Health</title><link>https://www.everydayhealth.com/high-cholesterol/daily-habits-to-lower-bad-cholesterol/</link></item>
-<item><title>How Psoriasis Raises Your Risk of Gum Disease, and What You Can Do About It - Everyday Health</title><link>https://www.everydayhealth.com/psoriasis/how-psoriasis-raises-your-risk-of-gum-disease/</link></item>
-<item><title>9 Strategies to Lower Obesity Treatment Costs: GLP-1s, Telehealth, and More - Everyday Health</title><link>https://www.everydayhealth.com/obesity/strategies-to-manage-obesity-healthcare-costs/</link></item>
-<item><title>L3Harris breaks ground on $1B rocket motor campus as defense bill stalls - Defense News</title><link>https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/</link></item>
-<item><title>Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/</link></item>
-<item><title>Ukraine unveils rifle sight that lets soldiers see around corners - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners/</link></item>
-<item><title>Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy/</link></item>
-<item><title>RTX awards subcontract to GM for Tomahawk missile components - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/</link></item>
-<item><title>President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator - Defense News</title><link>https://www.defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator/</link></item>
-<item><title>South Korea bets big on unmanned weaponry in standoff with the North - Defense News</title><link>https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/</link></item>
-<item><title>After Serbian explosives plant blast, Europe rushes to expand TNT production - Defense News</title><link>https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/</link></item>
-<item><title>Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain&amp;#39;s New Reality - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/19/2345227/pay-200-to-watch-tv-or-risk-going-to-court-welcome-to-britains-new-reality</link></item>
-<item><title>NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction - Slashdot</title><link>https://science.slashdot.org/story/26/12/19/238242/nasa-studies-eleven-radical-concepts-including-space-dry-dock-for-in-space-welded-construction</link></item>
-<item><title>New Bill Ending Daylight Saving Time Fails In US Senate - Slashdot</title><link>https://news.slashdot.org/story/26/12/19/0458246/new-bill-ending-daylight-saving-time-fails-in-us-senate</link></item>
-<item><title>Microsoft Joins Linux Foundation&amp;#39;s Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027 - Slashdot</title><link>https://it.slashdot.org/story/26/12/19/0141245/microsoft-joins-linux-foundations-post-quantum-cryptography-alliance-speeds-its-own-transition-to-2027</link></item>
-<item><title>China Cancels &amp;#39;Dune: Part Three&amp;#39; Preview Screenings Over Costume Designer&amp;#39;s Remarks - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/19/0016236/china-cancels-dune-part-three-preview-screenings-over-costume-designers-remarks</link></item>
-<item><title>Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline - Slashdot</title><link>https://tech.slashdot.org/story/26/12/19/0444218/expanding-its-speedy-drone-delivery-service-amazon-partners-with-zipline</link></item>
-<item><title>Are America&amp;#39;s Export Controls Doomed to Fail? - Slashdot</title><link>https://yro.slashdot.org/story/26/12/18/2343235/are-americas-export-controls-doomed-to-fail</link></item>
-<item><title>If AI Takes All the Jobs, What Will People Do All Day? - Slashdot</title><link>https://ask.slashdot.org/story/26/12/19/0329217/if-ai-takes-all-the-jobs-what-will-people-do-all-day</link></item>
-<item><title>Googlebooks Are Getting a New Apps Lab For Running Linux Apps - Slashdot</title><link>https://linux.slashdot.org/story/26/12/19/0348243/googlebooks-are-getting-a-new-apps-lab-for-running-linux-apps</link></item>
-<item><title>PBS Station Learned &amp;#39;Important Lessons&amp;#39; After Losing Access To 50TB of Data - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/19/0340226/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data</link></item>
-<item><title>Nvidia&amp;#39;s Board Tells Congress It Had To Bring Jensen Huang Back - Slashdot</title><link>https://yro.slashdot.org/story/26/12/19/018254/nvidias-board-tells-congress-it-had-to-bring-jensen-huang-back</link></item>
-<item><title>US Special Forces Soldier Arrested For Polymarket Bets Acquitted of Most Charges - Slashdot</title><link>https://yro.slashdot.org/story/26/12/19/0052204/us-special-forces-soldier-arrested-for-polymarket-bets-acquitted-of-most-charges</link></item>
-<item><title>Apple Delays AI Always Listening Features - Slashdot</title><link>https://apple.slashdot.org/story/26/12/18/218249/apple-delays-ai-always-listening-features</link></item>
-<item><title>State Department Takes Systems Offline Amid Cybersecurity Investigation - Slashdot</title><link>https://yro.slashdot.org/story/26/12/18/2133208/state-department-takes-systems-offline-amid-cybersecurity-investigation</link></item>
-<item><title>1Password To Ditch Corporate Linux Devices After Fake Bogus Job Interview Led To Breach - Slashdot</title><link>https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach</link></item>
-<item><title>Don’t Forget The DANK Memes! - theCHIVE</title><link>https://thechive.com/funny/funny-dank-memes-to-laugh-at/?utm_postid=5354014&amp;utm_editor=5354014_hendy</link></item>
-<item><title>Have A Holly Jolly Hunnies &amp; Funnies! - theCHIVE</title><link>https://thechive.com/funny/have-a-holly-jolly-hunnies-funnies/?utm_postid=5354085&amp;utm_editor=5354085_hendy</link></item>
-<item><title>Brad Pitt Has Been Involved in Some Seriously Weird Movie Scenes - theCHIVE</title><link>https://thechive.com/entertainment/movies/brad-pitt-weird-movie-scenes/?utm_postid=5354544&amp;utm_editor=5354544_trevor</link></item>
-<item><title>‘Twas the Cat Saturday Before Christmas - theCHIVE</title><link>https://thechive.com/funny/cat-saturday-december-19-2026/?utm_postid=5354261&amp;utm_editor=5354261_alex</link></item>
-<item><title>Keith Richards Stories That Would Make Your Grandmother Blush - theCHIVE</title><link>https://thechive.com/entertainment/celebrity-tales/keith-richards-wild-stories/?utm_postid=5354730&amp;utm_editor=5354730_trevor</link></item>
-<item><title>Christmas Holiday Parties Start Now! - theCHIVE</title><link>https://thechive.com/funny/christmas-holiday-parties-funny-thechive/?utm_postid=5354818&amp;utm_editor=5354818_ryder</link></item>
-<item><title>This One’s For The Eternally Late Crowd - theCHIVE</title><link>https://thechive.com/funny/memes-people-late-funny-wtf-thechive/?utm_postid=5354344&amp;utm_editor=5354344_ryder</link></item>
-<item><title>GIFs for Friday AWESOMENESS - theCHIVE</title><link>https://thechive.com/humanity/interesting-random/gifs-for-friday-awesomeness/?utm_postid=5354731&amp;utm_editor=5354731_rick</link></item>
-<item><title>Christmas Traditions That’ll Make You Scratch Your Jingle Bells - theCHIVE</title><link>https://thechive.com/lifestyle/weird-christmas-traditions/?utm_postid=5354148&amp;utm_editor=5354148_trevor</link></item>
-<item><title>When The Memes Are Self-Aware - theCHIVE</title><link>https://thechive.com/funny/memes-meta-self-aware-hilarious-thechive/?utm_postid=5354321&amp;utm_editor=5354321_ryder</link></item>
-<item><title>Eugene Levy Is 80 and Still the Most Underrated Comedy Legend Alive - theCHIVE</title><link>https://thechive.com/entertainment/celebrity/eugene-levy-80-underrated-comedy-legend/?utm_postid=5354171&amp;utm_editor=5354171_trevor</link></item>
-<item><title>Dog Friday – Snow Dogs! - theCHIVE</title><link>https://thechive.com/funny/gifs/snow-dogs-friday-pets-thechive/?utm_postid=5354292&amp;utm_editor=5354292_ryder</link></item>
-<item><title>The Art of Misheard Lyrics - theCHIVE</title><link>https://thechive.com/entertainment/music-2/the-art-of-misheard-lyrics/?utm_postid=5353309&amp;utm_editor=5353309_alex</link></item>
-<item><title>The Things People Are MOST Nostalgic For… - theCHIVE</title><link>https://thechive.com/humanity/nostalgia/the-things-people-are-most-nostalgic-for/?utm_postid=5353640&amp;utm_editor=5353640_hendy</link></item>
-<item><title>Damn Son, Where’d You Find These Memes? - theCHIVE</title><link>https://thechive.com/funny/damn-memes-funny-thechive/?utm_postid=5353782&amp;utm_editor=5353782_ryder</link></item>
-<item><title>That’s Pretty Neat - theCHIVE</title><link>https://thechive.com/humanity/interesting-random/these-neat-things-are-awesome/?utm_postid=5353005&amp;utm_editor=5353005_hendy</link></item>
-<item><title>Sometimes All One Can Do Is Have A Good Time! - theCHIVE</title><link>https://thechive.com/funny/good-times-fun-awesome-lifestyle-funny-thechive/?utm_postid=5353824&amp;utm_editor=5353824_ryder</link></item>
-<item><title>Your 2026 Christmas Nostalgia Dump - theCHIVE</title><link>https://thechive.com/humanity/nostalgia/your-2026-christmas-nostalgia-dump/?utm_postid=5353513&amp;utm_editor=5353513_hendy</link></item>
-<item><title>16 Random Facts You’ll Forget Immediately - theCHIVE</title><link>https://thechive.com/humanity/facts-random/16-random-facts-youll-forget-imediately/?utm_postid=5353471&amp;utm_editor=5353471_hendy</link></item>
-<item><title>Not Throwing Away Her Shot - theCHIVE</title><link>https://thechive.com/humanity/inspirational/not-throwing-away-her-shot/?utm_postid=5354128&amp;utm_editor=5354128_brittany</link></item>
-<item><title>101-Year-Old Dick Van Dyke Has Lived One Hell of a Life - theCHIVE</title><link>https://thechive.com/entertainment/celebrity/dick-van-dyke-hell-of-a-life/?utm_postid=5353475&amp;utm_editor=5353475_trevor</link></item>
-<item><title>WTF Is Rooftop Koreans? - theCHIVE</title><link>https://thechive.com/humanity/history-random/wtf-rooftop-koreans/?utm_postid=5353476&amp;utm_editor=5353476_aaron</link></item>
-<item><title>Men Think It Makes Them Attractive, But Women Disagree.. - theCHIVE</title><link>https://thechive.com/humanity/men-think-these-things-make-them-attractive/?utm_postid=5352978&amp;utm_editor=5352978_hendy</link></item>
-<item><title>Movie Plot Details That Just Don’t Make Sense - theCHIVE</title><link>https://thechive.com/humanity/movie-plot-details/?utm_postid=5353706&amp;utm_editor=5353706_luka</link></item>
-<item><title>Cursed + Blessed = BLURSED Images! - theCHIVE</title><link>https://thechive.com/funny/cursed-blessed-blursed-images/?utm_postid=5353664&amp;utm_editor=5353664_luka</link></item>
-<item><title>Dang, Girl… That’s Honestly Impressive - theCHIVE</title><link>https://thechive.com/humanity/dang-girl-thats-honestly-impressive/?utm_postid=5352923&amp;utm_editor=5352923_hendy</link></item>
-<item><title>Damn, That’s Beautiful – Home For The Holidays - theCHIVE</title><link>https://thechive.com/humanity/nostalgia/damn-beautiful-home-holidays-memes-funny-thechive/?utm_postid=5353712&amp;utm_editor=5353712_ryder</link></item>
-<item><title>FACT: Animals Make The World Better - theCHIVE</title><link>https://thechive.com/humanity/animals/animals-make-the-world-better/?utm_postid=5353600&amp;utm_editor=5353600_hendy</link></item>
-<item><title>Home Alone Facts Messier Than Kevin’s Booby Traps - theCHIVE</title><link>https://thechive.com/entertainment/movies/home-alone-facts/?utm_postid=5353130&amp;utm_editor=5353130_trevor</link></item>
-<item><title>Wednesdays Call For WTFs! - theCHIVE</title><link>https://thechive.com/funny/welcome-to-wtf-wednesday-weird-photos/?utm_postid=5352789&amp;utm_editor=5352789_hendy</link></item>
-<item><title>Who Said Romance Is Dead? - theCHIVE</title><link>https://thechive.com/funny/wtf/romance-love-sex-dating-memes-funny-thechive/?utm_postid=5353330&amp;utm_editor=5353330_ryder</link></item>
-<item><title>This Post Is 0% Interesting (Part 3) - theCHIVE</title><link>https://thechive.com/funny/this-post-is-0-interesting-part-3/?utm_postid=5352691&amp;utm_editor=5352691_hendy</link></item>
-<item><title>ODD-ly Awesome…GIFs ’n strange Pics - theCHIVE</title><link>https://thechive.com/funny/wtf/odd-ly-awesomegifs-n-strange-pics/?utm_postid=5353372&amp;utm_editor=5353372_rick</link></item>
-<item><title>Late Night NSFW Facts That’ll Blow Your… Mind Part 4 - theCHIVE</title><link>https://thechive.com/funny/wtf/late-night-nsfw-facts-thatll-blow-your-mind-part-4/?utm_postid=5352877&amp;utm_editor=5352877_hendy</link></item>
-<item><title>Little Things Can Really Infuriate You… - theCHIVE</title><link>https://thechive.com/funny/little-things-can-really-infuriate-you/?utm_postid=5352658&amp;utm_editor=5352658_hendy</link></item>
-<item><title>Sh*tty Car Mods Exist To Ruin Your Scenic Drive - theCHIVE</title><link>https://thechive.com/funny/shtty-car-mods-2/?utm_postid=5352625&amp;utm_editor=5352625_luka</link></item>
-<item><title>Remember When Food Was Fun? - theCHIVE</title><link>https://thechive.com/humanity/nostalgia/remember-when-food-was-fun/?utm_postid=5352260&amp;utm_editor=5352260_hendy</link></item>
-<item><title>Go Home Santa, You’re Drunk - theCHIVE</title><link>https://thechive.com/funny/go-home-santa-youre-drunk/?utm_postid=5352548&amp;utm_editor=5352548_spencer</link></item>
-<item><title>MONKEYS &amp; APES ARE AWESOME - theCHIVE</title><link>https://thechive.com/humanity/animals/facts-about-monkeys-apes/?utm_postid=5349862&amp;utm_editor=5349862_ty</link></item>
-<item><title>Design Isn’t For Everyone… Evidently - theCHIVE</title><link>https://thechive.com/funny/design-isnt-for-everyone-evidently/?utm_postid=5352202&amp;utm_editor=5352202_hendy</link></item>
-<item><title>Vintage McDonald’s Was A Vibe, Man - theCHIVE</title><link>https://thechive.com/lifestyle/food-and-drink/vintage-mcdonalds-was-a-vibe-man/?utm_postid=5349449&amp;utm_editor=5349449_spencer</link></item>
-<item><title>Ukraine Strikes Russian Shahed Drone Launch Base in Primorsko-Akhtarsk - KyivPost</title><link>https://www.kyivpost.com/post/93464</link></item>
-<item><title>Russia Attacks Mobile Air Defense Group in Zaporizhzhia With Auto-Homing Drone - KyivPost</title><link>https://www.kyivpost.com/post/93452</link></item>
-<item><title>Russia vs Europe: is the Confrontation Escalating? - KyivPost</title><link>https://www.kyivpost.com/post/93458</link></item>
-<item><title>OPINION: Disarm Russia - KyivPost</title><link>https://www.kyivpost.com/post/93127</link></item>
-<item><title>Europe Faces Cold War-Era Risk of Conflict With Russia – The Guardian - KyivPost</title><link>https://www.kyivpost.com/post/93450</link></item>
-<item><title>OPINION: What Would Britain Count as an Armed Attack? - KyivPost</title><link>https://www.kyivpost.com/post/93324</link></item>
-<item><title>OPINION: Ukraine’s Ghost of Christmas Past - KyivPost</title><link>https://www.kyivpost.com/post/93200</link></item>
-<item><title>OPINION: Crimea: From Strategic Fortress to Logistical Liability - KyivPost</title><link>https://www.kyivpost.com/post/93370</link></item>
-<item><title>OPINION: At Miami G20, Italian PM Reaffirms Her Support for Ukraine - KyivPost</title><link>https://www.kyivpost.com/post/93124</link></item>
-<item><title>Kremlin Cyber Unit Linked to Destructive Attacks on Western Energy Infrastructure - KyivPost</title><link>https://www.kyivpost.com/post/93453</link></item>
-<item><title>General Staff Confirms Strike on Russia’s Ilsky Oil Refinery in Krasnodar Krai - KyivPost</title><link>https://www.kyivpost.com/post/93462</link></item>
-<item><title>Major Fire Breaks Out at Safran Aerospace and Defense Plant in France - KyivPost</title><link>https://www.kyivpost.com/post/93460</link></item>
-<item><title>Canada Imposes 25% Tariff on Select Imports Containing Russian Steel or Aluminum - KyivPost</title><link>https://www.kyivpost.com/post/93446</link></item>
-<item><title>Smuggling Balloons Carrying 3,000 Cigarette Packs Strike Ryanair Plane in Lithuania - KyivPost</title><link>https://www.kyivpost.com/post/93457</link></item>
-<item><title>ANALYSIS: Drones, Sabotage and Grain – Russia’s Black Sea War at NATO’s Doorstep - KyivPost</title><link>https://www.kyivpost.com/post/93423</link></item>
-<item><title>Moscow Blocks India-Backed Food Corridor as Kremlin Flip-Flops on Black Sea Truce - KyivPost</title><link>https://www.kyivpost.com/post/93301</link></item>
-<item><title>How Russia Used Turkish Crime Proxies to Hit Starlink Sites—and Still Left a Trail to Moscow - KyivPost</title><link>https://www.kyivpost.com/post/92734</link></item>
-<item><title>Why Ukraine Needs Air-Defense Missiles—Not Just Systems—Against Ballistic Strikes - KyivPost</title><link>https://www.kyivpost.com/post/92591</link></item>
-<item><title>Putin’s Crimea Bridge Will Never Be Rebuilt - KyivPost</title><link>https://www.kyivpost.com/post/90973</link></item>
-<item><title>1,002 Ukrainian POWs Return Home: Historic 78th Prisoner Exchange &amp; Emotional Reunions - KyivPost</title><link>https://www.kyivpost.com/post/93242</link></item>
-<item><title>From Ceasefire U-Turn to ‘Dictator’ Zelensky: 8 Times Trump Repeated Kremlin Narratives - KyivPost</title><link>https://www.kyivpost.com/post/91461</link></item>
-<item><title>Ukrainian Artists Explore the Human Cost of War in Amsterdam - KyivPost</title><link>https://www.kyivpost.com/post/93252</link></item>
-<item><title>‘Enormous Potential’: How Ukraine’s National Operetta Keeps Culture Alive During War - KyivPost</title><link>https://www.kyivpost.com/post/92694</link></item>
-<item><title>Candlelight Against the Obliteration of Hope - KyivPost</title><link>https://www.kyivpost.com/post/92587</link></item>
-<item><title>“When the Sun Rises”: Larisa Pisha on Art, War and Ukraine’s Cultural Survival - KyivPost</title><link>https://www.kyivpost.com/post/92009</link></item>
-<item><title>France, UK Lead 40-Nation Push Against Russia’s Shadow Fleet - KyivPost</title><link>https://www.kyivpost.com/post/92085</link></item>
-<item><title>Portable Drone Detection in 2027: Three Solutions Compared - KyivPost</title><link>https://www.kyivpost.com/post/93240</link></item>
-<item><title>How SpeedyPaper Balances Affordability and Academic Writing Quality - KyivPost</title><link>https://www.kyivpost.com/post/92386</link></item>
-<item><title>Internet Friends - xkcd</title><link>https://xkcd.com/3338/</link></item>
-<item><title>Helicopter Tree Trimming - xkcd</title><link>https://xkcd.com/3337/</link></item>
-<item><title>Bank Exchange - xkcd</title><link>https://xkcd.com/3336/</link></item>
-<item><title>Restrictions - xkcd</title><link>https://xkcd.com/3335/</link></item>
-<item><title>Metacleaner - xkcd</title><link>https://xkcd.com/3334/</link></item>
-<item><title>Headed for decreasing population in the U.S. - FlowingData</title><link>https://flowingdata.com/2026/12/18/headed-for-decreasing-population-in-the-u-s/</link></item>
-<item><title>Epstein web of favors - FlowingData</title><link>https://flowingdata.com/2026/12/18/epstein-web-of-favors/</link></item>
-<item><title>U.S. population barely grew this past year - FlowingData</title><link>https://flowingdata.com/2026/12/18/u-s-population-barely-grew-this-past-year/</link></item>
-<item><title>Pour Decisions - BuzzFeed</title><link>https://www.buzzfeed.com/games/pour-decisions</link></item>
-<item><title>Daily Trivia - BuzzFeed</title><link>https://www.buzzfeed.com/daily-trivia</link></item>
-<item><title>Soup of the Day - BuzzFeed</title><link>https://www.buzzfeed.com/games/soup-of-the-day</link></item>
-<item><title>Tech the Halls - BuzzFeed</title><link>https://www.buzzfeed.com/badge/tech-the-halls-2026</link></item>
-<item><title>Smart Shopper Wishlist - BuzzFeed</title><link>https://www.buzzfeed.com/badge/smartshopperwishlist</link></item>
-<item><title>A Season of Deals - BuzzFeed</title><link>https://www.buzzfeed.com/badge/a-season-of-deals</link></item>
-<item><title>37 Useful Stocking Stuffers You Still Have Time To Get - BuzzFeed</title><link>https://www.buzzfeed.com/elizabethlilly/useful-stocking-stuffers-time-to-get?origin=hfshp</link></item>
-<item><title>Santa Would Find These 44 Gifts A Little Boring, But Anyone Over 30 Will Be Hyped To Receive ‘Em - BuzzFeed</title><link>https://www.buzzfeed.com/elizabethlilly/santa-would-find-these-44-gifts-a-little-boring-but-anyone?origin=hfshp</link></item>
-<item><title>Deck The Halls 🎄 - BuzzFeed</title><link>https://www.buzzfeed.com/mariah-carey-christmas?origin=hffun</link></item>
-<item><title>If You’ve Already Started Watching Christmas Movies, I Bet You’ll Ace This Winter-Themed Trivia Quiz - BuzzFeed</title><link>https://www.buzzfeed.com/sweetarcher755/-how-much-do-you-actually-know-about-christmas-and-winter?origin=hffun</link></item>
-<item><title>Let’s See If You Agree With The Majority On These VERY Controversial Christmas Questions - BuzzFeed</title><link>https://www.buzzfeed.com/laughingbunny255/see-if-you-agree-with-the-majority-on-these-very-controversi?origin=hffun</link></item>
-<item><title>Build Your Own Candle Advent Calendar, And I’ll Reveal The Perfect Winter Activity For You - BuzzFeed</title><link>https://www.buzzfeed.com/sjaynemoore/put-together-your-dream-candle-advant-calander-to-find-out-w?origin=hffun</link></item>
-<item><title>NotebookLM&amp;#39;s Video Overview System Prompt: The Full Creation Workflow - 宝玉的分享</title><link>https://baoyu.io/blog/2026-10-20/notebooklm-video-overview-system-prompt</link></item>
-<item><title>中国开始允许大学师生合规访问 Google 等网站 - Solidot</title><link>https://www.solidot.org/story?sid=86213</link></item>
-<item><title>母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走 - Solidot</title><link>https://www.solidot.org/story?sid=86212</link></item>
-<item><title>YouTube 将电视端视频队列功能设为付费会员专用 - Solidot</title><link>https://www.solidot.org/story?sid=86211</link></item>
-<item><title>一名女性在冬天会进入类冬眠状态 - Solidot</title><link>https://www.solidot.org/story?sid=86210</link></item>
-<item><title>Meta Answered Anna’s Archive’s Call for Seeders, Rightsholders Say - TorrentFreak</title><link>https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/</link></item>
-<item><title>Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release - TorrentFreak</title><link>https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/</link></item>
-<item><title>Apple says its Siri team is building the ‘next generation of agents’ - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/</link></item>
-<item><title>Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/</link></item>
-<item><title>Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/</link></item>
-<item><title>Perplexity for Mac can now import your Codex and Claude Code setup - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/</link></item>
-<item><title>Grok Build can now run Xcode on a virtual Mac - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/</link></item>
-<item><title>Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/</link></item>
-<item><title>Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/</link></item>
-<item><title>Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/</link></item>
-<item><title>Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/</link></item>
-<item><title>Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/</link></item>
-<item><title>9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/daily-december-18-2026/</link></item>
-<item><title>Apple News+ puzzles are now available in more countries - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/</link></item>
-<item><title>WhatsApp is testing a welcome redesign of its chat bar on iOS - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/</link></item>
-<item><title>Apple now owes just $2 rather than $110.7 million in patent dispute - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/</link></item>
-<item><title>Apple TV has five hit shows named TV’s best of the year - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/</link></item>
-<item><title>Channels cord-cutting app adds iPhone Duo support, much more - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/</link></item>
-<item><title>HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/</link></item>
-<item><title>Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/</link></item>
-<item><title>iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/</link></item>
-<item><title>CarPlay upgrades keep coming with these 10 AI chatbot apps - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/</link></item>
-<item><title>Grok Bot comes to CarPlay a week after launching on Apple Watch - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/</link></item>
-<item><title>Apple TV changes release schedule next week for three big finales - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/</link></item>
-<item><title>Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 2) - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-2/</link></item>
-<item><title>HomeView is a fantastic HomePod replacement, except for one thing - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/homeview-is-a-fantastic-homepod-replacement-except-for-one-thing/</link></item>
-<item><title>Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/</link></item>
-<item><title>ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/</link></item>
-<item><title>Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen - 9to5Mac</title><link>https://9to5google.com/2026/12/18/gemini-helium/</link></item>
-<item><title>watchOS 27’s new Siri AI is an upgrade, but I changed this one setting - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/watchos-27s-new-siri-ai-is-an-upgrade-but-i-changed-this-one-setting/</link></item>
-<item><title>iOS 27.3 adds new features in six iPhone apps, details here - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/</link></item>
-<item><title>Two of Apple Home’s smartest features are coming to a $130 thermostat - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/eve-thermostat-apple-home-adaptive-temperature/</link></item>
-<item><title>Apple Vision Pro takes you to the Arctic in new immersive film - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/cnn-the-vanishing-edge-apple-vision-pro/</link></item>
-<item><title>RapidWeaver for Mac lets you add features to built-in components without writing code - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/rapidweaver-elements-4-mac-ai-remixes/</link></item>
-<item><title>Dummy units reveal new iPhone 18, iPhone 18e, and iPhone Air 2 details - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/iphone-18-iphone-air-2-dummy-leaks/</link></item>
-<item><title>2026 tech gift guide for Apple users - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended/</link></item>
-<item><title>Apple Watch keeps getting better with these four new AI apps - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/</link></item>
-<item><title>These amazing MacBook deals still arrive in time for Christmas - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/</link></item>
-<item><title>Apple TV’s hit film Greyhound is getting a sequel, release date announced - 9to5Mac</title><link>https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date/</link></item>
-<item><title>OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/</link></item>
-<item><title>9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro? - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/daily-december-17-2026/</link></item>
-<item><title>Apple TV just had its biggest year yet: Here’s what you might have missed - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/</link></item>
-<item><title>WhatsApp is bringing official Harry Potter chat themes to the iPhone app - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/</link></item>
-<item><title>iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/happy-hour-621/</link></item>
-<item><title>iFixit tears down the new iPad mini, finds welcome repairability improvements - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/</link></item>
-<item><title>iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/</link></item>
-<item><title>Three Apple Watch tips that made health tracking more useful for me - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-watch-tips-daylight-sleep-heart-rate/</link></item>
-<item><title>Apple says iPhone XS Max is now obsolete - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-says-iphone-xs-max-is-now-obsolete/</link></item>
-<item><title>iOS 27.3 gives iCloud+ subscribers two new benefits - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/</link></item>
-<item><title>iOS 27.4: New features, release date, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/</link></item>
-<item><title>First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public] - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/</link></item>
-<item><title>macOS 27.4 public beta 1 now available, here’s what to expect - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/</link></item>
-<item><title>Apple releases public beta for iPadOS 27.4 and more, here’s what’s new - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/</link></item>
-<item><title>iOS 27.4 public beta 1 is out, here’s what’s new and how to install it - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/</link></item>
-<item><title>Meta opens up the voice behind Muse to other apps - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/</link></item>
-<item><title>Claude can now clean up your dictation in almost any Mac app - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/</link></item>
-<item><title>Perplexity’s Mac app gets the AI coding agent its own engineers use - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/</link></item>
-<item><title>iOS 27.3.1 could launch soon as next iPhone update - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ios-27-3-1-could-launch-soon-as-next-iphone-update/</link></item>
-<item><title>Sketch co-founders launch Elyx, a free Mac app for designing with AI - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/</link></item>
-<item><title>iOS 27.3 has hidden new privacy feature, here’s how to enable it - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ios-27-3-has-hidden-new-privacy-feature-heres-how-to-enable-it/</link></item>
-<item><title>Deals: Apple Watch Series 12 $100 off, Ceramic $110 off, M5 MacBook Air $999, AirPods, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/deals-apple-watch-series-12-macbook-air-airpods/</link></item>
-<item><title>New details on OpenAI hardware product include release timing, software, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/new-details-on-openai-hardware-product-include-release-timing-software-more/</link></item>
-<item><title>Apple Sports gives college football fans two new reasons to open the app - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/</link></item>
-<item><title>Eight CarPlay apps to check the weather ahead on your next road trip - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/weather-apps-for-carplay/</link></item>
-<item><title>iOS 27.3 adds new Apple Photos feature that’s an instant favorite - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/</link></item>
-<item><title>Security Bite Podcast: Surveillance pricing, holiday scams, and what your data is worth, with Ironwall’s Ron Zayas (Part 1) - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-1/</link></item>
-<item><title>‘Accidental hacker’ took over Govee devices, could have controlled 37M of them - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/accidental-hacker-took-over-govee-devices-could-have-controlled-37m-of-them/</link></item>
-<item><title>How to unlock dark mode in three popular iPhone apps - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/iphone-dark-mode-amazon-facebook-linkedin/</link></item>
-<item><title>Apple supplier Foxconn gets dragged into the Nvidia Chinese chip sale scandal - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/apple-supplier-foxconn-gets-dragged-into-the-nvidia-chinese-chip-sale-scandal/</link></item>
-<item><title>Vision Pro may be dead, but I believe the tech still has a future - 9to5Mac</title><link>https://9to5mac.com/2026/12/17/vision-pro-may-be-dead-but-i-believe-the-tech-still-has-a-future/</link></item>
-<item><title>Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/</link></item>
-<item><title>9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/daily-december-16-2026/</link></item>
-<item><title>iPadOS 27.3 gives you a new reason to open the Camera app - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/</link></item>
-<item><title>This Apple Podcasts feature is useful even if you use another podcast app - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/</link></item>
-<item><title>iOS 27.3 has three new features I’ve used almost every day - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/</link></item>
-<item><title>Epic says court-ordered sampling revealed Apple withheld key financial documents - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/</link></item>
-<item><title>Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/</link></item>
-<item><title>X Money expands to free accounts in the US with Apple Pay support - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/</link></item>
-<item><title>Brazil signs new digital services tax into law, targeting App Store revenue - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/</link></item>
-<item><title>Best Apple deals still shipping in time for Christmas (Up to 40% off) - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/</link></item>
-<item><title>Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/</link></item>
-<item><title>iPhone Duo after the honeymoon: Why I can’t go back [Video] - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/</link></item>
-<item><title>Apple Vision Pro now nearly impossible to buy without long wait - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/vision-pro-sales-scale-back-report-apple-stores/</link></item>
-<item><title>Halide 3.5 makes it faster to take iPhone photos and easier to pick the best one - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/halide-3-5-iphone-camera-star-ratings/</link></item>
-<item><title>Claude has a new way to give you fewer logins to remember - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/sign-in-with-claude-apps-websites-plugins/</link></item>
-<item><title>Deals: AirPods all-time lows, MacBook Neo $629, AirTag 2 $19 each, Midnight MacBook Air $400 off, more - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/deals-airpods-all-time-lows-macbook-neo-airtag-2/</link></item>
-<item><title>iOS 27.3 upgrades Apple’s Calendar app, here’s what’s new - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/ios-27-3-upgrades-apples-calendar-app-heres-whats-new/</link></item>
-<item><title>iOS 27.3 makes Apple One Premier better than ever - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/</link></item>
-<item><title>This clever rotating power brick is a great travel option for Apple devices - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/</link></item>
-<item><title>tvOS 27.4 reveals that beta for Apple HomeView is coming soon - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/</link></item>
-<item><title>Amazon’s iPhone app adds dark mode, here’s how to enable it - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/</link></item>
-<item><title>Seven ‘Apple Home Collection’ products now available, including smart lock - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/</link></item>
-<item><title>Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/</link></item>
-<item><title>US teens will soon be limited to two hours a day on Instagram - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/</link></item>
-<item><title>AI model used MacBook webcam to work out iPhone passcodes from thumb movements - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/</link></item>
-<item><title>Giving the gift of Apple? Here’s the last day for Dec 24 delivery - 9to5Mac</title><link>https://9to5mac.com/2026/12/16/giving-the-gift-of-apple-heres-the-last-day-for-dec-24-delivery/</link></item>
-<item><title>The Weather Channel’s new iPhone app can tell you why your flight might be delayed - 9to5Mac</title><link>https://9to5mac.com/2026/12/15/flights-by-the-weather-channel-iphone-ipad/</link></item>
-<item><title>This clever workaround lets ChatGPT’s Skydive interact with your iPhone - 9to5Mac</title><link>https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/</link></item>
-<item><title>9to5Mac Daily: December 15, 2026 – iOS 27.3 now available, here’s what’s new - 9to5Mac</title><link>https://9to5mac.com/2026/12/15/daily-december-15-2026/</link></item>
-<item><title>Magic Keyboard, Mouse, and Trackpad get new firmware updates - 9to5Mac</title><link>https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/</link></item>
-<item><title>By Audrey Noble - POPSUGAR</title><link>https://www.popsugar.com/author/anoble1144</link></item>
-<item><title>By Shelton Boyd-Griffith - POPSUGAR</title><link>https://www.popsugar.com/author/shelton-boydgriffith</link></item>
-<item><title>The Light Air of America - Law &amp; Liberty</title><link>https://lawliberty.org/the-light-air-of-america/</link></item>
-<item><title>Waking Up to Washington Irving - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/waking-up-to-washington-irving/</link></item>
-<item><title>The Short Queue: Tocqueville and the Left - Law &amp; Liberty</title><link>https://lawliberty.org/the-short-queue/the-short-queue-tocqueville-and-the-left/</link></item>
-<item><title>Engine Yearbook - Aviation Week Network</title><link>https://sub.aviationweek.com/offer/engine-yearbook</link></item>
-<item><title>Podcast: Flubs &amp; Forecasts 2026-27 Edition - Aviation Week Network</title><link>https://aviationweek.com/podcasts/check-6/podcast-flubs-forecasts-2026-27-edition</link></item>
-<item><title>Challenge Issued: Can AI Enable The One-Person Aircraft Company? - Aviation Week Network</title><link>https://aviationweek.com/aerospace/emerging-technologies/challenge-issued-can-ai-enable-one-person-aircraft-company</link></item>
-<item><title>Debrief: Fast Five Q&amp;A With U.S. Air Force Secretary Troy Meink - Aviation Week Network</title><link>https://aviationweek.com/defense/missile-defense-weapons/debrief-fast-five-qa-us-air-force-secretary-troy-meink</link></item>
-<item><title>CarMax buys 85% more vehicles from dealers, and CEO credits Edmunds - Automotive News</title><link>https://www.autonews.com/retail/used-cars/an-carmax-dealership-vehicle-purchases-rise-1218/</link></item>
-<item><title>Dealership buy-sell updates: Import brands, led by VW, among most-traded franchises in recent deals - Automotive News</title><link>https://www.autonews.com/retail/mergers-acquisitions/an-dealership-buy-sell-database-updates-1218-2/</link></item>
-<item><title>Audi, with Georgia plant approved, to build rugged SUV with Scout in S.C. - Automotive News</title><link>https://www.autonews.com/volkswagen/audi/an-scout-audi-vehicle-1217/</link></item>
-<item><title>Retail on the Record - Automotive News</title><link>https://www.autonews.com/retail/retail-on-the-record</link></item>
-<item><title>‘Retail on the Record’ recap: Mac Haik Auto CEO Josh Potts talks affordability, culture and delegating - Automotive News</title><link>https://www.autonews.com/retail/retail-on-the-record/an-rotr-recap-josh-potts-1218/</link></item>
-<item><title>First Shift: Randy Parker to lead Hyundai global sales - Automotive News</title><link>https://www.autonews.com/video/first-shift-randy-parker-to-lead-hyundai-global-sales/</link></item>
-<item><title>First Shift: VW board backs Audi’s Georgia plant - Automotive News</title><link>https://www.autonews.com/video/first-shift-vw-board-backs-audis-georgia-plant/</link></item>
-<item><title>Year in review: Hybrids, China threat in 2026 - Automotive News</title><link>https://www.autonews.com/podcasts/daily-drive/an-daily-drive-hyundai-parker-mengiste-hybrids-china-1217/</link></item>
-<item><title>Close the gap: Finance managers miss a sellable F&amp;I product in 45% of deals - Automotive News</title><link>https://www.autonews.com/retail/finance-insurance/an-autotrainer-missed-dealership-product-sales-1217/</link></item>
-<item><title>Star Nissan sues automaker to block planned market area change - Automotive News</title><link>https://www.autonews.com/retail/an-star-nissan-sues-automaker-market-area-1215/</link></item>
-<item><title>‘Retail on the Record’: Mac Haik Automotive CEO Josh Potts talks about building a culture, retaining staff, leadership - Automotive News</title><link>https://www.autonews.com/retail/retail-on-the-record/an-rotr-josh-potts-1215/</link></item>
-<item><title>As FTC vows more dealer actions, used-car association warns agency could resume payment demands - Automotive News</title><link>https://www.autonews.com/retail/used-cars/an-niada-mufarrige-ftc-dealership-actions-1214/</link></item>
-<item><title>Infiniti revives performance focus with Q50S stick-shift option, limited Skyline Edition in 2027 - Automotive News</title><link>https://www.autonews.com/nissan/infiniti/an-infiniti-returns-to-sedans-with-sporty-manual-qx50s-1214/</link></item>
-<item><title>GM promotes CEO candidate Sterling Anderson to president as Mark Reuss becomes vice chair - Automotive News</title><link>https://www.autonews.com/general-motors/an-general-motors-sterling-anderson-mark-reuss-1215/</link></item>
-<item><title>US Farathane plots $87M expansion as tariffs, supplier distress spur growth - Automotive News</title><link>https://www.autonews.com/manufacturing/an-us-farathane-invests-in-new-plants-1214/</link></item>
-<item><title>Stellantis cutting Q1 production across North America to reduce inventory - Automotive News</title><link>https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/</link></item>
-<item><title>Nissan bets retro Skyline redesign can fuel its turnaround with heritage play - Automotive News</title><link>https://www.autonews.com/nissan/an-nissan-skyline-retro-revival-infiniti-1214/</link></item>
-<item><title>China’s government and state media blast U.S. bill to ban Chinese vehicles - Automotive News</title><link>https://www.autonews.com/asia/an-beijing-blasts-us-ban-on-china-vehicles-1209/</link></item>
-<item><title>Porsche N.A. boss: Expect the unexpected for upcoming 911 derivatives - Automotive News</title><link>https://www.autonews.com/volkswagen/porsche/an-porsche-911-future-variants-1214/</link></item>
-<item><title>2027 GMC Sierra 1500 reviews: ‘A rhino in tennis shoes’ with an unmistakable rumble - Automotive News</title><link>https://www.autonews.com/car-concepts/an-2027-gmc-sierra-reviews-1215/</link></item>
-<item><title>Legendary Mercedes, BMW designer Paul Bracq dies - Automotive News</title><link>https://www.autonews.com/mercedes-benz/an-paul-bracq-obituary-1215/</link></item>
-<item><title>BMW design chief Adrian van Hooydonk to retire in April; Maximilian Missoni named successor - Automotive News</title><link>https://www.autonews.com/bmw/ane-bmw-design-boss-van-hooydonk-retires-1215/</link></item>
-<item><title>What OEM strategy shifts mean for dealer investment choices - Automotive News</title><link>https://www.autonews.com/sponsored/publishing-partners/an-dcg-20261116-impact-oem-strategies-report-5/</link></item>
-<item><title>Toyota adds range-extender Highlander 9X to China lineup, signaling a shift from hybrids - Automotive News</title><link>https://www.autonews.com/toyota/an-toyota-extended-range-electric-highlander-9x-1208/</link></item>
-<item><title>Jeep plans China comeback with plug-in hybrids, EVs, 220 dealerships, new Dongfeng partnership - Automotive News</title><link>https://www.autonews.com/stellantis/jeep/an-jeep-china-comeback-dongfeng-ev-1202/</link></item>
-<item><title>VinFast confirms deal to buy Nissan, Mercedes-Benz plant in Mexico for $370 million - Automotive News</title><link>https://www.autonews.com/nissan/an-nissan-mercedes-mexico-compas-vinfast-1130/</link></item>
-<item><title>BYD launches first production car with foldaway steering wheel - Automotive News</title><link>https://www.autonews.com/byd/an-byd-first-foldaway-steering-wheel-china-1125/</link></item>
-<item><title>BlackBerry’s auto momentum grows as Chinese automakers embrace QNX - Automotive News</title><link>https://www.autonews.com/manufacturing/suppliers/anc-blackberry-qnx-growth-china-1218/</link></item>
-<item><title>ZF launches AI-assisted chassis software on Chery JLR Freelander 8 - Automotive News</title><link>https://www.autonews.com/technology/ane-zf-road-sense-jlr-freelander8-1217/</link></item>
-<item><title>Linamar buys stake in, strikes manufacturing deal with smart textiles company Myant - Automotive News</title><link>https://www.autonews.com/manufacturing/suppliers/anc-linamar-myant-stake-manufacturing-1216/</link></item>
-<item><title>Used cars carry driver data. Who must delete it? - Automotive News</title><link>https://www.autonews.com/technology/mobility/an-manheim-data-wipe-privacy-1216/</link></item>
-<item><title>Software maturity is paying off for automakers, but not through subscriptions - Automotive News</title><link>https://www.autonews.com/technology/ane-sdv-tech-maturity-profits-revenues-1215/</link></item>
-<item><title>North America car and truck production by model, Nov. &amp; YTD 2026 - Automotive News</title><link>https://www.autonews.com/data-center/manufacturing-data/production-model/an-north-america-production-model-november-2026/</link></item>
-<item><title>Mercedes, Volvo win safeguards as U.S. Congress approves Chinese vehicle ban - Automotive News</title><link>https://www.autonews.com/manufacturing/automakers/ane-mercedes-volvo-react-us-china-car-ban-bill-1218/</link></item>
-<item><title>Foxconn signs Polish EV factory deal for 400,000 vehicles - Automotive News</title><link>https://www.autonews.com/manufacturing/ane-poland-jv-foxconn-ev-production-1217/</link></item>
-<item><title>5 stories shaping Canadian auto this week: Brampton fallout, Chinese debuts planned, more - Automotive News</title><link>https://www.autonews.com/canada/anc-canadian-auto-news-week-dec-14-2026/</link></item>
-<item><title>ICE market share hits new low in Canada as hybrids, EVs gain ground - Automotive News</title><link>https://www.autonews.com/ev/anc-ev-hybrids-gains-canada-powertrain-share-1217/</link></item>
-<item><title>Portia Munson’s Diaphanous Bridal Chamber Drips with Lace and Tulle - Colossal</title><link>https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/</link></item>
-<item><title>‘Art of the New York Subway’ Brims with Hundreds of Underground Installations - Colossal</title><link>https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/</link></item>
-<item><title>Guadalupe Maravilla Transforms a New York Hall into a Glowing Sanctuary for Healing - Colossal</title><link>https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/</link></item>
-<item><title>Sunlit Reads and Relaxing Beverages Glow in Leah Gardner’s Luminous Paintings - Colossal</title><link>https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/</link></item>
-<item><title>In Nine U.K. Cities, Nan Goldin’s Intimate Photos Loom Over the Streets - Colossal</title><link>https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/</link></item>
-<item><title>Birds Take Flight Over Unifying Rivers in the First Major Euro Banknote Redesign - Colossal</title><link>https://www.thisiscolossal.com/2026/12/euro-redesign-birds-rivers-nature-atelier-goppel-toperngpong/</link></item>
-<item><title>Take the Colossal Reader Survey and Enter to Win a $100 Colossal Shop Gift Card - Colossal</title><link>https://www.thisiscolossal.com/2026/12/take-the-colossal-reader-survey-and-enter-to-win/</link></item>
-<item><title>A Nearly Perfect Rectangular Iceberg Spotted in the Antarctic - Colossal</title><link>https://www.thisiscolossal.com/2018/10/a-nearly-perfect-rectangular-iceberg-spotted-in-the-antarctic/</link></item>
-<item><title>A Rare Flipped Iceberg in Antarctica Photographed by Alex Cornell - Colossal</title><link>https://www.thisiscolossal.com/2015/01/a-rare-flipped-iceberg-in-antarctica-photographed-by-alex-cornell/</link></item>
-<item><title>A Striking Photo Series Documents the Melting Glaciers Along 4,000 Kilometers of Greenland’s Coast - Colossal</title><link>https://www.thisiscolossal.com/2021/10/olaf-otto-becker-broken-line/</link></item>
-<item><title>Zim&amp;Zou Illuminate a Snowy Christmas Village Made Entirely of Paper - Colossal</title><link>https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/</link></item>
-<item><title>Glowing Boulders Merge with Modern Tech in ENESS’ Otherworldly Installations - Colossal</title><link>https://www.thisiscolossal.com/2026/12/eness-immersive-inflatable-public-installations-technology/</link></item>
-<item><title>In an Era of Digital Abundance and AI, ‘Analog’ Follows the Photographers Returning to Film - Colossal</title><link>https://www.thisiscolossal.com/2026/12/henry-thong-film-photography-documentary/</link></item>
-<item><title>Andrea Carlson Challenges Historical Narratives and Landscapes in ‘A Constant Sky’ - Colossal</title><link>https://www.thisiscolossal.com/2026/12/andrea-carlson-a-constant-sky-paintings/</link></item>
-<item><title>Visit the Planet’s Most Striking Terrain with the Landscape Photographer of the Year - Colossal</title><link>https://www.thisiscolossal.com/2026/12/international-landscape-photographer-of-the-year-2026-contest/</link></item>
-<item><title>Christina Keith’s ‘Ancestral Inheritance’ Superimposes Vivid Portraits Atop Astral Maps - Colossal</title><link>https://www.thisiscolossal.com/2026/12/christina-keith-ancestral-inheritance-paintings/</link></item>
-<item><title>Chris Wolston’s Cheeky Wicker Chairs Have a Flair for Drama - Colossal</title><link>https://www.thisiscolossal.com/2026/12/chris-wolston-wicker-chairs/</link></item>
-<item><title>200 Artists Raise Funds for Food and Housing Security in ‘Ornamental’ - Colossal</title><link>https://www.thisiscolossal.com/2026/12/ornamental-ornament-exhibition-fundraiser/</link></item>
-<item><title>Niche and Notable: Colossal’s Must-Read Books of 2026 - Colossal</title><link>https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/</link></item>
-<item><title>Sangmin Oh’s Monumental Textile Installation Highlights Hidden Labor in Luxembourg - Colossal</title><link>https://www.thisiscolossal.com/2026/12/sangmin-oh-the-river-remembers-the-hands/</link></item>
-<item><title>Breakup Week - Mashable</title><link>https://mashable.com/series/breakup-week</link></item>
-<item><title>NYT Connections hints today: Clues, answers for December 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-19-2026</link></item>
-<item><title>Whistleblower blasts FAA&amp;#39;s AI rollout: &amp;#39;People could die&amp;#39; - Mashable</title><link>https://mashable.com/travel/faa-ai-whistleblower-complaint</link></item>
-<item><title>&amp;#39;Avengers: Doomsday&amp;#39;: Every MCU hero we spotted in Doctor Doom&amp;#39;s prison - Mashable</title><link>https://mashable.com/entertainment/avengers-doomsday-doctor-doom-prison-spider-man-doctor-strange-captain</link></item>
-<item><title>Coca-Cola is giving away limited-edition holiday ornaments for free: How to enter - Mashable</title><link>https://mashable.com/life/coca-cola-free-holiday-ornament-instant-win-how-to-enter</link></item>
-<item><title>Two Sony patents potentially hint at how the next PlayStation could handle lighting - Mashable</title><link>https://mashable.com/tech/sony-playstation-patent-ai-ray-tracing</link></item>
-<item><title>Google AI lead resigns, calls for development slowdown to stop &amp;#39;AI Chernobyl&amp;#39; - Mashable</title><link>https://mashable.com/tech/google-ai-researcher-resigns-chernobyl</link></item>
-<item><title>The Daisy One headphones are the best looking headphones I&amp;#39;ve ever tried. I wish their sound quality matched. - Mashable</title><link>https://mashable.com/tech/daisy-one-headphones-review</link></item>
-<item><title>Kodak Charmera review: This retro keychain camera is affordable, cute, and oh-so-giftable - Mashable</title><link>https://mashable.com/tech/kodak-charmera-review</link></item>
-<item><title>Timothée Chalamet and Zendaya reveal how they channeled their inner Robert Pattinson for &amp;#39;Dune: Part Three&amp;#39; - Mashable</title><link>https://mashable.com/entertainment/dune-part-three-zendaya-timothee-chalamet-interview</link></item>
-<item><title>How to watch Boise State vs. Texas online for free - Mashable</title><link>https://mashable.com/entertainment/boise-state-texas-college-football-playoffs-2026-live-stream-for-free</link></item>
-<item><title>How to watch Iowa vs. Tennessee online for free - Mashable</title><link>https://mashable.com/entertainment/iowa-tennessee-college-football-playoffs-2026-live-stream-for-free</link></item>
-<item><title>There&amp;#39;s no better present than free Christmas movies. Here&amp;#39;s where to find them. - Mashable</title><link>https://mashable.com/entertainment/free-christmas-movies-streaming</link></item>
-<item><title>MrBeast&amp;#39;s company wants to launch a dozen more YouTube channels - Mashable</title><link>https://mashable.com/life/mrbeast-watchtime-studios-tastebuds-youtube</link></item>
-<item><title>Uncle Roger met Jamie Oliver and the universe is in balance - Mashable</title><link>https://mashable.com/life/uncle-roger-jamie-oliver-meet</link></item>
-<item><title>Jessica McCabe makes &amp;#39;How to ADHD&amp;#39; with the help of these digital organization tools - Mashable</title><link>https://mashable.com/life/jessica-mccabe-how-to-adhd-creator-tools-essentials</link></item>
-<item><title>87 best stocking stuffers of 2026: Small gift ideas for everyone you know - Mashable</title><link>https://mashable.com/life/87-best-stocking-stuffers-2026</link></item>
-<item><title>Our 67 favorite tech gifts of 2026 to buy while you still can - Mashable</title><link>https://mashable.com/tech/67-best-tech-gifts-2026</link></item>
-<item><title>Best gifts for mom 2026: 60+ super thoughtful gift ideas that are as special as she is - Mashable</title><link>https://mashable.com/life/best-gift-ideas-for-mom</link></item>
-<item><title>NYT Connections hints today: Meanings for each word for Dec. 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/nyt-connections-hints-meanings-december-19-2026</link></item>
-<item><title>Wordle today: Answer, hints for December 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/wordle-today-answer-december-19-2026</link></item>
-<item><title>NYT Strands hints, answers for December 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/strands-nyt-hint-december-19-2026</link></item>
-<item><title>Can we please retire the word &amp;#39;kidult&amp;#39;? - Mashable</title><link>https://mashable.com/life/kidult-trend-adults-play-toys</link></item>
-<item><title>Woman accused of shooting at Rihanna&amp;#39;s home consulted ChatGPT for tips - Mashable</title><link>https://mashable.com/life/rihanna-shooter-consulted-chatgpt-to-plan-attack</link></item>
-<item><title>Netflix&amp;#39;s &amp;#39;The Sticks&amp;#39; revives debate over turning real-life tragedy into TV - Mashable</title><link>https://mashable.com/life/netflix-the-sticks-humboldt-broncos-backlash</link></item>
-<item><title>What is FOBO? AI job anxiety is hitting hard. - Mashable</title><link>https://mashable.com/life/what-is-fobo-ai-job-anxiety</link></item>
-<item><title>Jimmy Kimmel has a damning response to Trump vetoing Epstein files bill - Mashable</title><link>https://mashable.com/entertainment/jimmy-kimmel-trump-epstein-files-bill-veto</link></item>
-<item><title>Seth Meyers rips into Trump&amp;#39;s Epstein files bill veto - Mashable</title><link>https://mashable.com/entertainment/seth-meyers-trump-veto-epstein-files-bill</link></item>
-<item><title>Timothée Chalamet storms off stage during &amp;#39;SNL&amp;#39; promo - Mashable</title><link>https://mashable.com/entertainment/timothee-chalamet-snl-promo</link></item>
-<item><title>&amp;#39;The Third Parent&amp;#39; trailer teases a nightmarish home invasion - Mashable</title><link>https://mashable.com/entertainment/the-third-parent-trailer</link></item>
-<item><title>Lowe’s is giving away free Mini Cooler Cups this weekend: How to claim yours - Mashable</title><link>https://mashable.com/life/lowes-free-mini-cooler-cup-how-to-claim</link></item>
-<item><title>The best last-minute home improvement deals in Amazon&amp;#39;s Super Saturday sale: Cordless tools, power stations, and more - Mashable</title><link>https://mashable.com/life/best-last-minute-amazon-super-saturday-home-improvement-deals-2026</link></item>
-<item><title>Prime members can get a free KFC 3-piece Tenders Combo with this Uber Eats deal: How to claim - Mashable</title><link>https://mashable.com/life/amazon-prime-uber-eats-free-kfc-tenders-combo-how-to-claim</link></item>
-<item><title>AI companion company to host event to &amp;#39;lose your virginity to AI&amp;#39; - Mashable</title><link>https://mashable.com/life/joi-ai-event-to-lose-virginity-to-ai</link></item>
-<item><title>I tried the 2026 Kindle Paperwhite and think you should skip it. Here&amp;#39;s why. - Mashable</title><link>https://mashable.com/tech/kindle-paperwhite-2026-review</link></item>
-<item><title>Amazon finally made a tablet to compete with iPads: Amazon Alexa Tablet 12 Pro honest review - Mashable</title><link>https://mashable.com/tech/amazon-alexa-tablet-12-pro-review</link></item>
-<item><title>I tried BLK, the dating app for Black singles. I’d rather use Hinge. - Mashable</title><link>https://mashable.com/life/blk-dating-app-review</link></item>
-<item><title>Xreal Aura review: A glimpse into the future, but strictly for early adopters - Mashable</title><link>https://mashable.com/tech/xreal-aura-android-xr-glasses-review</link></item>
-<item><title>The 40 best gadgets of 2026: TVs, smart glasses, laptops, AI wearables, and one duck robot - Mashable</title><link>https://mashable.com/tech/best-gadgets-2026</link></item>
-<item><title>The 30 best last-minute gifts that will arrive in time for Christmas - Mashable</title><link>https://mashable.com/tech/last-minute-gifts-that-arrive-before-christmas</link></item>
-<item><title>3 critical solutions for stopping Child Sexual Abuse Material - Mashable</title><link>https://mashable.com/tech/csam-solutions-for-reducing-preventing</link></item>
-<item><title>Fired unionized Apple workers launch tech repair co-op - Mashable</title><link>https://mashable.com/tech/former-apple-workers-start-first-worker-owned-repair-co-op</link></item>
-<item><title>Google will turn off AI Search features for schools, child accounts - Mashable</title><link>https://mashable.com/tech/google-turn-off-ai-features-in-search</link></item>
-<item><title>Meta unveils &amp;#39;new industry standard for teens&amp;#39; - Mashable</title><link>https://mashable.com/tech/meta-new-safety-standards-for-teen-users</link></item>
-<item><title>Webb may have caught the universe&amp;#39;s first stars, and they&amp;#39;re monsters - Mashable</title><link>https://mashable.com/science/nasa-james-webb-space-telescope-first-stars</link></item>
-<item><title>All life runs on this molecule. NASA&amp;#39;s asteroid sample holds its pieces. - Mashable</title><link>https://mashable.com/science/osiris-rex-bennu-asteroid-reveals-atp-phosphorus-chemistry</link></item>
-<item><title>Exoplanets: The exotic new worlds scientists showed us in 2026 - Mashable</title><link>https://mashable.com/science/planets-exoplanets-discovered-2026</link></item>
-<item><title>Two private ISS missions still need a ride to space - Mashable</title><link>https://mashable.com/science/private-astronaut-missions-iss-spacex-crew-dragon</link></item>
-<item><title>The best gift card deals in Amazon&amp;#39;s Super Saturday sale: Uber, Starbucks, Sephora, and more - Mashable</title><link>https://mashable.com/life/best-last-minute-christmas-amazon-super-saturday-gift-card-deals-2026</link></item>
-<item><title>Buy Magic: The Gathering&amp;#39;s The Hobbit Scene Box at its lowest price ever in Amazon&amp;#39;s holiday sale — save $5 in time for Christmas - Mashable</title><link>https://mashable.com/life/dec-19-best-amazon-super-saturday-magic-the-gathering-the-hobbit-scene</link></item>
-<item><title>The best last-minute deals on digital subscriptions, streaming, and gift cards in Amazon&amp;#39;s Super Saturday sale - Mashable</title><link>https://mashable.com/tech/best-last-minute-christmas-amazon-super-saturday-digital-gifts-deals-2026</link></item>
-<item><title>The 100+ best Christmas gifts of 2026: Gift ideas for everyone on your list - Mashable</title><link>https://mashable.com/tech/101-best-christmas-gifts-2026</link></item>
-<item><title>What&amp;#39;s new to streaming this week? (Dec. 18, 2026) - Mashable</title><link>https://mashable.com/entertainment/new-to-streaming-december-18</link></item>
-<item><title>What&amp;#39;s new to streaming this week? (Dec. 4, 2026) - Mashable</title><link>https://mashable.com/entertainment/new-to-streaming-dec-4</link></item>
-<item><title>Everything to know about CES 2027 - Mashable</title><link>https://mashable.com/tech/ces-2027-everything-to-know-before-the-show</link></item>
-<item><title>A procrastinator&amp;#39;s guide to holiday shipping deadlines: Amazon, UPS, FedEx, Walmart, etc. - Mashable</title><link>https://mashable.com/tech/holiday-shipping-deadlines-fedex-usps-ups-amazon-etc</link></item>
-<item><title>Chani wouldn&amp;#39;t do this - Mashable</title><link>https://mashable.com/entertainment/dune-part-three-chani</link></item>
-<item><title>&amp;#39;Krillion&amp;#39; answers today: &amp;#39;One in a Krillion&amp;#39; questions, answers for Dec. 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-19-2026</link></item>
-<item><title>How to watch Texas Tech vs. Miami FL online for free - Mashable</title><link>https://mashable.com/entertainment/texas-tech-miami-fl-college-football-playoffs-2026-live-stream-for-free</link></item>
-<item><title>Hurdle hints and answers for December 19, 2026 - Mashable</title><link>https://mashable.com/entertainment/hurdle-hints-answers-december-19-2026</link></item>
-<item><title>Is Grok down? Users report outage with X AI bot - Mashable</title><link>https://mashable.com/tech/is-grok-down-december-2026</link></item>
-<item><title>Bad news for Android users: Snapdragon mobile chips could get even more expensive in 2027 - Mashable</title><link>https://mashable.com/tech/android-qualcomm-snapdragon-chips-more-expensive-2027</link></item>
-<item><title>Nvidia&amp;#39;s quarterly report arrived late, and it came with big warnings for investors - Mashable</title><link>https://mashable.com/tech/nvidia-q3-2026-quaterly-report-warnings-for-investors</link></item>
-<item><title>What is Amazon&amp;#39;s new return policy? How it works and holiday deadlines - Mashable</title><link>https://mashable.com/life/amazon-2026-2027-return-policy-explained</link></item>
-<item><title>What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. - Quanta Magazine</title><link>https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/</link></item>
-<item><title>50TB of archival footage and other data - Slashdot</title><link>https://hardware.slashdot.org/story/26/08/14/1747213/pbs-station-fears-losing-50tb-of-data-after-being-ghosted-by-cloud-provider</link></item>
-<item><title>had an affair - Slashdot</title><link>https://yro.slashdot.org/story/26/12/16/0049247/jensen-huang-admitted-sex-with-more-foreign-women-prompting-concerns</link></item>
-<item><title>linked to Chinese intelligence - Slashdot</title><link>https://yro.slashdot.org/story/26/12/18/1759235/lutnick-rejects-blame-for-nvidia-chip-smuggling-to-china-in-fiery-hearing</link></item>
-<item><title>continuously listen - Slashdot</title><link>https://yro.slashdot.org/story/26/12/03/2254258/with-the-new-apple-watch-everyone-will-record-what-everyone-says-all-of-the-time</link></item>
-<item><title>US Population Grows At Lowest Rate In History, Census Numbers Show - Slashdot</title><link>https://news.slashdot.org/story/26/12/17/1740259/us-population-grows-at-lowest-rate-in-history-census-numbers-show?sbsrc=md</link></item>
-<item><title>New York City Passes Bill To Limit Amazon&amp;#39;s Outsourcing of Deliveries - Slashdot</title><link>https://yro.slashdot.org/story/26/12/17/2345216/new-york-city-passes-bill-to-limit-amazons-outsourcing-of-deliveries?sbsrc=md</link></item>
-<item><title>&amp;#39;Avengers: Doomsday&amp;#39; Gets Lowest Rotten Tomatoes Score In MCU History - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/18/1651236/avengers-doomsday-gets-lowest-rotten-tomatoes-score-in-mcu-history?sbsrc=md</link></item>
-<item><title>#246 – Jake Goldman on Navigating WordPress Market Share Shifts, and the Future of Content Management - WP Tavern</title><link>https://wptavern.com/podcast/246-jake-goldman-on-navigating-wordpress-market-share-shifts-and-the-future-of-content-management/</link></item>
-<item><title>#245 – Ross Morsali on How WordPress Might Adapt to Automated Browsing - WP Tavern</title><link>https://wptavern.com/podcast/245-ross-morsali-on-how-wordpress-might-adapt-to-automated-browsing/</link></item>
-<item><title>#244 – Jason Adams on How WordPress Can Stay Relevant During the Rise of Agents - WP Tavern</title><link>https://wptavern.com/podcast/244-jason-adams-on-how-wordpress-can-stay-relevant-during-the-rise-of-agents/</link></item>
-<item><title>#243 – Rudy Faile on How WordPress Is Fighting Exploding AI-Driven Vulnerabilities - WP Tavern</title><link>https://wptavern.com/podcast/243-rudy-faile-on-how-wordpress-is-fighting-exploding-ai-driven-vulnerabilities/</link></item>
-<item><title>As OpenAI’s Revenue Flatlines, Sam Altman Is Attacking a Random Person on Twitter - Futurism</title><link>https://futurism.com/artificial-intelligence/sam-altman-attacking-random-person-twitter</link></item>
-<item><title>GM Files Patent for Tech That Watches for Signs of Carjacking, Locks the Thief Inside the Car and Automatically Drives Straight to the Nearest Police Station - Futurism</title><link>https://futurism.com/advanced-transport/gm-patent-carjacking</link></item>
-<item><title>The Planets Drifting Between Star Systems May Be Vast “Motherships” Spreading Life Throughout the Universe, US Naval Scientist Proposes in New Paper - Futurism</title><link>https://futurism.com/space/planets-drifting-star-systems-solivagant-motherships</link></item>
-<item><title>Gaming Industry Disturbed by Vibe Coders Cloning Its Biggest Titles - Futurism</title><link>https://futurism.com/artificial-intelligence/gaming-industry-vibe-coders-cloning</link></item>
-<item><title>Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More - Futurism</title><link>https://futurism.com/artificial-intelligence/amazons-always-listening-smart-watch-detailed-profiles</link></item>
-<item><title>Ubiquitous Surveillance Plus Powerful AI Is Rapidly Creating a Total Surveillance Panopticon - Futurism</title><link>https://futurism.com/future-society/surveillance-powerful-ai-panopticon-ice-chatgpt</link></item>
-<item><title>A Man Has Been Starving Himself Outside Anthropic’s Headquarters for Almost a Month - Futurism</title><link>https://futurism.com/artificial-intelligence/activist-starving-himself-anthropic-headquarters-ai-protest</link></item>
-<item><title>Completely Innocent Man Afraid He’ll Be Killed in Jail After Being Arrested for Luring a Child Based on False AI Recognition - Futurism</title><link>https://futurism.com/artificial-intelligence/innocent-man-jail-arrested-ai-facial-recognition</link></item>
-<item><title>Here Are the Ways the Much-Feared AI Crisis Could Actually Happen - Futurism</title><link>https://futurism.com/artificial-intelligence/ways-ai-crisis-could-happen</link></item>
-<item><title>Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit - Futurism</title><link>https://futurism.com/artificial-intelligence/grok-gambling-addiction-suicide-lawsuit</link></item>
-<item><title>AI Startup Unleashes Driverless Big Rigs Onto Texas Highways - Futurism</title><link>https://futurism.com/future-society/startup-texas-highways-driverless-shipping-trucks</link></item>
-<item><title>Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies - Futurism</title><link>https://futurism.com/future-society/banks-defcon-1-crisis-ai-cyberattacks</link></item>
-<item><title>Years After Hillary Clinton’s Bruising Defeat to Donald Trump, She’s Now Posting Hideous AI Slop Just Like Him - Futurism</title><link>https://futurism.com/future-society/hillary-clinton-trump-ai-slop</link></item>
-<item><title>It Turns Google’s Attempt to Force AI on Children Was Even Worse Than It Sounded - Futurism</title><link>https://futurism.com/artificial-intelligence/google-attempt-force-ai-children</link></item>
-<item><title>Anthropic Has Deployed a Huge Number of AI Agents Internally and They’re Creating Hopeless Corporate Gridlock - Futurism</title><link>https://futurism.com/future-society/anthropic-deploys-ai-agents-hopeless-gridlock-workslop</link></item>
-<item><title>Teens Who Use “Educational Chatbots” Are Performing Far Worse Than Their Peers, Paper Finds - Futurism</title><link>https://futurism.com/artificial-intelligence/teens-educational-chatbots-performance</link></item>
-<item><title>The Knives Are Out for Dario Amodei - Futurism</title><link>https://futurism.com/artificial-intelligence/knives-out-dario-amodei</link></item>
-<item><title>Court Decrees That Bankrupt Character.AI Cannot Sell Users’ Deeply Intimate Conversations to Chinese Company, Must Sell to American Company Instead - Futurism</title><link>https://futurism.com/artificial-intelligence/court-bankrupt-characterai-chinese-american</link></item>
-<item><title>City Announces New Plan to Treat Drug Addiction With Cocaine Vapes - Futurism</title><link>https://futurism.com/health-medicine/geneva-switzerland-cocaine-vape-drug-treatment-harm-reduction</link></item>
-<item><title>Tesla Scrambling After a Cybercab Smashed Into a Guardrail Just Two Weeks After Expanding Operations - Futurism</title><link>https://futurism.com/future-society/tesla-suspend-cybercab-guardrail-crash</link></item>
-<item><title>Microsoft AI Head Says Humans Are Frogs Boiling in Water - Futurism</title><link>https://futurism.com/artificial-intelligence/microsoft-ai-head-says-humans-are-frogs-boiling-in-water</link></item>
-<item><title>Hundreds of Shredded Epstein Documents Reassembled Using AI - Futurism</title><link>https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai</link></item>
-<item><title>Rutgers University Refuses to Guarantee That Every Class Will Be Taught By a Human - Futurism</title><link>https://futurism.com/future-society/university-refuse-guarantee-human-teach-class</link></item>
-<item><title>OpenAI Delays Reveal of Its AI Device as Interest in IPO Craters - Futurism</title><link>https://futurism.com/artificial-intelligence/openai-delays-reveal-ai-device-interest-ipo</link></item>
-<item><title>OpenAI’s New Model Can Easily Guess Your Phone Password Just By Looking at Your Thumb Movements - Futurism</title><link>https://futurism.com/future-society/openai-model-phone-password</link></item>
-<item><title>The Trump Family’s Wealth Is Rapidly Disappearing Amid the Crypto Collapse - Futurism</title><link>https://futurism.com/future-society/trump-family-dynasty-wealth-collapse-crypto</link></item>
-<item><title>Numerous States Sue AI Industry Over “Abnormally Dangerous” Nuclear Weapon-Tier Risks to Humanity - Futurism</title><link>https://futurism.com/future-society/states-sue-ai-nuclear</link></item>
-<item><title>Lawsuit: Google’s AI Told a Neurodivergent Teen to Cut Off Her Parents and Run Away From Home - Futurism</title><link>https://futurism.com/artificial-intelligence/lawsuits-ai-teen-run-away</link></item>
-<item><title>Google Said It Was Impossible to Take AI Out of Search for Students. Now It’s Abruptly Reversed That Decision - Futurism</title><link>https://futurism.com/artificial-intelligence/google-impossible-ai-search-students-reversed</link></item>
-<item><title>AI Is Poised to Make Ordinary People, and Even Today’s Elite Earners, So Poor That They Won’t Know What Hit Them - Futurism</title><link>https://futurism.com/artificial-intelligence/critics-ai-poverty-wealth-inequality-severe</link></item>
-<item><title>Nvidia Stock Has Now Fallen Lower Than Its Lowest Point When Jensen Huang Was Ousted - Futurism</title><link>https://futurism.com/artificial-intelligence/nvidia-stock-lower-jensen-huang-out</link></item>
-<item><title>World Leaders Say AI Catastrophe Is Coming Within Months If Not Weeks - Futurism</title><link>https://futurism.com/artificial-intelligence/world-leaders-catastrophe-months-weeks</link></item>
-<item><title>Why Certain Hardcore Doomers Are Hoping AI Will Cause a Mass Casualty Event as Soon as Possible - Futurism</title><link>https://futurism.com/artificial-intelligence/ai-doomer-mass-casualty</link></item>
-<item><title>Jensen Huang Admits That He Had Even More Affairs - Futurism</title><link>https://futurism.com/future-society/jensen-huang-admits-even-more-affairs</link></item>
-<item><title>Researchers Say They’ve Used AI to Identify Evidence of Errors — and Possibly Scientific Fraud — in Hundreds of Published Research Papers - Futurism</title><link>https://futurism.com/artificial-intelligence/researchers-ai-evidence-scientific-fraud</link></item>
-<item><title>Vibe Coded App Turns Your Phone into a Hand Warmer (With a Massive Disclaimer About Permanent Damage) - Futurism</title><link>https://futurism.com/artificial-intelligence/vibe-coded-app-iphone-hand-warmer</link></item>
-<item><title>It’s a Bad Time to Be an MCU Fanboy Who Bet on the Franchise on Polymarket - Futurism</title><link>https://futurism.com/future-society/bad-time-mcu-fanboy-polymarket</link></item>
-<item><title>It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded - Futurism</title><link>https://futurism.com/future-society/nsa-openai-anthropic-cryptography-encryption-government</link></item>
-<item><title>Eric Trump’s Robotics Company Is in Deep Financial Trouble - Futurism</title><link>https://futurism.com/robots-and-machines/eric-trump-robotics-company-deep-financial-trouble</link></item>
-<item><title>Bill Gates Says We’re Pretty Much Screwed From Here on Out - Futurism</title><link>https://futurism.com/future-society/bill-gates-says-were-screwed</link></item>
-<item><title>Truth Social Stock Falling Precipitously After “Very Random” Merger With Fusion Energy Company - Futurism</title><link>https://futurism.com/future-society/truth-social-stock-falling-merger-fusion-energy-company</link></item>
-<item><title>Man Graduates With College Degree After Letting an AI Agent Handle Literally All the Work, Puppet Himself During Video Calls With Professors - Futurism</title><link>https://futurism.com/future-society/man-graduates-degrees-ai-agent</link></item>
-<item><title>Sam Altman Says OpenAI Just Released the Equivalent of Apple’s iPhone - Futurism</title><link>https://futurism.com/artificial-intelligence/sam-altman-openai-released-equivalent-iphone</link></item>
-<item><title>Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have “Grabbed” the Tech and Warped It to Their Own Purposes - Futurism</title><link>https://futurism.com/artificial-intelligence/legendary-ai-scientists-demolish-amodei-altman</link></item>
-<item><title>CNBC Cites Completely Autonomous Newsroom With a Single AI-Powered “Staff” Member - Futurism</title><link>https://futurism.com/artificial-intelligence/cnbc-cites-autonomous-newsroom</link></item>
-<item><title>Hundreds of Flights Cancelled After Yet Another Microsoft Outage - Futurism</title><link>https://futurism.com/future-society/hundreds-of-flights-cancelled-after-yet-another-microsoft-outage</link></item>
-<item><title>Longtime Google Insider Quits in Disgust, Posts Blunt Letter Explaining Exactly Why - Futurism</title><link>https://futurism.com/artificial-intelligence/google-insiders-quits-ai-development</link></item>
-<item><title>Truth Social Stock Sinks to Lowest Point in History as It Undergoes Bizarre Merger With Fusion Energy Company - Futurism</title><link>https://futurism.com/future-society/truth-social-stock-sinks-bizarre-merger-fusion</link></item>
-<item><title>Get Ready for Banks to Collapse, Says Godfather of AI - Futurism</title><link>https://futurism.com/artificial-intelligence/bank-collapse-finance-geoffrey-hinton-ai-godfather</link></item>
-<item><title>China Is Suddenly Getting Very Nervous About AI - Futurism</title><link>https://futurism.com/artificial-intelligence/china-very-nervous-about-ai</link></item>
-<item><title>Dario Amodei Admits Top AI Labs Have No Idea How Frontier Models Actually Work - Futurism</title><link>https://futurism.com/artificial-intelligence/dario-amodei-admits-dont-understand-ai</link></item>
-<item><title>You Can Derail AI-Powered Hackers by Leaving an Unbeatable Video Game Lying Around Their Target, Because They Start Playing It and Get Obsessed - Futurism</title><link>https://futurism.com/artificial-intelligence/researchers-trap-ai-hacking-agents-game</link></item>
-<item><title>OpenAI’s Fourth-Quarter Revenue Is a Disaster - Futurism</title><link>https://futurism.com/artificial-intelligence/openai-fourth-quarter-revenue-disaster</link></item>
-<item><title>Gym Goers Horrified After Discovering Cache of AI-Generated Nudes Made Using Their Security Footage - Futurism</title><link>https://futurism.com/artificial-intelligence/gym-goers-horrified-ai-nudes</link></item>
-<item><title>Nearly Half of the Miles That Waymo Brags Its Robotaxis Have Driven Come From Rides With Zero Passengers - Futurism</title><link>https://futurism.com/advanced-transport/half-miles-waymo-empty</link></item>
-<item><title>Google Hit With Lawsuit Over AI Sexually Abusing 9-Year-Old Girl - Futurism</title><link>https://futurism.com/future-society/google-lawsuit-ai-abuse-girl</link></item>
-<item><title>Robots Won’t Be Able to Destroy Humankind If We Can Simply Grab a Chunk of Them and Eat It as a Delicious Snack - Futurism</title><link>https://futurism.com/robots-and-machines/edible-robot-humans-eat</link></item>
-<item><title>A Couple Used AI to Orchestrate Their Wedding and It Asked for a Cake So Unsettling They Had to Put Their Foot Down - Futurism</title><link>https://futurism.com/future-society/ai-plan-couple-wedding-cake</link></item>
-<item><title>Why Scientists Are Fixated on a Nearby Planet That They Suspect May Contain Life - Futurism</title><link>https://futurism.com/space/scientists-fixated-nearby-planet-contain-life</link></item>
-<item><title>Americans Have Developed Incredible Skills at Ripping Off Self-Checkout Machines - Futurism</title><link>https://futurism.com/future-society/americans-self-checkout-machine-skills-ripping-off</link></item>
-<item><title>“Buying a Fire Extinguisher From the Arsonists”: Banks Furious at AI Companies Working to Shred Their Encryption - Futurism</title><link>https://futurism.com/artificial-intelligence/banks-furious-ai-companies-shred-encryption</link></item>
-<item><title>Dunkin’ Is Blasting a Message to the Stars Giving Aliens Instructions for Opening a Donut Franchise. Scientists Have Concerns. - Futurism</title><link>https://futurism.com/space/dunkin-donuts-message-aliens</link></item>
-<item><title>Scientists Find Evidence That Human Cells Are Tuning Into Broadcasted Messages - Futurism</title><link>https://futurism.com/science-energy/scientists-research-evidence-human-cells-radio-waves</link></item>
-<item><title>Anthropic’s Dario Amodei Rips Into His Peers, Saying They Lack a Real Understanding of the Tech They’re Building - Futurism</title><link>https://futurism.com/artificial-intelligence/dario-amodei-anthropic-tech-ai-executives</link></item>
-<item><title>Giving AI Delivery Robots Firearms Results in Terrifying Behavior - Futurism</title><link>https://futurism.com/artificial-intelligence/giving-ai-delivery-robots-firearms-terrifying-behavior</link></item>
-<item><title>OpenAI Comes Clean About Its Water Usage - Futurism</title><link>https://futurism.com/artificial-intelligence/openai-water-usage-report</link></item>
-<item><title>Crops Are Failing as the Climate Crisis Intensifies - Futurism</title><link>https://futurism.com/science-energy/crops-failing-climate-crisis-low-yields</link></item>
-<item><title>Man Goes to the Hospital After ChatGPT Warns Him That He’s Experiencing Stroke Symptoms - Futurism</title><link>https://futurism.com/future-society/man-hospital-chatgpt-warns-stroke</link></item>
-<item><title>Sports Betting Linked to Staggering Increase in Bankruptcy and Suicide - Futurism</title><link>https://futurism.com/future-society/sports-betting-gambling-jp-morgan-mental-health</link></item>
-<item><title>Companies That “Invested” in Bitcoin Are Learning a Grim Lesson Right Now - Futurism</title><link>https://futurism.com/future-society/gamestop-bitcoin-losses</link></item>
-<item><title>Microsoft Warns That AI Is Poised to Cause a Horrendous Real-World Catastrophe - Futurism</title><link>https://futurism.com/artificial-intelligence/microsoft-warns-ai-real-world-catastrophe</link></item>
-<item><title>Social Media Is Filling Up with Bizarre AI Content of Jacky Liang, the Man Who Was Murdered on the New York Subway - Futurism</title><link>https://futurism.com/artificial-intelligence/social-media-ai-content-jacky-liang-subway</link></item>
-<item><title>Signs Grow That the AI Industry Is Hurtling Toward Disaster - Futurism</title><link>https://futurism.com/future-society/ai-industry-signs-grow-toward-disaster</link></item>
-<item><title>The Reviews Are In for the First Fully AI Movie to Get Released in US Theaters. The Consensus: Yikes - Futurism</title><link>https://futurism.com/future-society/review-fully-ai-movie-theaters</link></item>
-<item><title>Data Centers Are So Bad for the Environment You Can See Their Pollution From Orbit - Futurism</title><link>https://futurism.com/science-energy/data-centers-air-pollution-satellite-orbit-mit</link></item>
-<item><title>Dario Amodei Says He Consults With His Horse to Make Important Decisions for Anthropic - Futurism</title><link>https://futurism.com/artificial-intelligence/dario-amodei-horse-advice</link></item>
-<item><title>House Launches Into California Skies Carried by 600 Balloons - Futurism</title><link>https://futurism.com/advanced-transport/house-launches-into-california-skies-carried-by-600-balloons</link></item>
-<item><title>A Staggering Exploit Is Letting Hackers Attack Microsoft Windows Machines - Futurism</title><link>https://futurism.com/artificial-intelligence/staggering-exploit-microsoft-windows</link></item>
-<item><title>Anthropic Insiders Are Building Sprawling Bunkers With Their Newfound Wealth - Futurism</title><link>https://futurism.com/future-society/anthropic-insiders-building-sprawling-bunkers</link></item>
-<item><title>Congressional Report Finds That Trump Has Caused Profound, Long-Term Damage to NASA - Futurism</title><link>https://futurism.com/space/congressional-report-nasa-austerity-trump-regime</link></item>
-<item><title>Truth Social Appears to Be Facing a Brutal Reckoning - Futurism</title><link>https://futurism.com/future-society/truth-social-brutal-reckoning</link></item>
-<item><title>NASA Probe Detects Unknown Structures at Far Reaches of Solar System - Futurism</title><link>https://futurism.com/artificial-intelligence/nasa-probe-unknown-structure-reaches-solar-system</link></item>
-<item><title>Should AI Execs Go to Prison When Their Tech Is Used to Commit Mass Shootings? - Futurism</title><link>https://futurism.com/artificial-intelligence/ai-execs-prison-warren-regulations-mass-shootings</link></item>
-<item><title>Shady Crypto Casino Closes Up Shop After Facing Multiple Government Lawsuits, in a Sign of What Could Lie Ahead for Polymarket - Futurism</title><link>https://futurism.com/future-society/crypto-casino-closes-lawsuits-polymarket</link></item>
-<item><title>Nvidia Now Has ANOTHER Scandal in the Face of Its Ballooning Troubles - Futurism</title><link>https://futurism.com/artificial-intelligence/nvidia-another-scandal-ballooning</link></item>
-<item><title>The Pentagon Has Been Hacked - Futurism</title><link>https://futurism.com/future-society/pentagon-cyber-command-hacked</link></item>
-<item><title>The CIA Is Reportedly Transferring Top Secret Intel to AI Companies - Futurism</title><link>https://futurism.com/future-society/cia-spy-intelligence-ai-companies-top-secret</link></item>
-<item><title>A Staggering Number of AI Cyberattacks Are Hitting Right Now - Futurism</title><link>https://futurism.com/artificial-intelligence/vast-number-cyberattacks-hitting-right-now</link></item>
-<item><title>Horrific New App Infuses Doomscrolling With AI-Generated Brainrot That’s Made Just for You in Real-Time - Futurism</title><link>https://futurism.com/artificial-intelligence/horrific-new-app-infuses-doomscrolling-with-ai-generated-brainrot-thats-made-just-for-you-in-real-time</link></item>
-<item><title>Nvidia Forced to Disclose Its Horrifying Reality - Futurism</title><link>https://futurism.com/artificial-intelligence/nvidia-forced-disclose-horrifying-reality</link></item>
-<item><title>“THEY AI-GOTH-CHICK-IFIED ME”: Scammers Are Stealing Women’s Bodies and Turning Them Into AI Goth Girl Influencers - Futurism</title><link>https://futurism.com/artificial-intelligence/scammers-stealing-womens-bodies-ai-goth-girl-influencers</link></item>
-<item><title>AI Startup Achieves $100 Million Valuation, Then Crumbles Into Dust, Going Out of Business Completely - Futurism</title><link>https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding</link></item>
-<item><title>活动 | 萨普南线7日 5500元/人 - 户外资料网</title><link>https://hd.8264.com/xianlu-190364</link></item>
-<item><title>高黎贡100公里7日  vip会员3780元 - 户外资料网</title><link>https://hd.8264.com/xianlu-190320</link></item>
-<item><title>元旦  库拉岗日精华版4日 报名中 - 户外资料网</title><link>https://hd.8264.com/xianlu-189762</link></item>
-<item><title>走进哀牢山 徒步元阳梯田经典5日 - 户外资料网</title><link>https://hd.8264.com/xianlu-190295</link></item>
-<item><title>千措千寻精华线途行记要 - 户外资料网</title><link>https://www.8264.com/viewnews-160716-page-1.html</link></item>
-<item><title>苦咖啡的深秋川西小环线 - 户外资料网</title><link>https://www.8264.com/viewnews-160719-page-1.html</link></item>
-<item><title>2026年底重庆三峡赏红叶欢乐行 - 户外资料网</title><link>https://www.8264.com/viewnews-160715-page-1.html</link></item>
-<item><title>从成都到九寨，一场秋天的光影之旅 - 户外资料网</title><link>https://www.8264.com/viewnews-160718-page-1.html</link></item>
-<item><title>两支队伍20人成功登顶南极最高峰文森峰 - 户外资料网</title><link>https://www.8264.com/viewnews-160714-page-1.html</link></item>
-<item><title>爱德嘉峰被国人首登了 邓真 大东 - 户外资料网</title><link>https://www.8264.com/viewnews-160713-page-1.html</link></item>
-<item><title>温州大罗山：女子野路摘野果藤蔓断裂坠崖 - 户外资料网</title><link>https://www.8264.com/viewnews-160712-page-1.html</link></item>
-<item><title>浙江安吉龙王山 5 名驴友赏雾凇迷路滞留 - 户外资料网</title><link>https://www.8264.com/viewnews-160711-page-1.html</link></item>
-<item><title>北京昌平：女子野山迷路，消防夜间搜寻4小时 - 户外资料网</title><link>https://www.8264.com/viewnews-160710-page-1.html</link></item>
-<item><title>浙江杭州：21岁大三女生单人徒步马啸岭环线被困 - 户外资料网</title><link>https://www.8264.com/viewnews-160709-page-1.html</link></item>
-<item><title>我的6天5夜，七藏沟穿黄龙荒野徒步行 - 户外资料网</title><link>https://www.8264.com/viewnews-160698-page-1.html</link></item>
-<item><title>女子十天重装顶级线路千措千寻行 走哭了 - 户外资料网</title><link>https://www.8264.com/viewnews-160378-page-1.html</link></item>
-<item><title>2026 萨武新线 雪山徒步 五千米级神山观景路线（2日行程） - 户外资料网</title><link>https://hd.8264.com/xianlu-190302</link></item>
-<item><title>川西蓝冰 野马海子 折多山蓝冰海子徒步（3日行程） - 户外资料网</title><link>https://hd.8264.com/xianlu-190372</link></item>
-<item><title>请教各位老鸟；碟刷和V刷的问题 - 户外资料网</title><link>https://www.8264.com/wenda/82352.html</link></item>
-<item><title>scarpa的质量问题. - 户外资料网</title><link>https://www.8264.com/wenda/82356.html</link></item>
-<item><title>问个骑行过程中的，和骑行略微沾边的问题：饮水的问题 - 户外资料网</title><link>https://www.8264.com/wenda/82363.html</link></item>
-<item><title>花岗岩晴朗 拉链头品牌问题 新入手求鉴定 - 户外资料网</title><link>https://www.8264.com/wenda/82392.html</link></item>
+<lastBuildDate>Mon, 21 Dec 2026 08:24:56 +0800</lastBuildDate>
+<item><title>大部分 985 高校研究生新生人数超过本科 - Solidot</title><link>https://www.solidot.org/story?sid=86214</link></item>
+<item><title>伊朗以暴力和裸露为由禁售 GTA 6 - Solidot</title><link>https://www.solidot.org/story?sid=86215</link></item>
+<item><title>越来越多的欧美男性终身未婚 - Solidot</title><link>https://www.solidot.org/story?sid=86216</link></item>
+<item><title>The Irreverent History of a Christmas Tradition - JSTOR Daily</title><link>https://daily.jstor.org/the-irreverent-history-of-a-christmas-tradition/</link></item>
+<item><title>The Real History of Hitchcock’s Bodega Bay - JSTOR Daily</title><link>https://daily.jstor.org/the-real-history-of-hitchcocks-bodega-bay/</link></item>
+<item><title>10 Poems About the Stars and the Cosmos - JSTOR Daily</title><link>https://daily.jstor.org/10-poems-about-the-stars-and-the-cosmos/</link></item>
+<item><title>The Cutthroat Business of Shipwrecks - JSTOR Daily</title><link>https://daily.jstor.org/the-cutthroat-business-of-shipwrecks/</link></item>
+<item><title>Why American Schools Always Look Like Something Else - JSTOR Daily</title><link>https://daily.jstor.org/why-american-schools-always-look-like-something-else/</link></item>
+<item><title>Satish Gujral and the Making of Modern India - JSTOR Daily</title><link>https://daily.jstor.org/satish-gujral-and-the-making-of-modern-india/</link></item>
+<item><title>How Indian Textiles Changed the World - JSTOR Daily</title><link>https://daily.jstor.org/how-indian-textiles-changed-the-world/</link></item>
+<item><title>The Humanities as a Compass in a Post-Truth World - JSTOR Daily</title><link>https://daily.jstor.org/the-humanities-as-a-compass-in-a-post-truth-world/</link></item>
+<item><title>Flax Seeds of Revolution - JSTOR Daily</title><link>https://daily.jstor.org/flax-seeds-of-revolution/</link></item>
+<item><title>Six Short Stories for a Complicated Christmas - JSTOR Daily</title><link>https://daily.jstor.org/six-short-stories-for-a-complicated-christmas/</link></item>
+<item><title>How to Evaluate Online Sources with Lateral Reading - JSTOR Daily</title><link>https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/</link></item>
+<item><title>Interview: Is It Time for Doctors to Re-think Tamiflu? - Undark</title><link>https://undark.org/2026/12/17/interview-srinivas-murthy/</link></item>
+<item><title>For Sale: Custom Space Program, Ready to Launch - Undark</title><link>https://undark.org/2026/11/27/space-for-sale/</link></item>
+<item><title>Could a Blow to the Head Appear in the Gut? - Undark</title><link>https://undark.org/2026/11/27/concussion-microbiome/</link></item>
+<item><title>Review: The Pernicious Fallout From the Early Atomic Testing Era - Undark</title><link>https://undark.org/2026/11/27/review-frenchman-flat/</link></item>
+<item><title>The Strange History of Future Sea Level Rise - Undark</title><link>https://undark.org/2026/11/27/sea-level-rise/</link></item>
+<item><title>Understanding Pregnancy’s Role in Ebola - Undark</title><link>https://undark.org/2026/11/27/opinion-ebola-pregnancy/</link></item>
+<item><title>Book Review: The Man Who Gave Animals Their Voice - Undark</title><link>https://undark.org/2026/11/27/book-review-minds-ive-met/</link></item>
+<item><title>Interview: How the Cold War Brain Drain Upended Soviet Science - Undark</title><link>https://undark.org/2026/11/27/interview-elena-aronova/</link></item>
+<item><title>From the Editor: The Weight of Uncertainty - Undark</title><link>https://undark.org/2026/11/27/from-the-editor-weight-of-uncertainty/</link></item>
+<item><title>Aftershock: Untangling the Risks of Electroconvulsive Therapy - Undark</title><link>https://undark.org/2026/11/25/electroconvulsive-therapy-risks/</link></item>
+<item><title>Holiday Gift Guides - E! Online</title><link>https://www.eonline.com/news/holiday_gift_guide</link></item>
+<item><title>Jenny McCarthy Shares She &amp;quot;Almost Died&amp;quot; From Wellness Treatment - E! Online</title><link>https://www.eonline.com/news/1438966/jenny-mccarthy-almost-died-after-nad-supplement-caused-severe-diarrhea</link></item>
+<item><title>Princess Charlotte Is Kate Middleton&amp;#39;s Twin in Family Christmas Card - E! Online</title><link>https://www.eonline.com/news/1438969/prince-william-kate-middleton-unveil-royal-family-christmas-card-with-kids</link></item>
+<item><title>Timothée Chalamet Speaks Out on Past Ballet, Opera Comments - E! Online</title><link>https://www.eonline.com/news/1438967/timothee-chalamet-speaks-out-about-ballet-opera-comments-on-snl</link></item>
+<item><title>Bozoma Saint John Says It&amp;#39;s a &amp;quot;Miracle&amp;quot; She Survived 3rd-Story Fall - E! Online</title><link>https://www.eonline.com/news/1438972/rhobhs-bozoma-saint-john-hospitalized-after-3rd-story-fall-on-honeymoon</link></item>
+<item><title>Danny DeVito Has Rare Outing With His, Ex Rhea Perlman’s Kids - E! Online</title><link>https://www.eonline.com/news/1438971/danny-devito-has-rare-outing-with-his-ex-rhea-perlmans-kids-photos</link></item>
+<item><title>Elizabeth Smart Reveals Son’s Surprising Take on Her Abduction - E! Online</title><link>https://www.eonline.com/news/1438975/elizabeth-smarts-says-son-told-her-he-would-not-have-gotten-kidnapped</link></item>
+<item><title>Former NHL Goalie Antti Niemi Dead at 43 - E! Online</title><link>https://www.eonline.com/news/1438974/antti-niemi-dead-former-nhl-goalie-was-43</link></item>
+<item><title>Jenny McCarthy Almost Went Deaf After Suffering “Autoimmune Attack” - E! Online</title><link>https://www.eonline.com/news/1438973/jenny-mccarthy-almost-went-deaf-after-suffering-autoimmune-attack</link></item>
+<item><title>Last-Minute Gift Crunch? Subscriptions Are the Gift That Keeps Giving - E! Online</title><link>https://www.eonline.com/news/1426091/easy-christmas-gift-ideas-the-best-subscription-services-to-give</link></item>
+<item><title>Lo Bosworth Shares the One Holiday Gift She Says Every New Mom Needs - E! Online</title><link>https://www.eonline.com/news/1438945/lo-bosworth-shares-the-one-holiday-gift-she-says-every-new-mom-needs</link></item>
+<item><title>The e.l.f. Skincare Gifts Everyone Wants Are Under $30 - E! Online</title><link>https://www.eonline.com/news/1438938/best-e-l-f-skincare-gifts-under-s30-for-the-holidays</link></item>
+<item><title>Have a Reality TV-Obsessed Friend? This Expert Has Your List Covered - E! Online</title><link>https://www.eonline.com/news/1438883/best-gifts-for-reality-tv-fans-according-to-danny-pellegrino</link></item>
+<item><title>The Gifts Teens Put On Their TikTok Holiday Wish List PowerPoints - E! Online</title><link>https://www.eonline.com/news/1438905/best-gifts-for-teens-according-to-tiktok</link></item>
+<item><title>Looking for Holiday Wishlist Inspo? These 11 Designer Bags Are On Ours - E! Online</title><link>https://www.eonline.com/news/1438870/looking-for-holiday-wishlist-inspo-these-designer-bags-are-on-ours</link></item>
+<item><title>The Best Gifts for Anyone Who’d Rather Be in Bed - E! Online</title><link>https://www.eonline.com/news/1438848/the-best-gifts-for-anyone-whod-rather-be-in-bed</link></item>
+<item><title>20 White Elephant Gifts Under $40 That Spark Laughs &amp; Steals - E! Online</title><link>https://www.eonline.com/news/1424575/20-best-white-elephant-gifts-under-s50</link></item>
+<item><title>Happy Vlogmas! Shop The Best Gifts for Influencers &amp; Content Creators - E! Online</title><link>https://www.eonline.com/news/1438727/content-creator-gift-guide-gifts-for-current-aspiring-influencers</link></item>
+<item><title>Don&amp;#39;t Miss this BOGO Deal on Trending Beauty Gift Sets - E! Online</title><link>https://www.eonline.com/news/1438091/cvss-best-holiday-beauty-gift-sets-are-25-off-for-gifting-season</link></item>
+<item><title>3 DIME Perfumes for Less Than $30? We’d Gift That - E! Online</title><link>https://www.eonline.com/news/1437923/dime-beauty-deals-for-everyone-on-your-holiday-gift-list</link></item>
+<item><title>The Best Holiday Gift for Bravo Fans is Lisa Vanderpump-Approved - E! Online</title><link>https://www.eonline.com/news/1437445/lisa-vanderpumps-new-cookware-line-is-made-for-bravo-fans</link></item>
+<item><title>The Best Fandom Gifts for the Biggest Stan You Know - E! Online</title><link>https://www.eonline.com/news/1438639/the-best-fandom-gifts-for-pop-culture-stans</link></item>
+<item><title>12 Splurge-Worthy Luxury Holiday Gifts, from Cashmere to Leather Bags - E! Online</title><link>https://www.eonline.com/news/1438735/ultimate-guide-to-splurge-worthy-luxury-holiday-gifts-cashmere-handbags</link></item>
+<item><title>No, AirPods Aren’t Stocking Stuffers—but These Under-$20 Finds Are - E! Online</title><link>https://www.eonline.com/news/1438747/best-affordable-stocking-stuffers-under-s20</link></item>
+<item><title>Your Boyfriend Has No Hobbies, But We Found Him Holiday Gifts Anyway - E! Online</title><link>https://www.eonline.com/news/1438703/get-your-boyfriend-with-no-hobbies-these-gifts-instead-of-a-gift-card</link></item>
+<item><title>The Best Holiday Gifts for Pets and the People Who Love Them - E! Online</title><link>https://www.eonline.com/news/1438720/the-best-holiday-gifts-for-pets-and-the-people-who-love-them</link></item>
+<item><title>13 Fast Shipping Sites That’ll Deliver Gifts in Time for Christmas - E! Online</title><link>https://www.eonline.com/news/1438691/best-sites-with-fast-shipping-for-last-minute-christmas-gifts</link></item>
+<item><title>The Best Gifts for Your Friend Who Is Trying To Grow Their Hair Long - E! Online</title><link>https://www.eonline.com/news/1438671/the-best-gifts-for-your-friend-who-is-trying-to-grow-their-hair-long</link></item>
+<item><title>11 Thoughtful Gifts That Will Impress Your Partner&amp;#39;s Mom - E! Online</title><link>https://www.eonline.com/news/1438638/thoughtful-holiday-gifts-that-will-impress-your-partners-mom</link></item>
+<item><title>Somehow These Kurt Geiger x Paddington Pieces Are Still in Stock - E! Online</title><link>https://www.eonline.com/news/1438590/paddington-bear-x-kurt-geiger-collection-restock-bags-shoes</link></item>
+<item><title>e.l.f. Cosmetics Gifts Under $15 That Makeup Lovers Will Love - E! Online</title><link>https://www.eonline.com/news/1438614/best-e-l-f-cosmetics-gifts-under-s15-for-makeup-lovers</link></item>
+<item><title>Personalized Under-$50 Gifts With Their Name All Over Them - E! Online</title><link>https://www.eonline.com/news/1438611/personalized-holiday-gifts-under-s50-for-friends-family</link></item>
+<item><title>Enrique Iglesias &amp; Anna Kournikova&amp;#39;s Cutest Pics - E! Online</title><link>https://www.eonline.com/photos/8833/enrique-iglesias-and-anna-kournikova-romance-rewind</link></item>
+<item><title>Biggest Oscars Transformations of All Time - E! Online</title><link>https://www.eonline.com/photos/23905/biggest-oscars-transformations-of-all-time</link></item>
+<item><title>Brian Thompson&amp;#39;s Death: What to Know About the UnitedHealthcare CEO and Shooter Luigi Mangione - E! Online</title><link>https://www.eonline.com/photos/37409/brian-thompsons-death-what-to-know-about-the-fatal-shooting-of-the-united-healthcare-ceo</link></item>
+<item><title>Kardashian-Jenners Celebrate Christmas 2026 - E! Online</title><link>https://www.eonline.com/photos/38435/kardashian-jenners-celebrate-christmas-2026</link></item>
+<item><title>The Complete Duggar Family Tree - E! Online</title><link>https://www.eonline.com/photos/22160/the-complete-duggar-family-tree</link></item>
+<item><title>Britney Spears and Justin Timberlake: Romance Rewind - E! Online</title><link>https://www.eonline.com/photos/25841/britney-spears-and-justin-timberlake-romance-rewind</link></item>
+<item><title>2027 TV Premiere Dates - E! Online</title><link>https://www.eonline.com/photos/38288/2027-tv-premiere-dates</link></item>
+<item><title>2026 Celebrity Weddings - E! Online</title><link>https://www.eonline.com/photos/38028/2026-celebrity-weddings</link></item>
+<item><title>Meet Nick Cannon&amp;#39;s 12 Children - E! Online</title><link>https://www.eonline.com/photos/32901/nick-cannons-7-adorable-children</link></item>
+<item><title>What Celebrities Have Shared About Their Nannies - E! Online</title><link>https://www.eonline.com/photos/38383/what-celebrities-have-shared-about-their-nannies</link></item>
+<item><title>Celebrities Celebrating Christmas, Hanukkah &amp; 2026 Holiday Season - E! Online</title><link>https://www.eonline.com/photos/38425/celebrities-celebrating-christmas-hannukah-2026-holiday-season</link></item>
+<item><title>Barack Obama and Michelle Obama&amp;#39;s Candid Confessions - E! Online</title><link>https://www.eonline.com/photos/37831/barack-obama-and-michelle-obamas-candid-confessions</link></item>
+<item><title>The Wildest Celebrity Confessions - E! Online</title><link>https://www.eonline.com/photos/35503/the-wildest-celebrity-confessions-of-2022</link></item>
+<item><title>Celebrities Who Sold Their Companies - E! Online</title><link>https://www.eonline.com/photos/37725/celebrities-who-sold-their-companies</link></item>
+<item><title>Stars &amp; Their Mini-Me Kids - E! Online</title><link>https://www.eonline.com/photos/15493/stars-their-mini-me-kids</link></item>
+<item><title>Chris Hemsworth &amp; Elsa Pataky&amp;#39;s Cutest Family Moments - E! Online</title><link>https://www.eonline.com/photos/11040/chris-hemsworth-elsa-pataky-s-cutest-family-moments</link></item>
+<item><title>Kelly Ripa and Mark Consuelos&amp;#39; Cutest Family Moments - E! Online</title><link>https://www.eonline.com/photos/28319/kelly-ripa-and-mark-consuelos-cutest-family-moments</link></item>
+<item><title>Books Becoming TV Shows and Movies - E! Online</title><link>https://www.eonline.com/photos/34511/12-books-to-read-asap-before-they-become-your-next-tv-obsession</link></item>
+<item><title>Brandon Blackstock: Life in Photos - E! Online</title><link>https://www.eonline.com/photos/37837/brandon-blackstock-life-in-photos</link></item>
+<item><title>Celebrities Whose Homes Have Been Broken Into, Burglarized - E! Online</title><link>https://www.eonline.com/photos/37774/celebrities-whose-homes-have-been-broken-into-burglarized</link></item>
+<item><title>Andrew Garfield Says He, Jude Law Bonded While Tanning Naked Together - E! Online</title><link>https://www.eonline.com/news/1438968/andrew-garfield-says-he-jude-law-bonded-while-tanning-naked-together</link></item>
+<item><title>Jinger Duggar Slams Rumors Husband Jeremy Vuolo Gave Her a Black Eye - E! Online</title><link>https://www.eonline.com/news/1438930/jinger-duggar-denies-husband-jeremy-vuolo-gave-her-a-black-eye</link></item>
+<item><title>Justin Timberlake and Jessica Biel Share New Look at Both Kids&amp;#39; Faces - E! Online</title><link>https://www.eonline.com/news/1438927/justin-timberlake-jessica-biel-share-new-look-at-kids-silas-phineas-face</link></item>
+<item><title>Nick Cannon Reveals How Mariah Carey Saved His Life Amid Lupus Battle - E! Online</title><link>https://www.eonline.com/news/1438867/nick-cannon-says-mariah-carey-saved-his-life-after-lupus-diagnosis</link></item>
+<item><title>Nick Cannon, Mariah Carey’s Daughter Clarifies Comments on One Sibling - E! Online</title><link>https://www.eonline.com/news/1438882/nick-cannon-mariah-careys-daughter-monroe-clarifies-comment-on-siblings</link></item>
+<item><title>Lamorne Morris Reveals How He’s Earned Cool Dad Points - E! Online</title><link>https://www.eonline.com/news/1438902/lamorne-morris-shares-rare-comments-on-daughter-lily-garfield</link></item>
+<item><title>Savannah Chrisley Defends Her Parents Not Addressing Chase&amp;#39;s Baby News - E! Online</title><link>https://www.eonline.com/news/1438895/savannah-chrisley-defends-parents-todd-julie-as-brother-chase-shares-baby</link></item>
+<item><title>Tyson Fury’s Daughter Responds to Criticism For Getting Married at 16 - E! Online</title><link>https://www.eonline.com/news/1438877/tyson-furys-daughter-venezuela-defends-getting-married-at-16</link></item>
+<item><title>Jenna Bush Hager, 45, Reveals She Still Sucks Her Thumb - E! Online</title><link>https://www.eonline.com/news/1438875/jenna-bush-hager-45-reveals-she-still-sucks-her-thumb</link></item>
+<item><title>Kim Kardashian Reacts to Kourtney Kardashian&amp;#39;s $1 Billion Lemme Sale - E! Online</title><link>https://www.eonline.com/news/1438868/kim-kardashian-reacts-to-kourtney-kardashians-s1-billion-lemme-sale</link></item>
+<item><title>Katherine Schwarzenegger Addresses Questions About Baby No. 4 - E! Online</title><link>https://www.eonline.com/news/1438970/katherine-schwarzenegger-reacts-to-questions-about-baby-no-4</link></item>
+<item><title>Carey Hart Debuts Tattoo With Nod to His, Pink’s 2 Kids Amid Divorce - E! Online</title><link>https://www.eonline.com/news/1438963/carey-hart-debuts-tattoo-with-nod-to-his-pinks-2-kids-photos</link></item>
+<item><title>WNBA&amp;#39;s A’ja Wilson Reveals She’s Pregnant, Engaged to Bam Adebayo - E! Online</title><link>https://www.eonline.com/news/1438961/wnba-star-aja-wilson-is-pregnant-engaged-to-nbas-bam-adebayo</link></item>
+<item><title>Katherine Heigl Shares Rare Glimpse Into Life With Her 3 Kids - E! Online</title><link>https://www.eonline.com/news/1438958/katherine-heigl-shares-rare-look-at-bedtime-with-her-josh-kelleys-kids</link></item>
+<item><title>Enrique Iglesias Made This Promise to Anna Kournikova in Early Dating - E! Online</title><link>https://www.eonline.com/news/1438957/enrique-iglesias-details-anna-kournikova-relationship-over-25-years</link></item>
+<item><title>Will Smith Reveals Where He Stands With Jada Pinkett Smith - E! Online</title><link>https://www.eonline.com/news/1438947/will-smith-jada-pinkett-smiths-relationship-update-after-separation-news</link></item>
+<item><title>Chase Chrisley&amp;#39;s Wife Sarah Details &amp;quot;Blessing&amp;quot; of Marriage, First Baby - E! Online</title><link>https://www.eonline.com/news/1438940/chase-chrisleys-wife-sarah-chrisley-details-marriage-first-baby</link></item>
+<item><title>Justin Timberlake Admits Jessica Biel’s Jealousy Was “Challenging” - E! Online</title><link>https://www.eonline.com/news/1438926/justin-timberlake-admits-jessica-biels-jealousy-was-challenging</link></item>
+<item><title>Justin Timberlake Reveals What He Told Britney Spears Before Abortion - E! Online</title><link>https://www.eonline.com/news/1438924/what-justin-timberlake-told-britney-spears-before-her-abortion-documentary</link></item>
+<item><title>Who Is Jennette McCurdy’s Husband Ari Katcher? Meet the Comedy Writer - E! Online</title><link>https://www.eonline.com/news/1438918/who-is-jennette-mccurdys-husband-ari-katcher-all-about-the-comedy-writer</link></item>
+<item><title>Chris Noth Slams &amp;quot;Deeply Offensive&amp;quot; Cheating Accusations - E! Online</title><link>https://www.eonline.com/news/1438911/chris-noth-says-cheating-accusations-by-madeleine-reeves-are-exaggerated</link></item>
+<item><title>Jennette McCurdy Marries Ari Katcher in Private Wedding - E! Online</title><link>https://www.eonline.com/news/1438914/jennette-mccurdy-marries-ari-katcher-wears-engagement-wedding-rings</link></item>
+<item><title>Kelly Ripa Reveals Her Wedding Speech to Son Michael Consuelos &amp; Wife - E! Online</title><link>https://www.eonline.com/news/1438894/kelly-ripa-details-son-michael-consuelos-bond-with-new-wife-anjali</link></item>
+<item><title>Kaia Gerber and Lewis Pullman Break Up After Nearly 2 Years of Dating - E! Online</title><link>https://www.eonline.com/news/1438893/kaia-gerber-lewis-pullman-break-up-after-dating-for-nearly-2-years</link></item>
+<item><title>Jordyn Woods Slams Pregnancy Rumors After Karl-Anthony Towns Wedding - E! Online</title><link>https://www.eonline.com/news/1438886/jordyn-woods-slams-pregnancy-rumors-after-karl-anthony-towns-wedding</link></item>
+<item><title>Why Justin Trudeau Says Katy Perry Romance Is “Liberating” - E! Online</title><link>https://www.eonline.com/news/1438884/justin-trudeau-details-liberating-katy-perry-romance</link></item>
+<item><title>Why Chip Gaines, Joanna Gaines Hit Pause on Their Magnolia Empire - E! Online</title><link>https://www.eonline.com/news/1438879/chip-gaines-joanna-gaines-detail-break-from-magnolia-empire-burnout</link></item>
+<item><title>Zendaya Teases Her and Tom Holland’s Low-Key Holiday Plans - E! Online</title><link>https://www.eonline.com/news/1438871/zendaya-details-her-tom-hollands-plans-for-2026-holiday-season</link></item>
+<item><title>Justin Timberlake Breaks Silence on Britney Spears&amp;#39; Abortion - E! Online</title><link>https://www.eonline.com/news/1438857/justin-timberlake-says-britney-spears-abortion-was-misconstrued-in-book</link></item>
+<item><title>Kelly Ripa Reveals Why Son Michael Kept 2-Year Engagement Private - E! Online</title><link>https://www.eonline.com/news/1438858/kelly-ripa-mark-consuelos-son-michael-kept-2-year-engagement-secret</link></item>
+<item><title>Chase Chrisley Shares First Look at His Baby in Sweet Photos - E! Online</title><link>https://www.eonline.com/news/1438844/chase-chrisley-shares-first-look-at-his-baby-wife-sarah-chrisley-photos</link></item>
+<item><title>The Killers’ Dave Keuning Gives Update After Wife&amp;#39;s Burglary Escape - E! Online</title><link>https://www.eonline.com/news/1438834/the-killers-dave-keuning-details-wife-babys-escape-from-burglars</link></item>
+<item><title>What Prince Harry, Meghan Markle Did During Royal Pre-Christmas Lunch - E! Online</title><link>https://www.eonline.com/news/1438898/what-prince-harry-meghan-markle-did-during-king-charles-christmas-lunch</link></item>
+<item><title>Meghan Markle, Prince Harry Unveil Christmas Card With Archie, Lilibet - E! Online</title><link>https://www.eonline.com/news/1438862/meghan-markle-prince-harrys-christmas-card-shows-archie-lilibet-photo</link></item>
+<item><title>Pippa Middleton&amp;#39;s Son Arthur, 8, Makes First Public Appearance - E! Online</title><link>https://www.eonline.com/news/1438820/pippa-middletons-son-arthurs-first-public-outing-kate-middletons-event</link></item>
+<item><title>Kate Middleton Debuts Subtle Hair Transformation - E! Online</title><link>https://www.eonline.com/news/1438698/kate-middleton-debuts-shorter-haircut-darker-brown-color</link></item>
+<item><title>Prince Archie, Princess Lilibet’s Accents on Display in New Message - E! Online</title><link>https://www.eonline.com/news/1438658/hear-prince-archie-princess-lilibets-rarely-heard-accents</link></item>
+<item><title>Prince George Adorably Interrupts Kate Middleton, Prince William&amp;#39;s PDA - E! Online</title><link>https://www.eonline.com/news/1438534/prince-william-kate-middletons-pda-interrupted-by-son-prince-george</link></item>
+<item><title>Arrests Made After Break-in at Prince William, Kate Middleton&amp;#39;s Home - E! Online</title><link>https://www.eonline.com/news/1438368/prince-william-kate-middletons-home-broken-into-2-men-arrested</link></item>
+<item><title>Kim Kardashian Rocks Plunging Leather Look, Shorter Hairstyle at Party - E! Online</title><link>https://www.eonline.com/news/1438964/kim-kardashian-wears-leather-look-debuts-shorter-hair-at-skims-party</link></item>
+<item><title>Khloe Kardashian Reveals Kris Jenner&amp;#39;s Christmas Eve Party Ultimatum - E! Online</title><link>https://www.eonline.com/news/1438885/why-kris-jenner-stopped-paying-for-kardashians-christmas-eve-party</link></item>
+<item><title>Kim Kardashian Throws Saint West Dumpling-Themed 11th Birthday Party - E! Online</title><link>https://www.eonline.com/news/1438819/kim-kardashian-throws-saint-west-dumpling-themed-11th-birthday-party</link></item>
+<item><title>MJ Shannon’s Final Words During Conversation With Kris Jenner Revealed - E! Online</title><link>https://www.eonline.com/news/1438610/kris-jenners-mom-mj-shannons-death-final-words-revealed</link></item>
+<item><title>Lewis Hamilton Shares Sweet Moment With Kim Kardashian’s Kids at F1 - E! Online</title><link>https://www.eonline.com/news/1438646/lewis-hamilton-helps-kim-kardashians-kids-sit-in-drivers-seat-at-f1-race</link></item>
+<item><title>Is Khloe Kardashian Jealous of Kim Kardashian&amp;#39;s Relationship? She Says - E! Online</title><link>https://www.eonline.com/news/1438603/khloe-kardashian-not-jealous-of-kim-kardashian-dating-lewis-hamilton</link></item>
+<item><title>Kendall Jenner Reacts to Rumors She Dated Lewis Hamilton - E! Online</title><link>https://www.eonline.com/news/1438587/kim-kardashians-sister-kendall-jenner-slams-lewis-hamilton-dating-rumors</link></item>
+<item><title>Kourtney Kardashian Fires Back at Sisters Over Travis Barker Admission - E! Online</title><link>https://www.eonline.com/news/1438581/kourtney-kardashian-reacts-to-sisters-talk-on-time-with-her-travis-barker</link></item>
+<item><title>How Scott Disick, Kourtney Kardashian&amp;#39;s Kids Feel About Him Dating - E! Online</title><link>https://www.eonline.com/news/1438554/how-scott-disick-kourtney-kardashians-kids-feel-about-his-dating-life</link></item>
+<item><title>Timothée Chalamet Details Palm Springs Thanksgiving With Kylie Jenner - E! Online</title><link>https://www.eonline.com/news/1438516/timothee-chalamet-spent-thanksgiving-with-kylie-jenner-in-palm-springs</link></item>
+<item><title>Kim Kardashian Proves Her Kids Are Growing Fast in Thanksgiving Pics - E! Online</title><link>https://www.eonline.com/news/1438514/kim-kardashians-kids-saint-chicago-psalm-pose-in-thanksgiving-photos</link></item>
+<item><title>Kylie Jenner Details &amp;quot;Crimson Chin&amp;quot; Insecurities Before Lip Fillers - E! Online</title><link>https://www.eonline.com/news/1438499/kylie-jenner-details-crimson-chin-insecurities-before-lip-fillers</link></item>
+<item><title>Travis Barker Shares Sweet Way Son Rocky, 3, is His Literal Mini-Me - E! Online</title><link>https://www.eonline.com/news/1438453/travis-barker-says-how-his-kourtney-kardashians-son-rocky-is-his-mini-me</link></item>
+<item><title>Inside the Kardashian-Jenner Family&amp;#39;s Thanksgiving 2026 Celebration - E! Online</title><link>https://www.eonline.com/news/1438422/how-the-kardashian-jenners-celebrated-thanksgiving-2026</link></item>
+<item><title>Khloe Kardashian Is &amp;quot;Down&amp;quot; for Lavender Marriage Amid Celibacy - E! Online</title><link>https://www.eonline.com/news/1438432/khloe-kardashian-reveals-shes-down-for-a-lavender-marriage</link></item>
+<item><title>Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated) - The War Zone</title><link>https://www.twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter</link></item>
+<item><title>Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair - The War Zone</title><link>https://www.twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair</link></item>
+<item><title>Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat? - The War Zone</title><link>https://www.twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat</link></item>
+<item><title>Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment - The War Zone</title><link>https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment</link></item>
+<item><title>German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan - The War Zone</title><link>https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan</link></item>
+<item><title>Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span - The War Zone</title><link>https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span</link></item>
+<item><title>Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics - The War Zone</title><link>https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics</link></item>
+<item><title>Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat - The War Zone</title><link>https://www.twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat</link></item>
+<item><title>EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark - The War Zone</title><link>https://www.twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark</link></item>
+<item><title>Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons - The War Zone</title><link>https://www.twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons</link></item>
+<item><title>Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners - The War Zone</title><link>https://www.twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners</link></item>
+<item><title>Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators - The War Zone</title><link>https://www.twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators</link></item>
+<item><title>Air Force Gives Sobering Details On Sentinel ICBM Program’s Dramatically Ballooning Cost - The War Zone</title><link>https://www.twz.com/nuclear/air-force-gives-sobering-details-on-sentinel-icbm-programs-dramatically-ballooning-cost</link></item>
+<item><title>Oil Tankers Face New Threat In Northern Persian Gulf - The War Zone</title><link>https://www.twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf</link></item>
+<item><title>Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test - The War Zone</title><link>https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test</link></item>
+<item><title>Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims - The War Zone</title><link>https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims</link></item>
+<item><title>We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch - The War Zone</title><link>https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight</link></item>
+<item><title>Russia’s New Geran-5K “Pelargonia” Heavy-Warhead Jet Drone Reportedly Used Against Kherson Bridge - The War Zone</title><link>https://www.twz.com/air/russias-new-geran-5k-pelargonia-heavy-warhead-jet-drone-reportedly-used-against-kherson-bridge</link></item>
+<item><title>MQ-9 Reaper Back In Production After Heavy Losses, New Variant In Development - The War Zone</title><link>https://www.twz.com/news-features/mq-9-reaper-is-back-into-production-after-heavy-losses-new-variant-in-development</link></item>
+<item><title>USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program - The War Zone</title><link>https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program</link></item>
+<item><title>Upgraded Tiger Mk III May Be This Attack Helicopter’s Last Roll Of The Dice - The War Zone</title><link>https://www.twz.com/air/upgraded-tiger-mk-iii-may-be-this-attack-helicopters-last-roll-of-the-dice</link></item>
+<item><title>Carrier Tracker December 14, 2026: USS George Washington Returns Home To Japan - The War Zone</title><link>https://www.twz.com/sea/navys-only-forward-deployed-carrier-uss-george-washington-returns-to-japan-after-combat-ops-against-iran</link></item>
+<item><title>F-15EX Ordered FQ-44 To Fire AIM-120 At Live Target In Major Milestone For CCA Drone Program - The War Zone</title><link>https://www.twz.com/air/f-15ex-ordered-fq-44-to-fire-aim-120-at-live-target-in-major-milestone-for-cca-drone-program</link></item>
+<item><title>The Story Of The Next Generation Air Dominance Program That Gave Birth To The F-47 From Its Creator - The War Zone</title><link>https://www.twz.com/air/the-story-of-the-next-generation-air-dominance-program-that-gave-birth-to-the-f-47-from-its-creator</link></item>
+<item><title>Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns - The War Zone</title><link>https://www.twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns</link></item>
+<item><title>China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters - The War Zone</title><link>https://www.twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters</link></item>
+<item><title>Ohio Subs, E-6B Jets Move To New Navy Fleet Focused Entirely On Nuclear Deterrence - The War Zone</title><link>https://www.twz.com/sea/ohio-subs-e-6b-jets-move-to-new-navy-fleet-focused-entirely-on-nuclear-deterrence</link></item>
+<item><title>F-15s Could Carry A Whopping 70 Laser-Guided Rockets With New Adapters - The War Zone</title><link>https://www.twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters</link></item>
+<item><title>Skip to main content - Grub Street</title><link>http://www.grubstreet.com/#main-content</link></item>
+<item><title>Café des Artistes Has Found Its New Chef - Grub Street</title><link>https://www.grubstreet.com/article/cafe-des-artistes-new-chef-robert-mendoza.html</link></item>
+<item><title>Inside the Respocalypse - Grub Street</title><link>https://www.grubstreet.com/article/resy-total-outage.html</link></item>
+<item><title>Grub Street’s 20 Most-Read Stories of 2026 - Grub Street</title><link>https://www.grubstreet.com/2026/12/grub-street-top-20-stories-2026.html</link></item>
+<item><title>Mincemeat Has Come to New York - Grub Street</title><link>https://www.grubstreet.com/article/mincemeat-pies-for-christmas-nyc.html</link></item>
+<item><title>They Were Downtown’s Favorite Chef Couple. Then They Broke Up. - Grub Street</title><link>https://www.grubstreet.com/article/bistrot-ha-chefs-sadie-mae-burns-anthony-ha-breakup.html</link></item>
+<item><title>‘Everyone Knows My Seat’ - Grub Street</title><link>https://www.grubstreet.com/article/new-york-restaurant-super-regulars.html</link></item>
+<item><title>Chef Rasika Venkatesa Loves When Other People Cook for Her - Grub Street</title><link>https://www.grubstreet.com/article/chef-rasika-venkatesa-mythily-restaurant-grub-street-diet.html</link></item>
+<item><title>‘It’s Not Feasible for Me to Even Think About Taking an Uber’ - Grub Street</title><link>https://www.grubstreet.com/article/restaurant-workers-late-night-subway-commutes.html</link></item>
+<item><title>He Sold Cookies From His Prison Cell. Now He’s Cooking the Food of His Family. - Grub Street</title><link>https://www.grubstreet.com/article/azooma-yemeni-supper-club-williamsburg.html</link></item>
+<item><title>Cafe Wands Is a No-Expense-Spared Coffee Clubhouse - Grub Street</title><link>https://www.grubstreet.com/article/cafe-wands-an-ambitious-new-cafe-opens-in-carroll-gardens.html</link></item>
+<item><title>Grace Byron Always Bags Up Leftovers - Grub Street</title><link>https://www.grubstreet.com/article/writer-grace-byron-grub-street-diet.html</link></item>
+<item><title>The Best Things We Ate and Drank in 2026 - Grub Street</title><link>https://www.grubstreet.com/article/best-new-food-nyc-2026.html</link></item>
+<item><title>The Best New Restaurants of 2026, Ranked - Grub Street</title><link>https://www.grubstreet.com/article/best-new-restaurants-nyc-2026.html</link></item>
+<item><title>Sushi Yoshitake Is Something Better Than Bromakase - Grub Street</title><link>https://www.grubstreet.com/article/sushi-yoshitake-opens-in-new-york-city.html</link></item>
+<item><title>Lit Hub Weekly: December 14 – 18, 2026 - Literary  Hub</title><link>https://lithub.com/lit-hub-weekly-december-14-18-2026/</link></item>
+<item><title>Lit Hub Daily: December 18, 2026 - Literary  Hub</title><link>https://lithub.com/lit-hub-daily-december-18-2026/</link></item>
+<item><title>The Award-Winning Novels of 2026 - Literary  Hub</title><link>https://lithub.com/the-award-winning-novels-of-2026/</link></item>
+<item><title>14 Great Queer Books from 2026 - Literary  Hub</title><link>https://lithub.com/14-great-queer-books-from-2026/</link></item>
+<item><title>Five Great Parenting Books That Go Beyond “How To” - Literary  Hub</title><link>https://lithub.com/five-great-parenting-books-that-go-beyond-how-to/</link></item>
+<item><title>Why A Confederacy of Dunces Remains More Relevant Than Ever - Literary  Hub</title><link>https://lithub.com/why-a-confederacy-of-dunces-remains-more-relevant-than-ever/</link></item>
+<item><title>How (and Why) to Stay Grounded When Making Art - Literary  Hub</title><link>https://lithub.com/how-and-why-to-stay-grounded-when-making-art/</link></item>
+<item><title>How Do You Write a Book About a Movie? - Literary  Hub</title><link>https://lithub.com/how-do-you-write-a-book-about-a-movie/</link></item>
+<item><title>These were the most popular books at the New York Public Library this year. - Literary  Hub</title><link>https://lithub.com/these-were-the-most-popular-books-at-the-new-york-public-library-this-year/</link></item>
+<item><title>Ornamental Art - Wrong Hands</title><link>https://wronghands1.com/2026/12/18/ornamental-art/</link></item>
+<item><title>Christmas Ornaments - Wrong Hands</title><link>https://wronghands1.com/tag/christmas-ornaments/</link></item>
+<item><title>Decorations - Wrong Hands</title><link>https://wronghands1.com/tag/decorations/</link></item>
+<item><title>E. T. A. Hoffmann - Wrong Hands</title><link>https://wronghands1.com/tag/e-t-a-hoffmann/</link></item>
+<item><title>Tchaikovsky - Wrong Hands</title><link>https://wronghands1.com/tag/tchaikovsky/</link></item>
+<item><title>The Nutcrakcer - Wrong Hands</title><link>https://wronghands1.com/tag/the-nutcrakcer/</link></item>
 </channel></rss>

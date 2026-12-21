@@ -2615,7 +2615,12 @@ Alzheimer's
 ancestress
 annotation
 anti-corporate
-
+mind reader
+psychohistory
+reclassification
+trilingual
+remorsefully
+remorsefulness
 
 
 `.trim().split('\n');
