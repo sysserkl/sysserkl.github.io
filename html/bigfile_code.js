@@ -368,7 +368,7 @@ function upload_a_bigfile(){
         if (!one_file){
             error='未发现文件';
         }
-        if (one_file.size>blmultiple*60*1024*1024){
+        if (one_file.size>blmultiple*200*1024*1024){
             error='文件太大：'+one_file.name+' '+one_file.size;  
         }
         if (error!==''){

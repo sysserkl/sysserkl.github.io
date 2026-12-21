@@ -3628,19 +3628,22 @@ function quote_ignore_ensentence_b(cstype,ops,show_console=false){
     }
 }
 
-function pure_words_menu_b(str_t){    
+function pure_words_menu_b(str_t,remove_words_without_sentence='ASK'){    
+    if (typeof remove_words_without_sentence=='string'){
+        remove_words_without_sentence='\''+remove_words_without_sentence+'\'';
+    }
     var group_list=[
-    ['纯单词+例句','pure_words_sentences_b();',true],
+    ['纯单词+例句','pure_words_sentences_b('+remove_words_without_sentence+');',true],
     ['纯单词+中文释义','pure_words_sentences_b(false,\'cnwords\');',true],
     ['导出正文为txt文件','save_today_words_b();',true],
     ];
     return menu_container_b(str_t,group_list,'');
 }
 
-function save_today_words_b(){
+function save_today_words_b(cstype=''){
     var blstr=document.getElementById('divhtml').innerText;
     var list_t=month_day_get_today_words_b();
-    string_2_txt_file_b(blstr,'today_words_'+list_t.join('_')+'.txt','txt');
+    string_2_txt_file_b(blstr,'tw_'+cstype+list_t.join('_')+'.txt','txt');
 }
 
 function month_day_get_today_words_b(){

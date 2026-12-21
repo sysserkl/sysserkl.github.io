@@ -105,17 +105,24 @@ function rnd_batch_today_words(cstype=''){
 }
 
 function set_today_words(cstype=''){
-    if (cstype==''){
-        var csdate = new Date();
-    } else {
-        var blstr=new Date().getFullYear()+'-'+document.getElementById('select_month_start').value+'-'+document.getElementById('select_day_start').value;
-        if (cstype=='prev'){
-            var csdate =previous_day_b(blstr,1,false);
-        } else {//next
-            var csdate =next_day_b(blstr,1,false);
+    if (typeof cstype == 'string'){
+        if (cstype==''){
+            var csdate = new Date();
+        } else {
+            var blstr=new Date().getFullYear()+'-'+document.getElementById('select_month_start').value+'-'+document.getElementById('select_day_start').value;
+            if (cstype=='prev'){
+                var csdate =previous_day_b(blstr,1,false);
+            } else {//next
+                var csdate =next_day_b(blstr,1,false);
+            }
         }
+    } else if (typeof cstype == 'object'){
+        var csdate=cstype;
+    } else {
+        console.log('错误格式',cstype);
+        return;
     }
-    
+        
     months_days_today_words(csdate.getMonth()+1,csdate.getDate());
     option_days_today_words('select_day_start',csdate.getMonth()+1,csdate.getDate());
     option_days_today_words('select_day_end',csdate.getMonth()+1,csdate.getDate());
@@ -151,7 +158,7 @@ function option_days_today_words(csid,csm,csday=''){
     }
 }
 
-function menu_today_words(){
+function menu_today_words(cstype){
     var str_t=klmenu_hide_b('');
     var klmenu1=[];
 
@@ -162,30 +169,110 @@ function menu_today_words(){
     klmenu1.push(menu_container_b(str_t,group_list,'显示生词：'));
     
     klmenu1.push(menu_container_b(str_t,en_sentence_menu_generate_b(),''));
-    klmenu1.push(pure_words_menu_b(str_t));
+    klmenu1.push(pure_words_menu_b(str_t,(cstype=='ws'?false:'ASK')));
 
     document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'🗓','24rem','1rem','1rem','60rem'),'','0rem')+' ');
     if (!ismobile_b()){
         klmenu_check_b('span_source_en_b',true);
     }    
-    klmenu_check_b('span_show_en_sentence_b',true);
+    
+    if (cstype=='wd'){
+        klmenu_check_b('span_split_en_definitions_b',true);
+    } else {
+        klmenu_check_b('span_show_en_sentence_b',true);
+    }
 }
 
 function init_today_words(){
+    function sub_init_today_words_wait(){
+        if (bltimes>15){
+            console.log('失败，等待次数',bltimes);
+            return;
+        }
+        let new_content=document.getElementById('divhtml').innerText;
+        if (old_content!==new_content){
+            old_content=new_content;
+            bltimes=bltimes+1;
+            setTimeout(sub_init_today_words_wait,1000);
+            return;
+        }
+        console.log('成功，等待次数',bltimes);
+        sub_init_today_words_save();
+    }
+    
+    function sub_init_today_words_save(){
+        switch (bltype){
+            case 'ws':
+                pure_words_sentences_b(false);
+                save_today_words_b(bltype+'_');
+                break;
+            case 'wd':
+                pure_words_sentences_b(false,'cnwords');
+                save_today_words_b(bltype+'_');
+                break;
+        }
+    }
+    
     function sub_init_today_words_fn(){
         character_2_icon_b('🗓️');
         local_storage_today_b('enwords_statistics',40,enwords.length,'/');
         words_count_enwords_b();
-        menu_today_words();
-        set_today_words();
+        menu_today_words(bltype);
+        set_today_words(bldate);
         enwords_mini_search_frame_form_b();
-        olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1]);    
+        olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1]);
+        if (bltype!==''){
+            old_content=document.getElementById('divhtml').innerText;
+            setTimeout(sub_init_today_words_wait,1000);
+        }
     }
     //-----------------------
+    let blm,bld,bltype;
+    [blm,bld,bltype]=args_today_words();
+    let bldate='';
+    if (blm!=='' && bld!==''){
+        bldate=validdate_b(date_2_ymd_b(false,'y')+'-'+blm+'-'+bld);        
+    }
+    let bltimes=0;
+    let old_content='';
+    
     enwords_mini_search_frame_style_b();
     top_bottom_arrow_b('div_top_bottom','',false,(ismobile_b()?'1.8rem':'1.4rem'),true,false,2);
     document.getElementById('span_batch_button_today_words').innerText='指定日期单词+随机单词'+rnd_cn_today_words_global[0]+'个+随机中文释义单词≤'+rnd_cn_today_words_global[1]+'个';
     words_searched_arr_global=[];  //全局变量 - 保留注释
 
     enwords_init_b(false,true,sub_init_today_words_fn);
+}
+
+function args_today_words(){
+    var blm='';
+    var bld='';
+    var bltype='';
+    //ws 单词+例句
+    //wd 单词+释义
+    var cskeys=href_split_b(location.href);
+    
+    if (cskeys.length>0 && cskeys[0]!==''){
+        //形如：.htm?s=english& - 保留注释
+        for (let one_key of cskeys){
+            one_key=one_key.trim();
+            if (one_key.substring(0,2)=='m='){
+                blm=one_key.substring(2,);
+            } else if (one_key.substring(0,2)=='d='){
+                bld=one_key.substring(2,);
+            }            
+        }
+    }
+    
+    if (cskeys.length>0 && cskeys[0]!==''){
+        //形如：.htm?s=english& - 保留注释
+        for (let one_key of cskeys){
+            one_key=one_key.trim();
+            if (one_key.substring(0,2)=='t='){
+                bltype=one_key.substring(2,);
+                break;
+            }
+        }
+    }
+    return [blm,bld,bltype];
 }
