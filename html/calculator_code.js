@@ -40,7 +40,7 @@ function init_calculator(){
 
 function portion_calculator(cstype='all'){
     var olis=document.querySelectorAll('ol#ol_calc li');    
-    var blcolor=hex2rgb_b(scheme_global['pink'],true);
+    var blcolor=hex2rgb_b(scheme_global['pink'],'str');
     switch(cstype){
         case '':
         case 'all':
@@ -73,7 +73,7 @@ function help_calculator(){
     'document.body.offsetHeight',
     'document.querySelector("ol").style.cssText',
     '"dog".length //string length',
-    'hex2rgb_b("#ff0000",true)',
+    'hex2rgb_b("#ff0000",\'str\')',
     'let a=3;let b=4;a+b',
     'location.href',
     'Math.max(3,45,6)',

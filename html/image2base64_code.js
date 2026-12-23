@@ -36,10 +36,10 @@ function split_result_klbase64(oimg){
 
 function split_data_get_klbase64(){
     var oimgs=document.querySelectorAll('img.img_split_klbase64');
-    var selected=hex2rgb_b(color_name2hex_b(scheme_global['a-hover']),true);
+    var selected=hex2rgb_b(color_name2hex_b(scheme_global['a-hover']),'str');
     for (let item of oimgs){
         var color_value=item.style.borderColor;
-        if (hex2rgb_b(color_value,true)==selected){
+        if (hex2rgb_b(color_value,'str')==selected){
             document.getElementById('textarea_base64_result').value=item.src;
             break;
         }

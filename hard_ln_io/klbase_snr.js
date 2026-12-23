@@ -720,7 +720,7 @@ function rnd_links_klsnews_b(cscount=0){
     //-----------------------
     var odiv2as=document.querySelectorAll('a.a_news_link');
     var list_t=[];
-    var bgcolor=hex2rgb_b(scheme_global['pink'],true);
+    var bgcolor=hex2rgb_b(scheme_global['pink'],'str');
     for (let blno=0,lent=odiv2as.length;blno<lent;blno++){
         if (odiv2as[blno].style.backgroundColor==bgcolor){continue;}
         list_t.push(blno);

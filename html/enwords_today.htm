@@ -44,9 +44,10 @@ mobile_style_enwc_b();
 <span class="aclick" onclick="set_today_words('next');">下一日</span>
 <span class="aclick" onclick="olds_words_batch_today_words();">已背单词</span>
 <label><input type="checkbox" id="check_js_wiki" />js_wiki</label>
+<label><input type="checkbox" id="check_recent_words_today" checked />最近记忆单词</label>
 <input type="hidden" id="input_search">
 <p>
-<span id="span_batch_button_today_words" class="aclick" onclick="olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1]);"></span>
+<span id="span_batch_button_today_words" class="aclick" onclick="olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1],document.getElementById('check_recent_words_today').checked);"></span>
 </p>
 </div>
 <div id="divhtml"></div>

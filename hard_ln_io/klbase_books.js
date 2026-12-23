@@ -461,7 +461,7 @@ function book_category_b(csid='',otherlists=[],cstag='',cstype=''){
         if (item==''){continue;}
         if (item=='📝' && blstr==''){continue;} //无临时摘要则不显示临时摘要图标，但 csbooklist_source_global 中书籍的 tag 中还有 📝 标记 - 保留注释
         if ((' '+cstag+' ').includes(' +'+item+' ') || (' '+cstag+' ').includes(' '+item+' ') && !cstag.includes('+')){
-            var redstr=' style="color:red;"';
+            var redstr=' style="color:'+scheme_global['a-hover']+';"';
         } else {
             var redstr='';
         }

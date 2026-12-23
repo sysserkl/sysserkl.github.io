@@ -242,6 +242,38 @@ function sync_tip_webpy_b() {
         : "点击此处编辑拼音";
 }
 
+//function render_panel_webpy_b() {
+    //const panel = ime_webpy_global.state.panel_el;
+    //if (!panel) return;
+
+    //// 缓冲为空：收起面板；有缓冲：面板保留，无候选也显示“无候选”
+    //if (!ime_webpy_global.state.pinyin_buf) {
+        //panel.style.display = "none";
+        //sync_tip_webpy_b();
+        //return;
+    //}
+    //panel.style.display = "block";
+    //sync_tip_webpy_b();
+
+    //const total_page = Math.max(1, Math.ceil(ime_webpy_global.state.candidates.length / ime_webpy_global.config.page_size));
+    //const page = ime_webpy_global.state.cur_page;
+    //const start = page * ime_webpy_global.config.page_size;
+    //const slice = ime_webpy_global.state.candidates.slice(start, start + ime_webpy_global.config.page_size);
+
+    //let html = `<div style="padding:2px 4px;font-size:12px;color:#666;">${ime_webpy_global.state.pinyin_buf}  ${page + 1}/${total_page}</div>`;
+    //if (ime_webpy_global.state.candidates.length === 0) {
+        //html += `<div style="padding:3px 6px;color:#aaa;">无候选</div>`;
+    //} else {
+        //slice.forEach((word, off) => {
+            //const real_idx = start + off;
+            //const cls = real_idx === ime_webpy_global.state.active_idx ? "background:#e6f2ff;" : "";
+            //html += `<div class="ime-cand-item" data-idx="${real_idx}" style="padding:3px 6px;cursor:pointer;${cls}">${off + 1}. ${word}</div>`;
+        //});
+    //}
+    //panel.innerHTML = html;
+    //bind_panel_event_webpy_b();
+//}
+
 function render_panel_webpy_b() {
     const panel = ime_webpy_global.state.panel_el;
     if (!panel) return;
@@ -260,14 +292,20 @@ function render_panel_webpy_b() {
     const start = page * ime_webpy_global.config.page_size;
     const slice = ime_webpy_global.state.candidates.slice(start, start + ime_webpy_global.config.page_size);
 
-    let html = `<div style="padding:2px 4px;font-size:12px;color:#666;">${ime_webpy_global.state.pinyin_buf}  ${page + 1}/${total_page}</div>`;
+    // 使用 scheme_global 变量替换硬编码颜色
+    // 顶部拼音和页码：使用次要文本颜色，确保在暗/亮模式下都能看清
+    let html = `<div style="padding:2px 4px;font-size:12px;color:${scheme_global['textSecondary']};">${ime_webpy_global.state.pinyin_buf}  ${page + 1}/${total_page}</div>`;
+    
     if (ime_webpy_global.state.candidates.length === 0) {
-        html += `<div style="padding:3px 6px;color:#aaa;">无候选</div>`;
+        // 无候选提示：使用次要文本颜色
+        html += `<div style="padding:3px 6px;color:${scheme_global['textSecondary']};">无候选</div>`;
     } else {
         slice.forEach((word, off) => {
             const real_idx = start + off;
-            const cls = real_idx === ime_webpy_global.state.active_idx ? "background:#e6f2ff;" : "";
-            html += `<div class="ime-cand-item" data-idx="${real_idx}" style="padding:3px 6px;cursor:pointer;${cls}">${off + 1}. ${word}</div>`;
+            // 选中项高亮：使用 highlight 变量，暗色模式下为深邃背景，亮色模式下为浅色背景
+            const cls = real_idx === ime_webpy_global.state.active_idx ? `background:${scheme_global['highlight']};` : "";
+            // 候选项：确保文字颜色跟随主题
+            html += `<div class="ime-cand-item" data-idx="${real_idx}" style="padding:3px 6px;cursor:pointer;color:${scheme_global['color']};${cls}">${off + 1}. ${word}</div>`;
         });
     }
     panel.innerHTML = html;
@@ -701,17 +739,43 @@ function hint_webpy_b(){
 function style_webpy_b(){
     //if (typeof ime_webpy_global !== 'undefined'){return;}
     console.log('执行','style_webpy_b');
-    let list_t=[
-    '.span_tip_webpy_b {font-size: 14px; color: #336; cursor: pointer; display: inline-block; padding: 4px 8px; border-radius: 6px; background: #eef2fb; }',
-    '.span_tip_webpy_b:hover { background: #e2eafb;  }',
-    '.pinyin-edit {font-size: 14px; padding: 4px 8px; border: 1px solid #88a; border-radius: 6px; outline: none; display: none; width: 220px; }',
-    '.div_panel_webpy_b {border: 1px solid #e6e8ec; background: #fafbfc; border-radius: 10px; padding: 10px; min-height: 48px; display: none; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }',
-    '.div_panel_webpy_b .ime-cand-item {padding: 6px 12px; cursor: pointer; font-size: 15px; background: #fff; border: 1px solid #e2e6ec; border-radius: 8px; }',
-    '.div_panel_webpy_b .ime-cand-item:hover { background: #eef6ff;  }',
-    '.div_hint_webpy_b {color: #6b7280; font-size: 13px; margin-top: 16px; line-height: 1.8; }',
-    '.div_hint_webpy_b code {background: #f1f3f7; border-radius: 4px; padding: 1px 5px; font-size: 12px; }',
-    '.div_hotkey_log_webpy_b {margin-top: 12px; font-size: 12px; color: #8a9099; }',
-    ];    
+    //let list_t=[
+    //'.span_tip_webpy_b {font-size: 14px; color: #336; cursor: pointer; display: inline-block; padding: 4px 8px; border-radius: 6px; background: #eef2fb; }',
+    //'.span_tip_webpy_b:hover { background: #e2eafb;  }',
+    //'.pinyin-edit {font-size: 14px; padding: 4px 8px; border: 1px solid #88a; border-radius: 6px; outline: none; display: none; width: 220px; }',
+    //'.div_panel_webpy_b {border: 1px solid #e6e8ec; background: #fafbfc; border-radius: 10px; padding: 10px; min-height: 48px; display: none; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }',
+    //'.div_panel_webpy_b .ime-cand-item {padding: 6px 12px; cursor: pointer; font-size: 15px; background: #fff; border: 1px solid #e2e6ec; border-radius: 8px; }',
+    //'.div_panel_webpy_b .ime-cand-item:hover { background: #eef6ff;  }',
+    //'.div_hint_webpy_b {color: #6b7280; font-size: 13px; margin-top: 16px; line-height: 1.8; }',
+    //'.div_hint_webpy_b code {background: #f1f3f7; border-radius: 4px; padding: 1px 5px; font-size: 12px; }',
+    //'.div_hotkey_log_webpy_b {margin-top: 12px; font-size: 12px; color: #8a9099; }',
+    //];    
+
+
+// 假设 scheme_generation_b() 已经执行完毕，scheme_global 已生成
+
+let list_t = [
+    `.span_tip_webpy_b {font-size: 14px; color: ${scheme_global['textSecondary']}; cursor: pointer; display: inline-block; padding: 4px 8px; border-radius: 6px; background: ${scheme_global['skyblue']}; }`,
+    
+    // 提示标签悬停：使用修复后的 highlight
+    `.span_tip_webpy_b:hover { background: ${scheme_global['highlight']}; }`,
+    
+    `.pinyin-edit {font-size: 14px; padding: 4px 8px; border: 1px solid ${scheme_global['shadow']}; border-radius: 6px; outline: none; display: none; width: 220px; color: ${scheme_global['color']}; background: ${scheme_global['background']}; }`,
+    
+    `.div_panel_webpy_b {border: 1px solid ${scheme_global['shadow']}; background: ${scheme_global['menubg']}; border-radius: 10px; padding: 10px; min-height: 48px; display: none; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }`,
+    
+    `.div_panel_webpy_b .ime-cand-item {padding: 6px 12px; cursor: pointer; font-size: 15px; background: ${scheme_global['background']}; border: 1px solid ${scheme_global['shadow']}; border-radius: 8px; color: ${scheme_global['color']}; }`,
+    
+    // 候选词项悬停：使用修复后的 highlight，暗色模式下会呈现深邃的暗蓝色/暗红色，文字清晰可见
+    `.div_panel_webpy_b .ime-cand-item:hover { background: ${scheme_global['highlight']}; }`,
+    
+    `.div_hint_webpy_b {color: ${scheme_global['textSecondary']}; font-size: 13px; margin-top: 16px; line-height: 1.8; }`,
+    
+    `.div_hint_webpy_b code {background: ${scheme_global['button']}; border-radius: 4px; padding: 1px 5px; font-size: 12px; }`,
+    
+    `.div_hotkey_log_webpy_b {margin-top: 12px; font-size: 12px; color: ${scheme_global['textSecondary']}; }`,
+];
+
     style_generate_b(list_t,true);
 }
 
@@ -780,8 +844,8 @@ function button_generate_webpy_b(event,input_query_str,div_id){
     let bljg=`
 <div>
 <span class="span_tip_webpy_b">点击此处编辑拼音</span>
-<span class="oblong_box" style="color:red;" onclick="move_webpy_b('${div_id}',this);">✥​</span>
-<span class="oblong_box" style="color:red;" onclick="destroy_webpy_b();">✕</span>
+<span class="oblong_box" style="color:${scheme_global['a-hover']};" onclick="move_webpy_b('${div_id}',this);">✥​</span>
+<span class="oblong_box" style="color:${scheme_global['a-hover']};" onclick="destroy_webpy_b();">✕</span>
 <input type="text" class="pinyin-edit" autocomplete="off">
 </div>
 <div class="div_panel_webpy_b"></div>

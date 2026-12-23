@@ -89,8 +89,8 @@ function menu_klwebsites(change_no=false){
 }
 
 function qr_table_2_js_klwebsites(){
-    var qrfcolor='black';
-    var qrbcolor='white';
+    var qrfcolor=scheme_global['color'];
+    var qrbcolor=scheme_global['background'];
     var f_rgb='rgb('+hex2rgb_b(qrfcolor).join(', ')+')'; //,后有空格 - 保留注释
     var b_rgb='rgb('+hex2rgb_b(qrbcolor).join(', ')+')';
     var result_t=[];
@@ -495,25 +495,63 @@ function selenium_show_hide_klwebsites(){
     }
 }
 
+//function one_link_klwebsites(cshref,csxl,csnumber,is_selenium_site,ico_type){
+    //var bljg='<a href="'+cshref+'" target=_blank class="a_oblong_box"';
+    //if (today_clicked_websites_global.has(cshref)){
+        //bljg=bljg+' style="background-color: '+scheme_global['pink']+';"';    
+    //} else if (is_selenium_site){
+        //bljg=bljg+' style="color:'+scheme_global['buttonText']+';background-color: '+scheme_global['button']+';"';
+    //}
+    //bljg=bljg+' onclick="recent_websites_b(this);">';
+    
+    //var sitename_t=sites_all_global[csxl][1];
+
+    //if (sites_all_global[csxl][3]<=1 && csnumber>1){
+        //bljg=bljg+'<font color='+scheme_global["a-hover"]+'>'+sitename_t+'</font>';
+    //} else if (sites_all_global[csxl][3]>25 && csnumber>-1){
+        //bljg=bljg+'<font color='+scheme_global["memo"]+'>'+sitename_t+'</font>';
+    //} else {
+        //bljg=bljg+sitename_t;
+    //}
+    
+    //bljg=bljg+icon_websites_b(cshref,ico_type)+'</a>';
+    //if (sites_all_global[csxl][2].includes('登陆')){
+        //bljg=bljg+'🚪';
+    //}
+    //if (cshref.includes('//weixin.qq.com/r/')){
+        //bljg=bljg+'🐧';
+    //}
+    //return bljg+' ';
+//}
+
 function one_link_klwebsites(cshref,csxl,csnumber,is_selenium_site,ico_type){
+    var isDark = scheme_global['dark_mode']!=='';
     var bljg='<a href="'+cshref+'" target=_blank class="a_oblong_box"';
     if (today_clicked_websites_global.has(cshref)){
-        bljg=bljg+' style="background-color: '+scheme_global['pink']+';"';    
+        // 已点击：深色用低亮绿底+浅字，亮色保持 pink
+        bljg=bljg+' style="'
+            + (isDark
+                ? 'background-color:'+scheme_global['menu_active']+';color:'+scheme_global['a']+';'
+                : 'background-color: '+scheme_global['pink']+';')
+            +'"';
     } else if (is_selenium_site){
-        bljg=bljg+' style="background-color: '+scheme_global['button']+';"';
+        // selenium站：按钮深底浅字（两模式都OK，不动）
+        bljg=bljg+' style="color:'+scheme_global['buttonText']+';background-color: '+scheme_global['button']+';"';
     }
     bljg=bljg+' onclick="recent_websites_b(this);">';
-    
+
     var sitename_t=sites_all_global[csxl][1];
 
     if (sites_all_global[csxl][3]<=1 && csnumber>1){
-        bljg=bljg+'<font color=red>'+sitename_t+'</font>';
+        // 低频站名：深色用链接蓝 a，亮色用 a-hover
+        bljg=bljg+'<font color='+(isDark?scheme_global['a']:scheme_global["a-hover"])+'>'+sitename_t+'</font>';
     } else if (sites_all_global[csxl][3]>25 && csnumber>-1){
-        bljg=bljg+'<font color=gray>'+sitename_t+'</font>';
+        // 高频站名：深色用 textSecondary（比memo更亮更清晰），亮色用 memo
+        bljg=bljg+'<font color='+(isDark?scheme_global['textSecondary']:scheme_global["memo"])+'>'+sitename_t+'</font>';
     } else {
         bljg=bljg+sitename_t;
     }
-    
+
     bljg=bljg+icon_websites_b(cshref,ico_type)+'</a>';
     if (sites_all_global[csxl][2].includes('登陆')){
         bljg=bljg+'🚪';

@@ -6,75 +6,12 @@
 <script>
 klbase_addons_import_js_b(['css'],[],[],['tdgame_code.js']);
 </script>
+<script>
+css_root_style_b('18','14',['base'],[],1);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <title>🏰 Tower Defense</title>
-<style>
-    * { box-sizing: border-box; }
-    body {
-        margin: 0;
-        font-family: system-ui, "Segoe UI", Arial, sans-serif;
-        background: #f5f6f8;
-        color: #1f2937;
-        display: flex;
-        gap: 16px;
-        padding: 16px;
-        max-width: 1100px;
-        margin-inline: auto;
-    }
-    #stage { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; min-width: 0; }
-    canvas {
-        background: #ffffff;
-        border: 1px solid #9ca3af;
-        border-radius: 6px;
-        cursor: crosshair;
-        width: 100%;
-        height: auto;
-        aspect-ratio: 3 / 2;
-        touch-action: manipulation;
-        display: block;
-    }
-    #hud { display: flex; flex-wrap: wrap; gap: 10px 18px; font-size: 15px; }
-    #hud b { color: #b45309; }
-    #side { width: 230px; flex: 0 0 230px; display: flex; flex-direction: column; gap: 12px; }
-    .panel {
-        background: #ffffff;
-        border: 1px solid #d1d5db;
-        border-radius: 6px;
-        padding: 12px;
-    }
-    .panel h3 { margin: 0 0 8px; font-size: 14px; color: #374151; }
-    button {
-        background: #e5e7eb;
-        color: #1f2937;
-        border: 1px solid #9ca3af;
-        border-radius: 4px;
-        padding: 10px 10px;
-        font-size: 13px;
-        cursor: pointer;
-        width: 100%;
-        margin-bottom: 6px;
-    }
-    button:last-child { margin-bottom: 0; }
-    button:hover { background: #d1d5db; }
-    button.primary { background: #2563eb; border-color: #1d4ed8; color: #ffffff; }
-    button.danger { background: #dc2626; border-color: #b91c1c; color: #ffffff; }
-    .tower-btn.active { outline: 2px solid #f59e0b; }
-    .row { display: flex; justify-content: space-between; font-size: 13px; margin: 4px 0; }
-    #msg { min-height: 18px; font-size: 12px; color: #dc2626; }
-    .tip { font-size: 12px; color: #4b5563; line-height: 1.6; }
 
-    /* Phone / narrow screens: stack vertically, full width */
-    @media (max-width: 768px) {
-        body { flex-direction: column; gap: 12px; padding: 12px; }
-        #side { width: 100%; flex: 1 1 auto; }
-        #hud { font-size: 14px; }
-        .tower-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
-        .tower-grid .tower-btn { margin-bottom: 0; }
-    }
-    @media (min-width: 769px) {
-        .tower-grid { display: flex; flex-direction: column; }
-    }
-</style>
 </head>
 <body>
 <div id="stage">
@@ -115,6 +52,7 @@ klbase_addons_import_js_b(['css'],[],[],['tdgame_code.js']);
 </div>
 
 <script>
+css_generate_tdgame();
 /* ================= Basic constants ================= */
 const COLS = 15, ROWS = 10, CELL = 36;
 const canvas = document.getElementById('game');

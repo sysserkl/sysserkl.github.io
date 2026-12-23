@@ -27,27 +27,146 @@ function color_name2hex_b(csname,is_unique=false){
 
 function scheme_div_b(){
     Object.entries(scheme_global).forEach(([key, value]) => {
+        if (value==''){return;}
         var hsl=rgb2hsl_b(value);
+        if (hsl['h']==undefined){return;}
+        //在 forEach 中，return 就相当于 continue
+        
         document.write('<div style="background-color:'+value+';"><span style="color:black;background-color:white;padding-right:0.5rem;">scheme_global["'+key+'"]: "'+value+'", rgb: '+hex2rgb_b(value)+' hsl: '+hsl['h'].toFixed(4)+' '+hsl['s'].toFixed(4)+' '+hsl['l'].toFixed(4)+'</span></div>');
     });
 }
 
-function scheme_generation_b(is_dark_mode=true){
+function convert_2_py_theme_b(cstype){
+    // 压暗颜色
+    function sub_convert_2_py_theme_b_darken(hex, ratio) {
+        const [r, g, b] = hex2rgb_b(hex);
+        return rgb2hex_b(Math.round(r * ratio), Math.round(g * ratio), Math.round(b * ratio));
+    }
+
+    // 计算亮度
+    function sub_convert_2_py_theme_b_luminance(hex) {
+        const [r, g, b] = hex2rgb_b(hex);
+        return 0.299 * r + 0.587 * g + 0.114 * b;
+    }
+    
+    let input=dark_theme_get_b(cstype);
+    const vars = {};
+    input.split('\n').forEach(line => {
+        const m = line.match(/(--[\w-]+):\s*(#[\da-fA-F]{6});/);
+        if (m) {
+            vars[m[1]] = m[2];
+        }
+    });
+
+    const bg = vars['--dk-bg'];
+    const hover = vars['--dk-hover'];
+    
+    const ttk_pressed = sub_convert_2_py_theme_b_darken(hover, 0.6);
+    const disabled_fg = sub_convert_2_py_theme_b_luminance(bg) < 128 ? '#8a8a8a' : '#b8b8b8';
+
+    const out = {
+        bg: bg,
+        fg: vars['--dk-text-hi'],
+        entry_bg: vars['--dk-bg-3'],
+        entry_fg: vars['--dk-text'],
+        insert: vars['--dk-link-2'],
+        select_bg: vars['--dk-focus'],
+        select_fg: vars['--dk-text-hi'],
+        relief: 'sunken',
+        ttk_bg: vars['--dk-bg-2'],
+        ttk_field: vars['--dk-bg-3'],
+        ttk_border: vars['--dk-line'],
+        ttk_hover: hover,
+        ttk_pressed: ttk_pressed,
+        disabled_fg: disabled_fg
+    };
+
+    const maxKeyLen = Math.max(...Object.keys(out).map(k => k.length));
+    let bljg=Object.entries(out)
+        .map(([k, v]) => {
+            const spaces = ' '.repeat(maxKeyLen - k.length + 3);
+            return `    "${k}":${spaces}"${v}",`;
+        })
+        .join('\n');
+        
+    bljg=`def get_theme():
+    #根据 klbase_css.js convert_2_py_theme_b() 函数生成 - 保留注释
+    return {
+${bljg}
+    }
+`;
+    return bljg;
+}
+
+function dark_theme_get_b(cstype){
+    //保持1行1个颜色设置 - 保留注释
+    switch (cstype){
+        case 'dark':
+            return `{
+--dk-bg:      #0f1115;
+--dk-bg-2:    #16191f;
+--dk-bg-3:    #1b1e24;
+--dk-line:    #2a2d34;
+--dk-line-2:  #3a3e47;
+--dk-text:    #e6e6e6;
+--dk-text-hi: #ffffff;
+--dk-link:    #7cb7ff;
+--dk-link-2:  #9fb4d8;
+--dk-visited: #b58cff;
+--dk-hover:   #2b3a52;
+--dk-focus:   #4a6fa5;
+--dk-warn-bg: #241a1a;
+--dk-warn-fg: #ffd7d7;
+--dk-warn-ln: #5a2a2a;
+}`;
+            break;
+        case 'grey':
+            return `{
+--dk-bg:        #2f2f31;
+--dk-bg-2:      #38383c;
+--dk-bg-3:      #464646;
+--dk-line:      #50505a;
+--dk-line-2:    #5a5a61;
+--dk-text:      #eeeeee;
+--dk-text-hi:   #ffffff;
+--dk-link:      #7cb7ff;
+--dk-link-2:    #b9bab8;
+--dk-visited:   #b58cff;
+--dk-hover:     #5a5a61;
+--dk-focus:     #12609c;
+--dk-warn-bg:   #241a1a;
+--dk-warn-fg:   #ffd7d7;
+--dk-warn-ln:   #5a2a2a;
+}`;
+            break;
+    }
+}
+
+function scheme_generation_b(color_theme='grey',if_not_qt_empty_theme=false,write2global=true){
+    if (if_not_qt_empty_theme && !is_qt_b()){
+        color_theme='';
+    }
+    
     if (typeof scheme_global == 'undefined'){
         console.log('初始化', 'scheme_global');
         scheme_global={};
     }
+
+    let scheme_dict={};
+    if (write2global){
+        scheme_dict=scheme_global;
+    }
     
-    if (!scheme_global['color'] || scheme_global['color']==''){
-        if (is_dark_mode){
-            scheme_global={
-            'color':'#eeeeee',
-            'background':'#111111',
-            'a':'#6699ff',
-            'a-hover':'#ff6666',
-            };        
+    if (!scheme_dict['color'] || scheme_dict['color']==''){
+        if (color_theme!==''){
+            let blstr=dark_theme_get_b(color_theme);
+            //scheme_dict={};
+            scheme_dict['color']=blstr.match(/^--dk-text:\s+(.*);$/m)[1];   //[ "--dk-text:      #eeeeee;", "#eeeeee;" ]
+            scheme_dict['background']=blstr.match(/^--dk-bg:\s+(.*);$/m)[1];
+            scheme_dict['a']=blstr.match(/^--dk-link:\s+(.*);$/m)[1];
+            scheme_dict['a-hover']=blstr.match(/^--dk-hover:\s+(.*);$/m)[1];
         } else {
-            scheme_global={
+            scheme_dict={
             'color':'black',
             'background':'white',
             'a':'#0707bb',
@@ -55,29 +174,136 @@ function scheme_generation_b(is_dark_mode=true){
             };
         }
     }
-    var fcolor=hex2rgb_b(scheme_global['color']);
-    var bcolor=hex2rgb_b(scheme_global['background']);
+
+    scheme_dict['dark_mode']=color_theme;
     
+    var fcolor=hex2rgb_b(scheme_dict['color']);
+    var bcolor=hex2rgb_b(scheme_dict['background']);
+
     //中等灰度 - 保留注释
-    scheme_global['memo']=rgb2hex_b(parseInt(fcolor[0]/2+bcolor[0]/2),parseInt(fcolor[1]/2+bcolor[1]/2),parseInt(fcolor[2]/2+bcolor[2]/2));
+    scheme_dict['memo']=rgb2hex_b(parseInt(fcolor[0]/2+bcolor[0]/2),parseInt(fcolor[1]/2+bcolor[1]/2),parseInt(fcolor[2]/2+bcolor[2]/2));
 
-    var memohsl=rgb2hsl_b(scheme_global['memo']);
-    var bghsl=rgb2hsl_b(scheme_global['background']);
-    //3个灰度色 - 保留注释
-    scheme_global['shadow']=hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*1.35)});
-    scheme_global['button']=hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*1.85)});
-    scheme_global['menubg']=hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*2)});
+    var memohsl = rgb2hsl_b(scheme_dict['memo']);
+    var bghsl   = rgb2hsl_b(scheme_dict['background']);
 
-    //3个加亮色 - 保留注释
-    scheme_global['skyblue']=hsl2hex_b({'h':Math.abs(0.5-bghsl['h']),'s':Math.abs(0.5-bghsl['s']),'l':bghsl['l']*0.9});
-    scheme_global['pink']=hsl2hex_b({'h':1-bghsl['h'],'s':1-bghsl['s'],'l':bghsl['l']*0.9});
-    scheme_global['selection']=hsl2hex_b({'h':Math.min(1,bghsl['h']+0.17),'s':1-bghsl['s'],'l':bghsl['l']*0.65});
+    // 3个灰度色（dark 下 button/menubg 不再“越乘越白”）
+    if (color_theme!=='') {
+        // dark：控件介于 background 与 memo 之间，而不是 memo 之上
+        scheme_dict['shadow'] = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':bghsl['l']*1.25});          // ~#3a3a3c
+        scheme_dict['button'] = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':(bghsl['l']+memohsl['l'])/2}); // ~#5c5c5f
+        scheme_dict['menubg'] = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':memohsl['l']*0.95});          // ~#878789 再降一点
+    } else {
+        scheme_dict['shadow']  = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*1.35)});
+        scheme_dict['button']  = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*1.85)});
+        scheme_dict['menubg']  = hsl2hex_b({'h':memohsl['h'],'s':memohsl['s'],'l':Math.min(1,memohsl['l']*2)});
+    }
+
+    // --- 修复 skyblue 和 pink 在暗色模式下变黑的问题 ---
+    if (color_theme!=='') {
+        // 暗色模式：提高亮度，使其比背景色稍亮，呈现深邃的彩色
+        scheme_dict['skyblue'] = hsl2hex_b({
+            'h': Math.abs(0.5 - bghsl['h']),
+            's': Math.abs(0.5 - bghsl['s']),
+            'l': Math.min(1, bghsl['l'] * 1.8) // 提高亮度系数
+        });
+        scheme_dict['pink'] = hsl2hex_b({
+            'h': 1 - bghsl['h'],
+            's': 1 - bghsl['s'],
+            'l': Math.min(1, bghsl['l'] * 1.8) // 提高亮度系数
+        });
+        scheme_dict['selection'] = hsl2hex_b({
+            'h': Math.min(1, bghsl['h'] + 0.09), //0.17
+            's': 1 - bghsl['s'],
+            'l': Math.min(1, bghsl['l'] * 2.2)  //2.2
+        });        
+    } else {
+        // 亮色模式：降低亮度，使其比背景色稍暗，呈现浅彩色
+        scheme_dict['skyblue'] = hsl2hex_b({
+            'h': Math.abs(0.5 - bghsl['h']),
+            's': Math.abs(0.5 - bghsl['s']),
+            'l': bghsl['l'] * 0.9
+        });
+        scheme_dict['pink'] = hsl2hex_b({
+            'h': 1 - bghsl['h'],
+            's': 1 - bghsl['s'],
+            'l': bghsl['l'] * 0.9
+        });
+        scheme_dict['selection'] = hsl2hex_b({
+            'h': Math.min(1, bghsl['h'] + 0.17),
+            's': 1 - bghsl['s'],
+            'l': bghsl['l'] * 0.65
+        });
+    }
     
     //---
-    var chsl=rgb2hsl_b(scheme_global['a']);
-    scheme_global['green']=hsl2hex_b({'h':1-chsl['h'],'s':0.7*chsl['s'],'l':chsl['l']});
-    chsl=rgb2hsl_b(scheme_global['a-hover']);
-    scheme_global['brown']=hsl2hex_b({'h':chsl['h'],'s':0.5*chsl['s'],'l':chsl['l']*0.8});    
+    var chsl=rgb2hsl_b(scheme_dict['a']);
+    scheme_dict['green']=hsl2hex_b({'h':1-chsl['h'],'s':0.7*chsl['s'],'l':chsl['l']});
+    chsl=rgb2hsl_b(scheme_dict['a-hover']);
+    scheme_dict['brown']=hsl2hex_b({'h':chsl['h'],'s':0.5*chsl['s'],'l':chsl['l']*0.8});    
+    
+    let btnRgb = hex2rgb_b(scheme_dict['button']);
+    // 相对亮度公式
+    let luminance = (0.299 * btnRgb[0] + 0.587 * btnRgb[1] + 0.114 * btnRgb[2]) / 255;
+    scheme_dict['buttonText'] = luminance > 0.5 ? '#000000' : '#ffffff';
+    
+    // 1. 次要文本颜色：暗色模式下提亮，亮色模式下加深
+    scheme_dict['textSecondary'] = color_theme!=='' ? 
+        hsl2hex_b({'h': memohsl['h'], 's': memohsl['s'], 'l': Math.min(1, memohsl['l'] * 1.2)}) : 
+        hsl2hex_b({'h': memohsl['h'], 's': memohsl['s'], 'l': Math.max(0, memohsl['l'] * 0.8)});
+
+    // 2. 高亮背景色：用于 hover 状态
+    var mainHsl = rgb2hsl_b(scheme_dict['a']);
+    scheme_dict['highlight'] = hsl2hex_b({
+        'h': mainHsl['h'], 
+        // 暗色模式下降低饱和度，亮色模式下保持低饱和度
+        's': color_theme!=='' ? 0.2 : 0.15, 
+        // 核心修复：暗色模式下大幅降低亮度(0.25)，生成深邃的暗色背景，衬托浅色文字
+        'l': color_theme!=='' ? 0.25 : 0.95  
+    });
+    
+    // ============ menu 统一推算（亮/暗同一套 key） ============
+    var btnHsl = rgb2hsl_b(scheme_dict['button']);
+    var mainHsl = rgb2hsl_b(scheme_dict['a']);
+    var Lbg = bghsl['l'];
+
+    if (color_theme !== ''){
+        // 深色：深底浅字
+        scheme_dict['menu_btn_text']   = scheme_dict['buttonText'];      // #ffffff/#eeeeee
+        scheme_dict['menu_btn_bg']     = scheme_dict['button'];          // #5F5F60
+        scheme_dict['menu_bg']         = hsl2hex_b({'h':btnHsl['h'],'s':btnHsl['s'],'l':Math.min(0.45, btnHsl['l']*1.15)});
+        scheme_dict['menu_text']       = scheme_dict['color'];           // #eeeeee
+        scheme_dict['menu_text_hover'] = scheme_dict['a'];               // #7cb7ff
+        scheme_dict['menu_hover_bg']   = hsl2hex_b({'h':mainHsl['h'],'s':0.25,'l':0.28});
+        scheme_dict['menu_shadow']     = hsl2hex_b({'h':btnHsl['h'],'s':btnHsl['s'],'l':Math.max(0.10, Lbg*0.85)});
+        scheme_dict['menu_btn_hover_bg']= scheme_dict['shadow'];         // #3C3C3C
+        scheme_dict['menu_border']     = hsl2hex_b({'h':btnHsl['h'],'s':btnHsl['s'],'l':Math.min(0.55, btnHsl['l']*1.30)});
+        scheme_dict['menu_active']     = hsl2hex_b({'h':mainHsl['h'],'s':0.30,'l':0.32});
+        
+        // 次要文字：正文与 memo 之间偏上，对 menu_bg(#6D6D6E) 约 4.8:1
+        scheme_dict['textDim'] = hsl2hex_b({
+            'h': memohsl['h'], 's': 0.03,
+            'l': Math.min(0.95, bghsl['l'] + (memohsl['l'] - bghsl['l']) * 1.75)
+        }); // ≈ #D8D8D8        
+    } else {
+        // 亮色：= 你原始菜单配色（值不变，仅换成 menu_* 名）
+        scheme_dict['menu_btn_text']   = scheme_dict['buttonText'];      // #000000
+        scheme_dict['menu_btn_bg']     = scheme_dict['button'];          // #EBEBEB
+        scheme_dict['menu_bg']         = scheme_dict['menubg'];          // #FEFEFE
+        scheme_dict['menu_text']       = scheme_dict['buttonText'];      // #000000
+        scheme_dict['menu_text_hover'] = scheme_dict['a-hover'];         // red
+        scheme_dict['menu_hover_bg']   = scheme_dict['button'];          // #EBEBEB
+        scheme_dict['menu_shadow']     = scheme_dict['buttonText'];      // #000000 (rgba 0.2)
+        scheme_dict['menu_btn_hover_bg']= scheme_dict['shadow'];         // #ABABAB
+        scheme_dict['menu_border']     = scheme_dict['shadow'];          // #ABABAB
+        scheme_dict['menu_active']     = scheme_dict['button'];          // #EBEBEB
+
+        scheme_dict['textDim'] = scheme_dict['textSecondary']; // 亮色沿用原值
+    }
+    
+    if (write2global){
+        scheme_global=scheme_dict;
+    }
+    return scheme_dict;
 }
 
 function css_root_size_b(pcsize='16',mobilesize='30',increment=false){
@@ -128,7 +354,7 @@ function css_root_style_b(pcsize='16',mobilesize='30',cssname=[''],usercss=[],ch
     }
     
     var style_base_wiki_dict={};
-    style_base_wiki_dict['.aclick']='.aclick {user-select: none;font-size:1rem; padding:0.3rem 0.4rem;margin-right:0.2rem;line-height:250%;text-decoration:none;border-radius: 0.2rem;background-color:'+scheme_global['button']+';box-shadow: 0.2rem 0.2rem 0.1rem '+scheme_global['shadow']+';cursor:pointer;}\n.aclick:link {color:'+scheme_global['color']+';}\n.aclick:hover {color:'+scheme_global['a-hover']+';}';
+    style_base_wiki_dict['.aclick']='.aclick {user-select: none;font-size:1rem; padding:0.3rem 0.4rem;margin-right:0.2rem;line-height:250%;text-decoration:none;border-radius: 0.2rem;color:'+scheme_global['buttonText']+';background-color:'+scheme_global['button']+';box-shadow: 0.2rem 0.2rem 0.1rem '+scheme_global['shadow']+';cursor:pointer;}\n.aclick:link {color:'+scheme_global['buttonText']+';}\n.aclick:hover {color:'+scheme_global['menu_text_hover']+';}';
     style_base_wiki_dict['.oblong_box']='.oblong_box {border-radius: 0.5rem;border:0.1rem solid '+scheme_global['shadow']+';padding:0.1rem 0.3rem;word-break:break-all;word-wrap:break-word;}';
     style_base_wiki_dict['recent_oblong_box']='div#div_recent_search span.oblong_box {word-break:break-all;word-wrap:break-word;}';
     style_base_wiki_dict['.span_box']='span.span_box {user-select: none; cursor:pointer;}\nspan.span_box:hover {color:'+scheme_global['a-hover']+';}';
@@ -140,7 +366,8 @@ function css_root_style_b(pcsize='16',mobilesize='30',cssname=[''],usercss=[],ch
     console.log(cssname); //此行保留 - 保留注释
     if (cssname.includes('base')){
         list_t=list_t.concat([
-        'body {font-size:1rem; margin:0px; padding:0px;color:'+scheme_global['color']+';background-color:'+scheme_global['background']+';}',
+        ':root {color:'+scheme_global['color']+';background-color:'+scheme_global['background']+';}',
+        'body {font-size:1rem; margin:0px; padding:0px;}',
         'p {word-break:normal;word-wrap:normal;font-size:0.85rem;margin:0;margin-bottom:0.2rem;color:'+scheme_global['color']+';}',
         'label {cursor:pointer;}',
         'code, kbd {background-color:'+scheme_global['button']+';}',
@@ -166,7 +393,7 @@ function css_root_style_b(pcsize='16',mobilesize='30',cssname=[''],usercss=[],ch
         'a.a_black:hover {color:'+scheme_global['a-hover']+';}',
         'input {border:1px solid '+scheme_global['memo']+';font-size:0.95rem;padding:2px 5px;color:'+scheme_global['color']+';background-color:'+scheme_global['background']+';}',
         'textarea{border:0.1rem solid '+scheme_global['memo']+';font-size:0.9rem;line-height:130%;width:'+(ismobile_b()?'90':'95')+'%;padding:0.5rem;color:'+scheme_global['color']+';background-color:'+scheme_global['background']+';}',
-        'SELECT {font-size:0.9rem;}',
+        'select {font-size:0.9rem;color:'+scheme_global['color']+';background-color:' + scheme_global['menu_bg']+';}',
         '.span_from_url, .span_from_wiki {color:'+scheme_global['memo']+';font-size:0.7rem;font-style: italic;}',
         '.span_from_url a, .span_from_wiki a {color:'+scheme_global['memo']+';text-decoration:none;}',
         'a.a_oblong_box {color:'+scheme_global['color']+';background-color:'+scheme_global['background']+';text-decoration:none;border-radius: 0.5rem;border:0.1rem solid '+scheme_global['shadow']+';padding:0.1rem 0.3rem;line-height:1.8rem;}',
@@ -184,15 +411,16 @@ function css_root_style_b(pcsize='16',mobilesize='30',cssname=[''],usercss=[],ch
     }
     
     if (cssname.includes('menu')){
-        var fcolor=hex2rgb_b(scheme_global['color']);
-        list_t=list_t.concat([
-        '.klmenu button {color: '+scheme_global['color']+'; background-color: '+scheme_global['button']+'; padding: 0.5rem 0.65rem; border: none; cursor: pointer; margin:0px;}',
-        '.klmenu {position: relative; display: inline-block;}',
-        '.klmenu div {display: none; position: absolute; background-color: '+scheme_global['menubg']+'; box-shadow: 0px 8px 16px 0px rgba('+fcolor[0]+','+fcolor[1]+','+fcolor[2]+',0.2); z-index: 1;}',
-        '.klmenu div a, .klmenu div span.span_menu, .klmenu div span.span_menu_container{color: '+scheme_global['color']+'; padding: 0.5rem 1rem; text-decoration: none; display: block; font-weight:normal;}',
-        '.klmenu div a:hover, .klmenu div a:active, .klmenu div span.span_menu:hover {color:'+scheme_global['a-hover']+'; background-color: '+scheme_global['button']+'; font-weight:bold; box-shadow: 0px 0px 10px '+scheme_global['color']+';cursor:pointer;}',
-        '.klmenu div span.span_menu_container:hover {background-color: '+scheme_global['button']+'; box-shadow: 0px 0px 10px '+scheme_global['color']+';cursor:pointer;}',
-        '.klmenu:hover button {background-color: '+scheme_global['shadow']+';}',        
+        var fcolor = hex2rgb_b(scheme_global['menu_shadow']);
+        list_t = list_t.concat([
+            '.klmenu button {color: '+scheme_global['menu_btn_text']+'; background-color: '+scheme_global['menu_btn_bg']+'; padding: 0.5rem 0.65rem; border: none; cursor: pointer; margin:0px;}',
+            '.klmenu {position: relative; display: inline-block;}',
+            '.klmenu div {display: none; position: absolute; background-color: '+scheme_global['menu_bg']+'; box-shadow: 0px 8px 16px 0px rgba('+fcolor[0]+','+fcolor[1]+','+fcolor[2]+','+(scheme_global['dark_mode']!==''?'0.5':'0.2')+'); z-index: 1; border: 1px solid '+scheme_global['menu_border']+';}',
+            '.klmenu div a, .klmenu div span.span_menu, .klmenu div span.span_menu_container{color: '+scheme_global['menu_text']+'; padding: 0.5rem 1rem; text-decoration: none; display: block; font-weight:normal;}',
+            '.klmenu div a:hover, .klmenu div a:active, .klmenu div span.span_menu:hover {color:'+scheme_global['menu_text_hover']+'; background-color: '+scheme_global['menu_hover_bg']+'; font-weight:bold; box-shadow: 0px 0px 10px '+scheme_global['menu_shadow']+';cursor:pointer;}',
+            '.klmenu div span.span_menu_container:hover {background-color: '+scheme_global['menu_hover_bg']+'; box-shadow: 0px 0px 10px '+scheme_global['menu_shadow']+';cursor:pointer;}',
+            '.klmenu div a.active, .klmenu div span.span_menu.active {background-color:'+scheme_global['menu_active']+'; color:'+scheme_global['menu_text_hover']+'; font-weight:bold;}',
+            '.klmenu:hover button {background-color: '+scheme_global['menu_btn_hover_bg']+';}'
         ]);
     }
 
@@ -256,10 +484,10 @@ function css_input_text_b(cslen=10,cstype='pc',csexpand=false,csstyle='',font_si
 
 function checkbox_kl_b(csid,cscaption,cstitle='',selected=false,jsstr=''){
     if (selected){
-        var blc='blue';
+        var blc=scheme_global["a"];
         var blchecked=' checked';
     } else {
-        var blc='grey';
+        var blc=scheme_global["memo"];
         var blchecked='';
     }
     var bljg='';
@@ -277,20 +505,20 @@ function checkbox_kl_color_b(csid,setvalue=-1){
     
     var ocheck=obj.getElementsByTagName('input')[0];
     if (!ocheck){return;}
-    
+
     if (setvalue==-1){
-        if (obj.style.color=='grey'){
-            obj.style.color='blue';
+        if (obj.style.color==hex2rgb_b(scheme_global["memo"],'str')){
+            obj.style.color=scheme_global["a"];
             ocheck.checked=true;
         } else {
-            obj.style.color='grey';
+            obj.style.color=scheme_global["memo"];
             ocheck.checked=false;
         }
     } else if (setvalue==1 || setvalue==true){
-        obj.style.color='blue';
+        obj.style.color=scheme_global["a"];
         ocheck.checked=true;
     } else if (setvalue==0 || setvalue==false){
-        obj.style.color='grey';
+        obj.style.color=scheme_global["memo"];
         ocheck.checked=false;
     }
 }
@@ -576,7 +804,7 @@ function top_bottom_menu_b(csno=-1,trigger=true,threshold=0){
             }
             if (bltxt==''){continue;}
 
-            full_t.push('<p style="margin:0.5rem 0 0.5rem 0;"><span style="cursor:pointer;" onmouseover="this.style.backgroundColor=\'skyblue\';" onmouseout="this.style.backgroundColor=\'\';" onclick="top_bottom_menu_b('+blxl+',false);">'+blno+'. '+bltxt+'</span></p>');
+            full_t.push('<p style="margin:0.5rem 0 0.5rem 0;"><span style="cursor:pointer;" onmouseover="this.style.backgroundColor=\''+scheme_global['skyblue']+'\';" onmouseout="this.style.backgroundColor=\'\';" onclick="top_bottom_menu_b('+blxl+',false);">'+blno+'. '+bltxt+'</span></p>');
             
             if (bltxt.length>20){
                 bltxt=bltxt.substring(0,20)+'...';
@@ -815,13 +1043,16 @@ function rgb2hex_b(rgb,csg,csb){
     return ('#' + sub_rgb2hex_b_component(rgb[0]) + sub_rgb2hex_b_component(rgb[1]) + sub_rgb2hex_b_component(rgb[2])).toUpperCase();
 }
 
-function hex2rgb_b(hex,return_str=false){
+function hex2rgb_b(hex,return_type=''){
+    if (typeof hex !== 'string'){
+        hex=hex.toString();
+    }
     //hex支持颜色名称输入 - 保留注释
     var shorthandRegex = /^#?([a-f\d])([a-f\d])([a-f\d])$/i;
     hex = hex.replace(shorthandRegex, function(m, r, g, b){
         return r + r + g + g + b + b;
     });
-
+    
     var result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
     if (result==null){
         hex=color_name2hex_b(hex);
@@ -829,12 +1060,17 @@ function hex2rgb_b(hex,return_str=false){
     }
 
     var bljg = result ? [parseInt(result[1], 16), parseInt(result[2], 16), parseInt(result[3], 16)] : false;
-    if (return_str){
+    if (return_type=='str'){
         if (bljg===false){
             return '';
         } else {
             return 'rgb('+bljg.join(', ')+')';
         }
+    } else if (return_type=='dict'){
+        if (bljg[0]==undefined || bljg[1]==undefined || bljg[2]==undefined){
+            return null;
+        }
+        return {r:bljg[0],g:bljg[1],b:bljg[2]};
     } else {
         return bljg;
     }
@@ -1663,7 +1899,7 @@ function page_one_b(pages_count,cspageno,current_no,span_script,show_number=3,in
     }
     page_html=page_html+'<span class="'+classname+'" '+span_script+'>';
     if (current_no==cspageno){
-        page_html=page_html+'<font class="font_current_no_b" color="'+scheme_global['a-hover']+'">'+current_no+'</font>';
+        page_html=page_html+'<font class="font_current_no_b" color="'+scheme_global['menu_text_hover']+'">'+current_no+'</font>';
     } else {
         page_html=page_html+current_no;
     }
@@ -1897,9 +2133,15 @@ function change_colors_b(csstr){
     if (csstr.includes('.')){
         csstr=csstr.substring(csstr.indexOf('.')+1,);
     }
+    
     if (csstr=='' || csstr=='default'){
-        csstr='black,white';
+        if (scheme_global['dark_mode']==''){
+            csstr='black,white';
+        } else {
+            csstr='white,black';
+        }
     }    
+    
     var list_t=csstr.split(',');
     if (list_t.length>=2){
         scheme_global['color']=list_t[0].trim();
@@ -2820,6 +3062,7 @@ function span_style_b(){
 }
 
 function style_generate_b(csstr,dom_type,dom_name='style',csparent='head'){
+    //css style - 保留注释
     if (Array.isArray(csstr)){
         csstr=csstr.join('\n');
     }
@@ -3428,4 +3671,75 @@ function find_text_range_b(root, text) {
     }
 
     return null;
+}
+
+/* ============ 颜色接近度判断 ============ */
+
+// RGB → Lab（感知均匀空间，用于 CIE76）
+function rgb2lab_b(r,g,b){
+    var sR=r/255, sG=g/255, sB=b/255;
+    sR = sR>0.04045 ? Math.pow((sR+0.055)/1.055,2.4) : sR/12.92;
+    sG = sG>0.04045 ? Math.pow((sG+0.055)/1.055,2.4) : sG/12.92;
+    sB = sB>0.04045 ? Math.pow((sB+0.055)/1.055,2.4) : sB/12.92;
+    var X=sR*0.4124+sG*0.3576+sB*0.1805;
+    var Y=sR*0.2126+sG*0.7152+sB*0.0722;
+    var Z=sR*0.0193+sG*0.1192+sB*0.9505;
+    X/=0.95047; Y/=1.0; Z/=1.08883;
+    var f=function(t){return t>0.008856?Math.pow(t,1/3):(7.787*t+16/116);};
+    var fx=f(X),fy=f(Y),fz=f(Z);
+    return {L:116*fy-16, a:500*(fx-fy), b:200*(fy-fz)};
+}
+
+/**
+ * 判断 color 与 scheme_global 中哪个颜色最接近
+ * @param {string} color 任意颜色（hex / black / white / red）
+ * @param {object} opt   { method:'rgb'|'lab'|'weight', lightnessWeight:0~1, top:数量, keys:只比这些key }
+ * @returns {object} { input, nearest, list, method }
+ */
+function color_similarity_b(color, opt, csdict=false){
+    opt = opt || {};
+    var method = opt.method || 'lab';           // 默认感知色差 CIE76
+    var lw = (opt.lightnessWeight!=null) ? opt.lightnessWeight : 0.0;
+    var src = hex2rgb_b(color,'dict');
+    if(!src) return {input:color, error:'invalid color', nearest:null, list:[]};
+
+    var srcLab = method==='lab' ? rgb2lab_b(src.r,src.g,src.b) : null;
+    var list = [];
+
+    if (csdict===false){
+        csdict=scheme_generation_b('',false,false);
+    }
+    
+    for(let k in csdict){
+        //if(!scheme_global.hasOwnProperty(k)) continue;
+        //if(opt.keys && opt.keys.indexOf(k)<0) continue;
+        if (k=='dark_mode'){continue;}
+        var c = hex2rgb_b(csdict[k],'dict');
+        if(!c) continue;
+
+        var dist;
+        if(method==='lab'){
+            var l=rgb2lab_b(c.r,c.g,c.b);
+            var dL=srcLab.L-l.L, da=srcLab.a-l.a, db=srcLab.b-l.b;
+            dist = Math.sqrt(dL*dL+da*da+db*db);       // CIE76，0~约200
+        } else if (method==='weight'){
+            // 加权：色度 + 明度权重（lw 越大越看重明暗）
+            var dr=src.r-c.r, dg=src.g-c.g, db2=src.b-c.b;
+            var chroma = Math.sqrt(dr*dr*0.5+dg*dg+db2*db2 * 0.5);
+            var dl = (0.299*dr+0.587*dg+0.114*db2);
+            dist = Math.sqrt(chroma*chroma*(1-lw) + dl*dl*lw*2);
+        } else {
+            var dr2=src.r-c.r, dg2=src.g-c.g, db3=src.b-c.b;
+            dist = Math.sqrt(dr2*dr2+dg2*dg2+db3*db3); // RGB 欧氏，0~441
+        }
+
+        // 相似度百分比（按各方法理论最大值归一）
+        var max = method==='lab' ? 200 : (method==='weight' ? 441 : 441);
+        var sim = Math.max(0, Math.round((1 - dist/max)*1000)/10);
+
+        list.push({key:k, value:csdict[k], rgb:c, distance:Math.round(dist*100)/100, similarity:sim});
+    }
+
+    list.sort(function(a,b){return a.distance<b.distance?-1:1;});
+    return list;
 }

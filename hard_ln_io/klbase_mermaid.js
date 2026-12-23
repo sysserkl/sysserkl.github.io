@@ -202,7 +202,10 @@ function show_mermaid_b(cslist,odiv,is_raw=false,show_no=true,add_hr=true,remove
 
             odiv.insertAdjacentHTML('beforeend',hr_str+'<h3 style="cursor:pointer;" onclick="export_mermaid_b(\''+chartId+'\');">'+(show_no?line_no:'⇩')+'</h3>');
 
-            var result_t = await mermaid.render(chartId, item);
+            //var result_t = await mermaid.render(chartId, item);
+            var prefix = scheme_global['dark_mode'] !== ''? '%%{init: {"theme":"dark"}}%%\n': '';
+            var result_t = await mermaid.render(chartId, prefix + item);
+
             var blsvg = result_t.svg;
             
             odiv.insertAdjacentHTML('beforeend',`<div style="text-align:center;">${hash_value}${blsvg}</div>`);

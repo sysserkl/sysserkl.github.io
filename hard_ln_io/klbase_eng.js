@@ -593,7 +593,7 @@ function sup_kleng_words_b(csdisplay='none',ocontainer=false,cstimes=0){
         if (one_sup.style && one_sup.style.color=='blue'){
             var supcolor='blue';
         } else {
-            var supcolor='#cc0000';
+            var supcolor=scheme_global['skyblue'];
         }
         
         var blhead='<span class="span_sup_word_icon span_box" onclick="sup_kleng_show_hide_b(this);" style="margin-left:0.05rem;">🇬🇧</span><span class="span_sup_word_full" style="display:'+csdisplay+';margin-left:0.05rem;">';
@@ -981,7 +981,7 @@ function en_word_temp_important_change_b(ospan){
         var old_word=enwords_recent_bookmark_get_b();
         if (old_word==csword){return;}
         en_words_temp_important_global.push(csword);
-        ospan.style.color=scheme_global['a-hover'];
+        ospan.style.color=scheme_global['menu_text_hover'];
     } else {
         var blat=en_words_temp_important_global.indexOf(csword);
         if (blat>=0){
@@ -2440,14 +2440,14 @@ function enwords_mini_search_frame_style_b(csid='',set_css=true){
     
     if (set_css){
         var blmax=get_max_zindex_b()+1;
-        odiv.style.cssText='position:fixed;right:0%;top:0%;border:0.2rem pink dashed;background-color:white;max-width:'+max_width+';padding:0.5rem;z-index:'+blmax+';';
+        odiv.style.cssText='position:fixed;right:0%;top:0%;border:0.2rem pink dashed;background-color:'+scheme_global['background']+';max-width:'+max_width+';padding:0.5rem;z-index:'+blmax+';';
     }
 }
 
 function enwords_mini_search_frame_form_b(cstype='s'){
     var odiv=document.getElementById('div_enwords_mini_search_frame');
     if (cstype=='s'){
-        odiv.innerHTML='<span onclick="enwords_mini_search_frame_form_b(\'\');" style="padding:1rem 0.5rem;cursor:pointer;color:tomato;"><b>S</b></span>';
+        odiv.innerHTML='<span onclick="enwords_mini_search_frame_form_b(\'\');" style="padding:1rem 0.5rem;cursor:pointer;color:'+scheme_global['pink']+';"><b>S</b></span>';
         odiv.style.opacity='0.5';
     } else {
         var bljg='<input id="input_enwords_mini_search" type="text" onkeyup="if (event.key==\'Enter\'){enwords_mini_search_do_b();}"> ';

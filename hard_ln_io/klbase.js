@@ -32,6 +32,12 @@ function temp_search_link_value_get_b(){
     return local_storage_get_b('temp_search_link');
 }
 
+function is_qt_b(){
+    var blstr=navigator.userAgent;
+    if (blstr.includes('; QT;')){return true;}
+    return false;
+}
+
 function is_firefox_b(check_isenabled=false,exclude_win=true){
     if (check_isenabled){
         if (local_storage_get_b('enable_klapps')!=='1'){
@@ -2508,7 +2514,7 @@ function klsofts_one_b(csitem,fontsize=2.5,addp=true,cshref='',jsstr='',new_tab=
     }
     
     if (addp){
-        bljg=bljg+(csitem[0].slice(-1)=='/'?'color:green;':'color:black;')+'" ';
+        bljg=bljg+(csitem[0].slice(-1)=='/'?'color:'+scheme_global["green"]+';':'color:'+scheme_global["color"]+';')+'" ';
     } else {
         bljg=bljg+'color:black;" onmouseover="this.style.backgroundColor=\'white\';"  onmouseout="this.style.backgroundColor=\'\';" ';
     }

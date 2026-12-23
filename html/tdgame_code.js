@@ -399,3 +399,69 @@ function game_loop_tdgame(now) {
     render_game_tdgame();
     requestAnimationFrame(game_loop_tdgame);
 }
+
+function css_generate_tdgame(){
+    var g = scheme_global;
+    var isDark = (g['dark_mode'] !== '');
+
+    var C = {
+        bg:      g['background'],                              // 页面底
+        txt:     g['color'],                                   // 正文
+        canvas:  isDark ? g['menu_bg']      : '#ffffff',       // 画布
+        canvasLn:isDark ? g['menu_border']  : '#9ca3af',       // 画布边框
+        hudWarn: isDark ? '#f0b357' : '#b45309',               // HUD 强调
+        panel:   isDark ? g['menu_bg']      : '#ffffff',       // 面板底
+        panelLn: g['menu_border'] || g['brown'],               // 面板边框
+        panelH3: isDark ? g['menu_text']    : '#374151',       // 面板标题
+        btnBg:   g['button'],                                  // 按钮底
+        btnTxt:  g['buttonText'],                              // 按钮字
+        btnLn:   g['menu_border'] || g['brown'],
+        btnHov:  isDark ? g['menu_hover_bg'] : '#d1d5db',
+        primary: g['a'],                                       // 主按钮
+        primaryTxt: isDark ? '#ffffff' : '#ffffff',
+        danger:  isDark ? '#ff8a8a' : '#dc2626',               // 危险按钮
+        dangerTxt: isDark ? '#2f2f31' : '#ffffff',
+        active:  g['selection'] || '#f59e0b',                  // 选中描边
+        msg:     isDark ? '#ff8a8a' : '#dc2626',
+        tip:     g['textDim'] || g['textSecondary'],           // 说明文字
+        row:     isDark ? g['menu_text'] : '#1f2937'
+    };
+
+    var css = ''
+    + '*{box-sizing:border-box}'
+    + 'body{margin:0;font-family:system-ui,"Segoe UI",Arial,sans-serif;'
+        + 'background:'+C.bg+';color:'+C.txt+';display:flex;gap:16px;padding:16px;'
+        + 'max-width:1100px;margin-inline:auto;}'
+    + '#stage{display:flex;flex-direction:column;gap:8px;flex:1 1 auto;min-width:0}'
+    + 'canvas{background:'+C.canvas+';border:1px solid '+C.canvasLn+';border-radius:6px;'
+        + 'cursor:crosshair;width:100%;height:auto;aspect-ratio:3/2;'
+        + 'touch-action:manipulation;display:block;}'
+    + '#hud{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:15px}'
+    + '#hud b{color:'+C.hudWarn+'}'
+    + '#side{width:230px;flex:0 0 230px;display:flex;flex-direction:column;gap:12px}'
+    + '.panel{background:'+C.panel+';border:1px solid '+C.panelLn+';border-radius:6px;padding:12px}'
+    + '.panel h3{margin:0 0 8px;font-size:14px;color:'+C.panelH3+'}'
+    + 'button{background:'+C.btnBg+';color:'+C.btnTxt+';border:1px solid '+C.btnLn+';'
+        + 'border-radius:4px;padding:10px;font-size:13px;cursor:pointer;width:100%;margin-bottom:6px}'
+    + 'button:last-child{margin-bottom:0}'
+    + 'button:hover{background:'+C.btnHov+'}'
+    + 'button.primary{background:'+C.primary+';border-color:'+C.primary+';color:'+C.primaryTxt+'}'
+    + 'button.danger{background:'+C.danger+';border-color:'+C.danger+';color:'+C.dangerTxt+'}'
+    + '.tower-btn.active{outline:2px solid '+C.active+'}'
+    + '.row{display:flex;justify-content:space-between;font-size:13px;margin:4px 0;color:'+C.row+'}'
+    + '#msg{min-height:18px;font-size:12px;color:'+C.msg+'}'
+    + '.tip{font-size:12px;color:'+C.tip+';line-height:1.6}'
+    /* 窄屏：纵向堆叠 */
+    + '@media(max-width:768px){'
+        + 'body{flex-direction:column;gap:12px;padding:12px}'
+        + '#side{width:100%;flex:1 1 auto}'
+        + '#hud{font-size:14px}'
+        + '.tower-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}'
+        + '.tower-grid .tower-btn{margin-bottom:0}'
+    + '}'
+    + '@media(min-width:769px){'
+        + '.tower-grid{display:flex;flex-direction:column}'
+    + '}';
+
+    style_generate_b(css, true);
+}

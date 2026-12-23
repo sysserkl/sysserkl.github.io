@@ -2,27 +2,32 @@ function mobile_style_kltxt_b(line_height=180){
     var unity_t='span.span_jsdoc_html_line_no {font-size:0.8rem;color:'+scheme_global['memo']+';}';
     
 	var mobile_t=[
-	'ul,ol,li{font-size:1.1rem;line-height:'+line_height+'%;}',
-    'li{margin-bottom:1.5rem;}',
-    'ul,ol{padding:0;margin-left:0rem;list-style-position: inside;}',
+	'ul,ol,li {font-size:1.1rem;line-height:'+line_height+'%;}',
+    'li {margin-bottom:1.5rem;}',
+    'ul,ol {padding:0;margin-left:0rem;list-style-position: inside;}',
 	'#divhtml,#div_cn_words {margin:0 1rem;}',
-	'#div_top_bottom{position:fixed; bottom:2%; right:1%; z-index:9999; padding:0; margin:0;opacity:0.7;}',
+	'#div_top_bottom {position:fixed; bottom:2%; right:1%; z-index:9999; padding:0; margin:0;opacity:0.7;}',
     '#divhtml p {font-size:1.1rem;margin-bottom:1rem;line-height:'+line_height+'%;}',
     'img {max-width:100%;}',
     unity_t,
     ];
 
     var pc_t=[
-    'ul,ol,li{font-size:1.1rem;line-height:'+line_height+'%;padding:0px;}',
-    'li{margin-bottom:0.5rem;}',
+    'ul,ol,li {font-size:1.1rem;line-height:'+line_height+'%;padding:0px;}',
+    'li {margin-bottom:0.5rem;}',
 	'#divhtml,#div_cn_words {font-family:Noto Sans;margin-left:10%; margin-right:10%;max-width:'+Math.max(700,parseInt(document.body.clientWidth*0.5))+'px;}', //margin-left:'+(parseInt(document.body.clientWidth)*0.5)/2+'px; - 保留注释
-	'#div_top_bottom{position:fixed; bottom:2%; right:1%; z-index:9999; padding:0; margin:0;opacity:0.7;}',
+	'#div_top_bottom {position:fixed; bottom:2%; right:1%; z-index:9999; padding:0; margin:0;opacity:0.7;}',
     '#divhtml p {font-size:1.1rem;margin-bottom:1rem;line-height:'+line_height+'%;}',
     'img {max-width:500px;}',
     unity_t,
     ];
 
-	mobile_style_b(mobile_t, pc_t);
+    var same_t=[
+    '.txtsearch_kltxt_lineno {color:'+scheme_global['textSecondary']+';font-size:0.8rem}',
+    'i {border-bottom:0.15rem dashed '+scheme_global['a-hover']+';}',
+    //'#p_book_list{color:'+scheme_global['color']+';background-color:'+scheme_global['background']+'}',
+    ];
+	mobile_style_b(mobile_t.concat(same_t), pc_t.concat(same_t));
 }
 
 function possible_menu_kltxt_b(){
@@ -170,10 +175,10 @@ function digest_statistics_kltxt_b(){
     
     for (let blxl=start_lineno;blxl<end_lineno;blxl++){
         if (digest_nos.has(blxl)){
-            blfound='<span style="color:green;margin-left:0.1rem;" title="'+(blxl+1)+'">●</span>';
+            blfound='<span style="color:'+scheme_global['green']+';margin-left:0.1rem;" title="'+(blxl+1)+'">●</span>';
             digest_lines=digest_lines+1;        
         } else {
-            var blfound='<span style="color:grey;margin-left:0.1rem;" title="'+(blxl+1)+'">○</span>';
+            var blfound='<span style="color:'+scheme_global['memo']+';margin-left:0.1rem;" title="'+(blxl+1)+'">○</span>';
         }
         result_t.push(blfound);
         flot_list.push([blxl+1,digest_lines*100/total_lines]);    
@@ -1970,7 +1975,7 @@ function find_cn_words_kltxt_b(){
     var bljg='';
     for (let key in cnwords_global){
         if (csstr.includes(key)){
-            bljg=bljg+'<li style="font-size:0.9rem;"><font color=blue><b>'+key+'</b></font> '+cnwords_global[key].join(' ')+'</li>';
+            bljg=bljg+'<li style="font-size:0.9rem;"><font color='+scheme_global['a']+'><b>'+key+'</b></font> '+cnwords_global[key].join(' ')+'</li>';
         }
     }
     if (bljg!==''){
@@ -2676,7 +2681,7 @@ function getlines_one_part_kltxt_b(csmin,csmax,bllength,csgrey,csaname,is_single
     if (!is_single || !csgrey){
         var style_t='';
         if (csgrey==true){
-            style_t='color:'+scheme_global['shadow'];
+            style_t='color:'+scheme_global['memo'];
         }
         var list_t=[];
         for (let blxl=csmin;blxl<csmax;blxl++){

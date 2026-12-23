@@ -1,4 +1,4 @@
-function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0){
+function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0,add_recent_words=false,words_count_per_page=100){
     function sub_olds_words_batch_today_words_easy(){
         let result_t=[];
         for (let item of words_searched_arr_global){
@@ -56,8 +56,26 @@ function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0){
         if (islast || blxl>30){break;}
     }
 
+    if (add_recent_words){
+        let today=parseInt(today_str_b().slice(-2));
+        if (today==1){
+            today=31;
+        }
+        today=(today-1)*words_count_per_page+1;
+        
+        let date_set=new Set([1]);
+        date_set.add(today);
+        
+        for (let item of date_set){
+            let list_t=recent_words_list_enwords_b(today,words_count_per_page,false,false);
+            bljg=bljg+enwords_array_to_html_b(list_t,false)+'<hr />';
+            result_t=result_t.concat(list_t);
+        }
+    }
+
     words_searched_arr_global=[].concat(result_t);
 
+    
     var blhtml = document.getElementById('divhtml');
     blhtml.innerHTML=bljg+button_temp_batch_add_enwc_b()+enwords_batch_div_b(words_searched_arr_global)+enwords_js_wiki_textarea_b(words_searched_arr_global)+'<p class="p_ignore_words" style="font-size:1rem;">忽略('+ignore_words.length+')：'+ignore_words.join(', ')+'</p>';
     top_bottom_arrow_b('div_top_bottom',words_searched_arr_global.length+' ');    
@@ -220,7 +238,7 @@ function init_today_words(){
         menu_today_words(bltype);
         set_today_words(bldate);
         enwords_mini_search_frame_form_b();
-        olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1]);
+        olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1],document.getElementById('check_recent_words_today').checked);
         if (bltype!==''){
             old_content=document.getElementById('divhtml').innerText;
             setTimeout(sub_init_today_words_wait,1000);

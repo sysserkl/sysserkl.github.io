@@ -617,6 +617,7 @@ function init_data_rlater(){
 }
 
 function init_style_rlater(){
+    document.getElementById('div_panel').style.backgroundColor=scheme_global['menu_btn_bg'];
     var style_list=[
     '#div_search_links a {text-decoration:none;}',
     '#div_search_links a:hover {text-decoration:underline;}',
