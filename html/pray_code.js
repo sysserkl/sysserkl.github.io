@@ -922,6 +922,92 @@ function domReadyHandler_pray() {
     init_theme_pray({ defaultTheme: "classic" });
 }
 
+function draw_lines_between_words_pray(dom=false, word_pairs,color_list=['red','blue','green','orange','tomato','brown']){
+    if (dom===false){
+        dom=document.getElementById('qpaper');
+    }
+    
+    if (!dom) {
+        console.log('未发现dom');
+        return;
+    }
+
+    const container_rect = dom.getBoundingClientRect();
+
+    if (!dom.style.position) {
+        dom.style.position = 'relative';
+    }
+
+    let blxl=0;
+    let bllen=color_list.length;
+    word_pairs.forEach(function (pair) {
+        let blcolor=color_list[blxl];
+        blxl=blxl+1;
+        if (blxl>=bllen){
+            blxl=0;
+        }
+        
+        if (typeof pair=='string'){
+            pair=pair.split('');
+        }
+        for (let blno=0,lent=pair.length;blno<lent-1;blno++){
+            const start_word = pair[blno];
+            const end_word = pair[blno+1];
+
+            const start_range = find_text_range_b(dom, start_word);
+            const end_range = find_text_range_b(dom, end_word);
+
+            if (!start_range) {
+                console.log('未发现',start_word);
+                continue;
+            }
+            if (!end_range) {
+                console.log('未发现',end_word);
+                continue;
+            }
+            
+            const start_rect = start_range.getBoundingClientRect();
+            const end_rect = end_range.getBoundingClientRect();
+
+            draw_line_pray(
+                dom,
+                start_rect.left + start_rect.width / 2 - container_rect.left,
+                start_rect.top + start_rect.height / 2 - container_rect.top,
+                end_rect.left + end_rect.width / 2 - container_rect.left,
+                end_rect.top + end_rect.height / 2 - container_rect.top,
+                blcolor,
+            );
+        }
+    });
+}
+
+function draw_line_pray(parent, x1, y1, x2, y2, cscolor = 'red') {
+    const line = document.createElement('div');
+    const length = Math.hypot(x2 - x1, y2 - y1);
+    const angle = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
+
+    line.style.position = 'absolute';
+    line.style.left = x1 + 'px';
+    line.style.top = y1 + 'px';
+    line.style.width = length + 'px';
+    line.style.height = '1px';
+
+    // ===== 虚线核心 =====
+    line.style.background =
+        'repeating-linear-gradient(' +
+        'to right,' +
+        cscolor + ' 0,' +
+        cscolor + ' 4px,' +
+        'transparent 4px,' +
+        'transparent 8px' +
+        ')';
+
+    line.style.transformOrigin = '0 0';
+    line.style.transform = 'rotate(' + angle + 'deg)';
+
+    parent.appendChild(line);
+}
+
 function random_god_pray(){
     let deityNames = {
         '关帝':[
@@ -944,7 +1030,7 @@ function random_god_pray(){
         '三山國王', '福德正神',
         '五路財神', '月老星君', '月下老人', '註生娘娘',
         '九天玄女', '聖母娘娘',
-        '陳十四娘娘',
+        '陳十四娘娘','九天司命灶君','福德正神',
         ],
         '西游记':['鬥戰聖佛','天蓬大元帥',],
         '反封神榜':['千手老怪','獅首力士','陳十四娘娘','和事大老','五洋龍母','水金書生','鴻鈞老祖','燃燈古佛',],
@@ -981,3 +1067,5 @@ function random_god_pray(){
         one_dom.innerHTML=blname+'靈簽';        
     }   
 }
+
+

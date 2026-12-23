@@ -3057,7 +3057,7 @@ function recent_words_list_enwords_b(cspageno=0,words_count_per_page=100,isrando
         rand_page_no_list.push(parseInt(cached_no));
     }
     
-    var page_html='<p style="'+page_p_style_b()+'">'+page_combination_b(bllen,words_count_per_page,cspageno,'recent_words_list_enwords_b','page_location_enwords_b','WITHOUT P',1,50,'','aclick',1,true,rand_page_no_list);
+    var page_html='<p class="p_page_recent_en" style="'+page_p_style_b()+'">'+page_combination_b(bllen,words_count_per_page,cspageno,'recent_words_list_enwords_b','page_location_enwords_b','WITHOUT P',1,50,'','aclick',1,true,rand_page_no_list);
 
     cspageno=Math.ceil((cspageno+1)/words_count_per_page);  //记录号更改为页号 - 保留注释
 
@@ -3641,16 +3641,23 @@ function pure_words_menu_b(str_t,remove_words_without_sentence='ASK'){
 }
 
 function save_today_words_b(cstype=''){
+    if (cstype==''){
+        cstype=document.title;
+    }
     var blstr=document.getElementById('divhtml').innerText;
     var list_t=month_day_get_today_words_b();
-    string_2_txt_file_b(blstr,'tw_'+cstype+list_t.join('_')+'.txt','txt');
+    if (list_t.join('')==''){
+        string_2_txt_file_b(blstr,'tw_'+cstype+'.txt','txt');    
+    } else {
+        string_2_txt_file_b(blstr,'tw_'+cstype+list_t.join('_')+'.txt','txt');
+    }
 }
 
 function month_day_get_today_words_b(){
-    var month1=document.getElementById('select_month_start')?.value;
-    var day1 = document.getElementById('select_day_start')?.value;
-    var month2=document.getElementById('select_month_end')?.value;
-    var day2 = document.getElementById('select_day_end')?.value;
+    var month1=document.getElementById('select_month_start')?.value || '';
+    var day1 = document.getElementById('select_day_start')?.value || '';
+    var month2=document.getElementById('select_month_end')?.value || '';
+    var day2 = document.getElementById('select_day_end')?.value || '';
     return [month1,day1,month2,day2];
 }
 
@@ -3664,6 +3671,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
     'p.p_ignore_words',
     'p.p_jump_en_b',
     'p.p_md_ensentence',
+    'p.p_page_recent_en',
     'p.p_sentence_count',
     'p.p_temp_batch_add_enwc_b',
     'span.span_from_url',
@@ -3675,6 +3683,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
     
     switch (cstype){
         case 'cnwords':
+            dom_strings.push('div.div_sentence');
             break;
         case 'sentence':
             dom_strings.push('span.span_explanation');
@@ -3691,7 +3700,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
     var owords=document.querySelectorAll('span.a_word');
     if (!document.querySelector('span.span_word_2_character')){
         for (let one_word of owords){
-            one_word.insertAdjacentHTML('afterend','<span class="span_word_2_character">. '+one_word.innerText.replace(/[\s\-]/g,'').split('').join('-')+'. <b>'+one_word.innerText+'</b>.</span>');
+            one_word.insertAdjacentHTML('afterend','<span class="span_word_2_character">. '+one_word.innerText.replace(/[\s\-]/g,'').split('').join('--')+'. <b>'+one_word.innerText+'</b>.</span>');
         }
     }
     
@@ -3702,6 +3711,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
             }
             break;
         case 'cnwords':
+            enwords_definition_2_multilines_b();
             var ospans=document.querySelectorAll('span.span_explanation');
             for (let one_span of ospans){
                 var txt_list=[];

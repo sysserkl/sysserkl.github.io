@@ -32,19 +32,28 @@ function scheme_div_b(){
     });
 }
 
-function scheme_generation_b(){
+function scheme_generation_b(is_dark_mode=true){
     if (typeof scheme_global == 'undefined'){
         console.log('初始化', 'scheme_global');
         scheme_global={};
     }
     
     if (!scheme_global['color'] || scheme_global['color']==''){
-       scheme_global={
-       'color':'black',
-       'background':'white',
-       'a':'#0707bb',
-       'a-hover':'red',
-       };
+        if (is_dark_mode){
+            scheme_global={
+            'color':'#eeeeee',
+            'background':'#111111',
+            'a':'#6699ff',
+            'a-hover':'#ff6666',
+            };        
+        } else {
+            scheme_global={
+            'color':'black',
+            'background':'white',
+            'a':'#0707bb',
+            'a-hover':'red',
+            };
+        }
     }
     var fcolor=hex2rgb_b(scheme_global['color']);
     var bcolor=hex2rgb_b(scheme_global['background']);
@@ -3333,4 +3342,90 @@ function dom_is_visible_b(element){
         element = element.parentNode;
     }
     return true;
+}
+
+function character_highlight_b(dom,cslist,color_list=['red','blue','green','orange','tomato','brown']){
+    let blxl=0;
+    let bllen=color_list.length;
+    for (let item of cslist){
+        let blcolor=color_list[blxl];
+        blxl=blxl+1;
+        if (blxl>=bllen){
+            blxl=0;
+        }
+
+        if (typeof item=='string'){
+            item=item.split('');
+        }
+        
+        for (let aword of item){
+            range = find_text_range_b(dom, aword);
+            if (!range) {
+                console.log('未发现',aword);
+                continue;
+            }
+            circle_text_b(range,blcolor);
+        }
+    }
+}
+
+function circle_text_b(range,cscolor='tomato') {
+    if (!range) {return;}
+
+    const text_node = range.startContainer;
+
+    if (text_node.nodeType !== Node.TEXT_NODE) {return;}
+
+    const parent_node = text_node.parentNode;
+    if (!parent_node) {return;}
+
+    const text = text_node.nodeValue;
+    const start = range.startOffset;
+    const end = range.endOffset;
+
+    const before = text.substring(0, start);
+    const target = text.substring(start, end);
+    const after = text.substring(end);
+
+    const span = document.createElement('span');
+    span.style.color = cscolor;
+    span.textContent = target;
+
+    const fragment = document.createDocumentFragment();
+
+    if (before.length > 0) {
+        fragment.appendChild(document.createTextNode(before));
+    }
+
+    fragment.appendChild(span);
+
+    if (after.length > 0) {
+        fragment.appendChild(document.createTextNode(after));
+    }
+
+    parent_node.replaceChild(fragment, text_node);
+}
+
+function find_text_range_b(root, text) {
+    const walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT,
+        null,
+        false
+    );
+
+    let node = null;
+
+    while ((node = walker.nextNode())) {
+        const index = node.nodeValue.indexOf(text);
+
+        if (index !== -1) {
+            const range = document.createRange();
+            range.setStart(node, index);
+            range.setEnd(node, index + text.length);
+            return range;
+        }
+    }
+
+    return null;
 }
