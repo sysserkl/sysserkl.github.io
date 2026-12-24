@@ -27,7 +27,7 @@ function color_name2hex_b(csname,is_unique=false){
 
 function scheme_div_b(){
     Object.entries(scheme_global).forEach(([key, value]) => {
-        if (value==''){return;}
+        if (key=='dark_mode' || value==''){return;}
         var hsl=rgb2hsl_b(value);
         if (hsl['h']==undefined){return;}
         //在 forEach 中，return 就相当于 continue
@@ -50,6 +50,8 @@ function convert_2_py_theme_b(cstype){
     }
     
     let input=dark_theme_get_b(cstype);
+    if (input==''){return '';}
+    
     const vars = {};
     input.split('\n').forEach(line => {
         const m = line.match(/(--[\w-]+):\s*(#[\da-fA-F]{6});/);
@@ -90,7 +92,7 @@ function convert_2_py_theme_b(cstype){
         .join('\n');
         
     bljg=`def get_theme():
-    #根据 klbase_css.js convert_2_py_theme_b() 函数生成 - 保留注释
+    #根据 klbase_css.js convert_2_py_theme_b('${cstype}') 函数生成 - 保留注释
     return {
 ${bljg}
     }
@@ -98,9 +100,81 @@ ${bljg}
     return bljg;
 }
 
+function dark_theme_vars_parse_b(cssText,is_themeKey=false) {
+    if (is_themeKey){
+        cssText=dark_theme_get_b(cssText);
+    }
+    
+    const obj = {};
+    const re = /(--[\w\-]+)\s*:\s*([^;]+);/g;
+    let m;
+    while ((m = re.exec(cssText)) !== null) {
+        const fullVarName = m[1];
+        const val = m[2].trim();
+        obj[fullVarName] = val;
+    }
+    return obj;
+}
+
+function theme2python_idle_ini_b(themeKey, sectionName='theme_from_klbase_css'){
+    const vars = dark_theme_vars_parse_b(themeKey,true);
+
+    /*
+     fieldMap 格式：
+        [ini输出字段名, 类型:'var'|'const', 完整css变量名 / 常量字面量 ]
+        特殊：section标记，生成[xxx]标题
+    */
+    const fieldMap = [
+        ['__section__', 'section', sectionName],
+        ['break-background',  'var',   '--dk-bg'],
+        ['break-foreground',  'var',   '--dk-text'],
+        ['builtin-background','var',   '--dk-bg'],
+        ['builtin-foreground','var',   '--dk-builtin-fg'],
+        ['comment-background','var',  '--dk-bg'],
+        ['comment-foreground','var',  '--dk-placeholder'],
+        ['console-background','var',  '--dk-bg'],
+        ['console-foreground','var',  '--dk-text'],
+        ['cursor-foreground', 'var',  '--dk-text'],
+        ['definition-background','var','--dk-bg'],
+        ['definition-foreground','var','--dk-link'],
+        ['error-background',  'var',   '--dk-bg'],
+        ['error-foreground',  'var',   '--dk-error-fg-raw'],
+        ['hilite-background','var',   '--dk-hover'],
+        ['hilite-foreground','var',    '--dk-text'],
+        ['hit-background',   'var',   '--dk-hit-bg'],
+        ['hit-foreground',   'var',   '--dk-text'],
+        ['keyword-background','var',  '--dk-bg'],
+        ['keyword-foreground','var',  '--dk-link-2'],
+        ['normal-background','var',   '--dk-bg'],
+        ['normal-foreground','var',   '--dk-text'],
+        ['stderr-background','var',   '--dk-stderr-bg'],
+        ['stderr-foreground','var',   '--dk-stderr-fg'],
+        ['stdout-background','var',   '--dk-bg'],
+        ['stdout-foreground','var',   '--dk-stdout-fg'],
+        ['string-background','var',   '--dk-bg'],
+        ['string-foreground','var',   '--dk-diff-line-fg']
+    ];
+
+    const lines = [];
+    for(const [iniKey, kind, src] of fieldMap) {
+        if(kind === 'section') {
+            lines.push(`[${src}]`);
+            continue;
+        }
+        let value;
+        if(kind === 'var') {
+            value = vars[src];
+        } else if(kind === 'const') {
+            value = src;
+        }
+        lines.push(`${iniKey} = ${value}`);
+    }
+    return lines.join('\n');
+}
+
 function dark_theme_get_b(cstype){
-    //保持1行1个颜色设置 - 保留注释
-    switch (cstype){
+    //要一行一个颜色 - 保留注释
+    switch (cstype) {
         case 'dark':
             return `{
 --dk-bg:      #0f1115;
@@ -118,8 +192,25 @@ function dark_theme_get_b(cstype){
 --dk-warn-bg: #241a1a;
 --dk-warn-fg: #ffd7d7;
 --dk-warn-ln: #5a2a2a;
+--dk-diff-del-bg:   #4a2320;
+--dk-diff-del-fg:   #ffb3b3;
+--dk-diff-add-bg:   #1e3a28;
+--dk-diff-add-fg:   #a8e0b8;
+--dk-diff-line-bg:  #1b1e24;
+--dk-diff-line-fg:  #9fb4d8;
+--dk-diff-bar:      #3a3e47;
+--dk-icon-filter:   brightness(0) invert(0.88);
+--dk-icon-filter-hi: brightness(0) invert(1);
+--dk-placeholder:   #8a8f9a;
+--dk-toc-item:      #c8c8c8;
+/* 新增补全ini需要的变量，dark主题适配 */
+--dk-builtin-fg: #ff7840;
+--dk-error-fg-raw: #FF0000;
+--dk-hit-bg: #000000;
+--dk-stderr-bg: #000000;
+--dk-stderr-fg: #ff4444;
+--dk-stdout-fg: #7cb7ff;
 }`;
-            break;
         case 'grey':
             return `{
 --dk-bg:        #2f2f31;
@@ -137,12 +228,101 @@ function dark_theme_get_b(cstype){
 --dk-warn-bg:   #241a1a;
 --dk-warn-fg:   #ffd7d7;
 --dk-warn-ln:   #5a2a2a;
+--dk-diff-del-bg:   #4a2b28;
+--dk-diff-del-fg:   #ffc4b8;
+--dk-diff-add-bg:   #26402e;
+--dk-diff-add-fg:   #b4e0c0;
+--dk-diff-line-bg:  #40404a;
+--dk-diff-line-fg:  #b9bab8;
+--dk-diff-bar:      #5a5a61;
+--dk-icon-filter:   brightness(0) invert(0.82);
+--dk-icon-filter-hi: brightness(0) invert(1);
+--dk-placeholder:   #a0a0a5;
+--dk-toc-item:      #d0d0d2;
+/* 新增补全ini需要的变量，grey主题适配 */
+--dk-builtin-fg: #ff8855;
+--dk-error-fg-raw: #FF0000;
+--dk-hit-bg: #000000;
+--dk-stderr-bg: #101010;
+--dk-stderr-fg: #ff5555;
+--dk-stdout-fg: #82aaff;
 }`;
-            break;
+        case 'railcasts2':
+            return `{
+--dk-bg:      #2b2b2b;
+--dk-bg-2:    #343434;
+--dk-bg-3:    #3c3c3c;
+--dk-line:    #474747;
+--dk-line-2:  #545752;
+--dk-text:    #e6e1dc;
+--dk-text-hi: #ffffff;
+--dk-link:    #6d9cbe;
+--dk-link-2:  #cc7833;
+--dk-visited: #da4939;
+--dk-hover:   #676b65;
+--dk-focus:   #545752;
+--dk-warn-bg: #402222;
+--dk-warn-fg: #ffc66d;
+--dk-warn-ln: #da4939;
+--dk-diff-del-bg:   #600;
+--dk-diff-del-fg:   #e6e1dc;
+--dk-diff-add-bg:   #144212;
+--dk-diff-add-fg:   #e6e1dc;
+--dk-diff-line-bg:  #2b2b2b;
+--dk-diff-line-fg:  #bc9458;
+--dk-diff-bar:      #474747;
+--dk-icon-filter:   brightness(0) invert(0.86);
+--dk-icon-filter-hi: brightness(0) invert(1);
+--dk-placeholder:   #888888;
+--dk-toc-item:      #e6e1dc;
+/* 新增补全ini需要的变量，railcasts2配色适配 */
+--dk-builtin-fg: #ff9944;
+--dk-error-fg-raw: #FF0000;
+--dk-hit-bg: #000000;
+--dk-stderr-bg: #000000;
+--dk-stderr-fg: #da4939;
+--dk-stdout-fg: #6d9cbe;
+}`;
+        case 'oblivion2':
+            return `{
+--dk-bg:      #2e3436;
+--dk-bg-2:    #373c3e;
+--dk-bg-3:    #414649;
+--dk-line:    #4c5254;
+--dk-line-2:  #585c5e;
+--dk-text:    #ffffff;
+--dk-text-hi: #ffffff;
+--dk-link:    #729fcf;
+--dk-link-2:  #8ae234;
+--dk-visited: #ad7fa8;
+--dk-hover:   #a52a2a;
+--dk-focus:   #292929;
+--dk-warn-bg: #442222;
+--dk-warn-fg: #ef2929;
+--dk-warn-ln: #a52a2a;
+--dk-diff-del-bg:   #582424;
+--dk-diff-del-fg:   #8ae234;
+--dk-diff-add-bg:   #2c4258;
+--dk-diff-add-fg:   #729fcf;
+--dk-diff-line-bg:  #2e3436;
+--dk-diff-line-fg:  #edd400;
+--dk-diff-bar:      #4c5254;
+--dk-icon-filter:   brightness(0) invert(0.90);
+--dk-icon-filter-hi: brightness(0) invert(1);
+--dk-placeholder:   #888a85;
+--dk-toc-item:      #ffffff;
+/* 新增补全ini需要的变量，oblivion2原配色 */
+--dk-builtin-fg: tomato;
+--dk-error-fg-raw: #FF0000;
+--dk-hit-bg: #000000;
+--dk-stderr-bg: #ffffff;
+--dk-stderr-fg: #FB0000;
+--dk-stdout-fg: #678CB1;
+}`;
     }
 }
 
-function scheme_generation_b(color_theme='grey',if_not_qt_empty_theme=false,write2global=true){
+function scheme_generation_b(color_theme='railcasts2',if_not_qt_empty_theme=false,write2global=true){
     if (if_not_qt_empty_theme && !is_qt_b()){
         color_theme='';
     }
@@ -207,9 +387,9 @@ function scheme_generation_b(color_theme='grey',if_not_qt_empty_theme=false,writ
             'l': Math.min(1, bghsl['l'] * 1.8) // 提高亮度系数
         });
         scheme_dict['pink'] = hsl2hex_b({
-            'h': 1 - bghsl['h'],
-            's': 1 - bghsl['s'],
-            'l': Math.min(1, bghsl['l'] * 1.8) // 提高亮度系数
+            'h': Math.abs(0.95 - bghsl['h']),
+            's': Math.abs(1 - bghsl['s']),
+            'l': Math.min(1, bghsl['l'] * 1.3) // 提高亮度系数
         });
         scheme_dict['selection'] = hsl2hex_b({
             'h': Math.min(1, bghsl['h'] + 0.09), //0.17
@@ -507,7 +687,7 @@ function checkbox_kl_color_b(csid,setvalue=-1){
     if (!ocheck){return;}
 
     if (setvalue==-1){
-        if (obj.style.color==hex2rgb_b(scheme_global["memo"],'str')){
+        if (hex2rgb_b(obj.style.color,'str')==hex2rgb_b(scheme_global["memo"],'str')){
             obj.style.color=scheme_global["a"];
             ocheck.checked=true;
         } else {
@@ -1047,19 +1227,28 @@ function hex2rgb_b(hex,return_type=''){
     if (typeof hex !== 'string'){
         hex=hex.toString();
     }
-    //hex支持颜色名称输入 - 保留注释
-    var shorthandRegex = /^#?([a-f\d])([a-f\d])([a-f\d])$/i;
-    hex = hex.replace(shorthandRegex, function(m, r, g, b){
-        return r + r + g + g + b + b;
-    });
     
-    var result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
-    if (result==null){
-        hex=color_name2hex_b(hex);
-        result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+    let rgb_t=hex.match(/^\s*rgb\(\s*(\d+),\s*(\d+),\s*(\d+)\s*\)\s*$/) || [];    //[ "rgb(124, 183, 255)", "124", "183", "255" ] - 保留注释
+    if (rgb_t.length==4){
+        var bljg=[parseInt(rgb_t[1]),parseInt(rgb_t[2]),parseInt(rgb_t[3])];
+    } else {
+        //hex支持颜色名称输入 - 保留注释
+        var shorthandRegex = /^#?([a-f\d])([a-f\d])([a-f\d])$/i;
+        hex = hex.replace(shorthandRegex, function(m, r, g, b){
+            return r + r + g + g + b + b;
+        });
+        
+        var result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+        if (result==null){
+            hex=color_name2hex_b(hex);
+            result = /^#?([a-f\d]{2})([a-f\d]{2})([a-f\d]{2})$/i.exec(hex);
+        }
+        //result 形如：[ "#7cb7ff", "7c", "b7", "ff" ] - 保留注释
+        
+        var bljg = result ? [parseInt(result[1], 16), parseInt(result[2], 16), parseInt(result[3], 16)] : false;
+        //bljg 形如：[ 124, 183, 255 ] - 保留注释
     }
-
-    var bljg = result ? [parseInt(result[1], 16), parseInt(result[2], 16), parseInt(result[3], 16)] : false;
+    
     if (return_type=='str'){
         if (bljg===false){
             return '';
@@ -1067,9 +1256,7 @@ function hex2rgb_b(hex,return_type=''){
             return 'rgb('+bljg.join(', ')+')';
         }
     } else if (return_type=='dict'){
-        if (bljg[0]==undefined || bljg[1]==undefined || bljg[2]==undefined){
-            return null;
-        }
+        if (bljg[0]==undefined || bljg[1]==undefined || bljg[2]==undefined){return null;}
         return {r:bljg[0],g:bljg[1],b:bljg[2]};
     } else {
         return bljg;
@@ -2135,11 +2322,11 @@ function change_colors_b(csstr){
     }
     
     if (csstr=='' || csstr=='default'){
-        if (scheme_global['dark_mode']==''){
-            csstr='black,white';
-        } else {
-            csstr='white,black';
-        }
+        //f (scheme_global['dark_mode']==''){
+            //csstr='black,white';
+        //} else {
+            csstr=scheme_global['color']+','+scheme_global['background'];
+        //}
     }    
     
     var list_t=csstr.split(',');

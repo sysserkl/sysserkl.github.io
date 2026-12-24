@@ -557,7 +557,7 @@ function homophonic_words_hzpy(ratio=-1){
     function sub_homophonic_words_hzpy_includes(pystring,aletter){
         if (pystring.includes(aletter)){return 1;}
         
-        var letters='áàǎāéèěēíìǐīóòǒōúùǔū';
+        var letters=double_byte_b()[0];
         var blat=letters.indexOf(aletter);
         if (blat==-1){return 0;}
         blat=Math.floor(blat/4);

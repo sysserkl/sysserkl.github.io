@@ -16,6 +16,16 @@ function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0,add_rec
         }    
     }
     
+    function sub_olds_words_batch_today_words_day_add(csdate){
+        let today=parseInt(csdate.slice(-2));
+        if (today==1){
+            today=31;
+        }
+        today=(today-1)*words_count_per_page+1;
+        
+        date_set.add(today);    
+    }
+    
     var t0 = performance.now();
 
     en_word_temp_get_b();
@@ -30,8 +40,13 @@ function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0,add_rec
     
     var islast=false;
     var ignore_words=[];
+    
+    let date_set=new Set([1]);
     while (true){
-        bljg=bljg+'<h3 class="h3_enwords_today">'+blxl+'. '+date2str_b('-',theday)+'</h3>';
+        let bldate=date2str_b('-',theday);
+        sub_olds_words_batch_today_words_day_add(bldate);
+        
+        bljg=bljg+'<h3 class="h3_enwords_today">'+blxl+'. '+bldate+'</h3>';
         var list_t=[];
         
         get_day_words_enwc_b(theday.getDate(),theday.getMonth()+1,'old',false,false);
@@ -56,18 +71,18 @@ function olds_words_batch_today_words(rnd_words_num=0,cn_def_words_num=0,add_rec
         if (islast || blxl>30){break;}
     }
 
+    console.log(date_set);
     if (add_recent_words){
-        let today=parseInt(today_str_b().slice(-2));
-        if (today==1){
-            today=31;
-        }
-        today=(today-1)*words_count_per_page+1;
+        //let today=parseInt(today_str_b().slice(-2));
+        //if (today==1){
+            //today=31;
+        //}
+        //today=(today-1)*words_count_per_page+1;
         
-        let date_set=new Set([1]);
-        date_set.add(today);
-        
+        //date_set.add(today);
+
         for (let item of date_set){
-            let list_t=recent_words_list_enwords_b(today,words_count_per_page,false,false);
+            let list_t=recent_words_list_enwords_b(item,words_count_per_page,false,false);
             bljg=bljg+enwords_array_to_html_b(list_t,false)+'<hr />';
             result_t=result_t.concat(list_t);
         }

@@ -967,26 +967,39 @@ function en_sentence_mobile_b(){
 }
 
 function en_word_temp_important_init_b(){
+    //highlight
     if (typeof en_words_temp_important_global == 'undefined'){
         en_words_temp_important_global=[];  //全局变量 - 保留注释
     }
 }
 
+function en_word_important_color_b(){
+    if (typeof en_word_important_color_global == 'undefined'){
+        en_word_important_color_global=[scheme_global['menu_text_hover'],scheme_global['textSecondary']];
+        en_word_important_color_global.push(hex2rgb_b(en_word_important_color_global[0],'str'));
+        en_word_important_color_global.push(hex2rgb_b(en_word_important_color_global[1],'str'));
+    }
+    
+    return en_word_important_color_global;
+}
+
 function en_word_temp_important_change_b(ospan){
     var csword=ospan.innerText;
     en_word_temp_important_init_b();
-    if (ospan.style.color==''){
+
+    let color_list=en_word_important_color_b();
+    if (hex2rgb_b(ospan.style.color,'str')!==color_list[2]){
         if (!en_words_temp_global.includes(csword) || en_words_temp_important_global.includes(csword)){return;}
         
         var old_word=enwords_recent_bookmark_get_b();
         if (old_word==csword){return;}
         en_words_temp_important_global.push(csword);
-        ospan.style.color=scheme_global['menu_text_hover'];
+        ospan.style.color=color_list[0];
     } else {
         var blat=en_words_temp_important_global.indexOf(csword);
         if (blat>=0){
             en_words_temp_important_global.splice(blat,1);
-            ospan.style.color='';
+            ospan.style.color=color_list[1];
         }
     }
     enwords_temp_2_local_storage_b(en_words_temp_global);
@@ -1368,7 +1381,7 @@ function popup_def_b(ospan){
 }
 
 function popup_words_links_b(event,csword,ew=false,def_button=false,ospan=false,mobile_font_size='1.8rem'){
-    var bljg='<span class="span_popup_word" style="cursor:pointer;font-weight:bold;'+(en_words_temp_important_global.includes(csword)?'color:'+scheme_global['a-hover']+';':'')+'" onclick="en_word_temp_important_change_b(this);">'+csword+'</span> ';
+    var bljg='<span class="span_popup_word" style="cursor:pointer;font-weight:bold;color:'+en_word_important_color_b()[(en_words_temp_important_global.includes(csword)?0:1)]+';" onclick="en_word_temp_important_change_b(this);">'+csword+'</span> ';
     if (def_button){
         bljg=bljg+'<span class="span_link" onclick="popup_def_b(this);">def</span> ';
     }
@@ -1658,7 +1671,7 @@ function enwords_array_to_html_b(csarray,showstatus=true,isrecent=false,csword='
         }
         if (blitem_t.length<3){continue;}
         
-        if (length_t>200 && (blxl+1) % 25 == 0 || length_t<=200 && (blxl+1) % 10 == 0 || blxl==length_t-1){
+        if (length_t>200 && (blxl+1) % 25 == 0 || length_t<=200 && (blxl+1) % 10 == 0 || blxl==0 || blxl==length_t-1){
             bljg=bljg+'<a name="line_'+line_pref+'_'+(blxl+1)+'"></a>';
             jumpstr=jumpstr+'<a href="#line_'+line_pref+'_'+(blxl+1)+'" class="a_oblong_box">'+(blxl+1)+'</a> ';
         }
@@ -1698,10 +1711,12 @@ function enwords_array_to_html_b(csarray,showstatus=true,isrecent=false,csword='
     if (showstatus){
         top_bottom_arrow_b('div_top_bottom',csarray.length+' ');
     }
+    
     if (jumpstr!==''){
-        jumpstr='<p class="p_jump_en_b">'+jumpstr+'</p>';
+        return '<p class="p_jump_en_b">▼'+jumpstr+'</p>'+bljg+'<p class="p_jump_en_b">▲'+jumpstr+'</p>';
+    } else {
+	    return bljg;
     }
-	return jumpstr+bljg;
 }
 
 function enwords_lines_2_js_array_b(aword,emoji_list,three_lines=false){
@@ -3713,16 +3728,26 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
         case 'cnwords':
             enwords_definition_2_multilines_b();
             var ospans=document.querySelectorAll('span.span_explanation');
+            let characters=double_byte_b().join('');
+            let reg_exp=new RegExp('[“”‘’〘〙—–'+characters+']','g');
+            let db_set=new Set();
             for (let one_span of ospans){
                 var txt_list=[];
                 var olis=one_span.querySelectorAll('span.span_explanation li');
                 for (let one_li of olis){
-                    if (one_li.innerText.replace(/[“”‘’〘〙—–]/g,'').match(/[^\x00-\xff]/)){
+                    let match_list=one_li.innerText.replace(reg_exp,'').match(/[^\x00-\xff]/) || [];
+                    if (match_list.length>0){
                         txt_list.push(one_li.innerText+'。');
+                        if (match_list.length<5){
+                            db_set=array_union_b(db_set,new Set(match_list),true);
+                        }
                     }
                 }            
                 one_span.outerHTML='<p>🇨🇳'+txt_list.join('')+'🇨🇳</p>';
             }
+            db_set=Array.from(db_set);
+            db_set.sort();
+            console.log(db_set);
             break;
     }
     

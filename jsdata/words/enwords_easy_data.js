@@ -2632,6 +2632,43 @@ tantalise
 pitiably
 pitiableness
 tantaliser
+bear market
+decolonialization
+doomscroll
+ethnology
+finable
+fortune teller
+geophysics
+housephone
+oftentimes
+originator
+profascist
+Richter
+self-treatment
+sheepishly
+unmovable
+unprovable
+Texan
+small forward
+speeding ticket
+speedrun
+srsly
+standard lamp
+stomach-churning
+stomatology
+stopwork
+gold-digger
+ranchmen
+geo-fence
+nonracist
+eyedropper
+hydroponic
+mustn't
+side-effect
+Swansea
+birthparent
+grief-stricken
+
 
 
 `.trim().split('\n');

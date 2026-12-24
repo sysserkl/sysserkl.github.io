@@ -5340,3 +5340,9 @@ function load_web_py_b(event,input_query_str='',div_id='div_ime_webpy'){
         sub_load_web_py_b_fn(true);
     }
 }
+
+function double_byte_b(){
+    var letters='áàǎāéèěēíìǐīóòǒōúùǔū';
+    var others='ʊăəʒΩ〈【】™ˈ†ɔ̃ş';    
+    return [letters,others];
+}
