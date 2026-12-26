@@ -1,12 +1,12 @@
 function mobile_style_klsnews_b(){
     var mobile_t=[
     '#divhtml {margin:0px 0.5rem;}',
-    'sup.sup_sele_en {font-size:0.2rem;color:black;border-bottom:0.3rem #92addb solid;}',
+    'sup.sup_sele_en {font-size:0.2rem;color:black;border-bottom:0.3rem '+scheme_global["menu_border"]+' solid;}',
     ];
     
 	var pc_t=[
     '#divhtml {margin-left:'+(parseInt(document.body.clientWidth)*0.5)/2+'px; max-width:'+Math.max(700,(parseInt(document.body.clientWidth)*0.5))+'px;}',
-    'sup.sup_sele_en {font-size:0.8rem;color:black;border-bottom:3px #92addb solid;}',
+    'sup.sup_sele_en {font-size:0.8rem;color:black;border-bottom:3px '+scheme_global["menu_border"]+' solid;}',
     ];
 	mobile_style_b(mobile_t, pc_t);
 }
@@ -421,7 +421,7 @@ function classify_sites_klsnews_b(bottom_eng=true,sort_by_day=false,show_cn_en='
     function sub_classify_sites_klsnews_b_link(bly,blxl){
         var str_t='<p ';
         if (bly % 2 == 1){
-            str_t=str_t+'style="padding:0.5rem;font-size:1rem;background-color:#efefef;"';
+            str_t=str_t+'style="padding:0.5rem;font-size:1rem;background-color:'+scheme_global["menu_active"]+';"';
         } else {
             str_t=str_t+'style="padding:0.5rem;font-size:1rem;"';
         }
@@ -667,7 +667,7 @@ function words_translate_klsnews_b(){
             }
         }
         masonrydiv_klsnews_b();
-        document.getElementById('label_translation').innerHTML='<span style="color:red;font-size:0.8rem;font-weight:normal;">(已翻译)</span>';
+        document.getElementById('label_translation').innerHTML='<span style="color:'+scheme_global["a-hover"]+';font-size:0.8rem;font-weight:normal;">(已翻译)</span>';
     } else {
         document.getElementById('label_translation').innerHTML='';
     }
@@ -722,7 +722,7 @@ function rnd_links_klsnews_b(cscount=0){
     var list_t=[];
     var bgcolor=hex2rgb_b(scheme_global['pink'],'str');
     for (let blno=0,lent=odiv2as.length;blno<lent;blno++){
-        if (odiv2as[blno].style.backgroundColor==bgcolor){continue;}
+        if (hex2rgb_b(odiv2as[blno].style.backgroundColor,'str')==bgcolor){continue;}
         list_t.push(blno);
     }
     var bltotal_t=Math.floor((Math.random()*20)+1);
@@ -896,7 +896,7 @@ function getlines_klsnews_b(jssearchkey='',csno=1,cslines=50){
         if (blxl % 2==0){
             bljg=bljg+'<p style="font-size:1.1rem;padding:0.2rem 0.5rem;">';
         } else {
-            bljg=bljg+'<p style="font-size:1.1rem;background-color:#efefef;padding:0.2rem 0.5rem;">';
+            bljg=bljg+'<p style="font-size:1.1rem;background-color:'+scheme_global["menu_active"]+';padding:0.2rem 0.5rem;">';
         }
         bljg=bljg+(blxl+1)+'. ';
         bljg=bljg+longtxts_klsnews_b(selected_list[blxl],true);
@@ -969,7 +969,7 @@ function dbc_list_klsnews_b(cskeys,csshow_websites=false,csoneday=false){
             }
             bljg=bljg+' href="?day_dbf='+str_t+'">';
             if (csshow_websites==false && cskeys.substring(0,10)==file_date && cskeys.split('_')[1]==item[0]){
-                bljg=bljg+'<font color=red><b>'+html_title+'</b></font>';
+                bljg=bljg+'<font color='+scheme_global["a-hover"]+'><b>'+html_title+'</b></font>';
             } else {
                 bljg=bljg+html_title;
             }
@@ -997,7 +997,7 @@ function dbc_list2_klsnews_b(cskeys){
                 href_link=href_link+'&expand';
             }
             
-            var html_title=(cskeys==file_date+'_'+item[0]?'<font color=red><b>'+item[1]+'</b></font>':item[1]);  
+            var html_title=(cskeys==file_date+'_'+item[0]?'<font color='+scheme_global["a-hover"]+'><b>'+item[1]+'</b></font>':item[1]);  
             group_list.push([html_title,'location.href=\''+href_link+'\';',true]);
         }
         
@@ -1167,6 +1167,13 @@ function span_fav_show_hide_klsnews_b(){
 }
 
 function buttons_klsnews_b(){
+    for (let one_id of ['span_search_key','div_dbcname']){
+        let odiv=document.getElementById(one_id);
+        if (odiv){
+            odiv.style.backgroundColor=scheme_global['menu_active'];
+        }
+    }
+    
     var button_size='0.9rem;'
     var button_more='';
     button_more=button_more+'<div class=klmenu><button style="font-size:'+button_size+';">'+checkbox_kl_b('input_focus','只显示重点条目')+'</button></div>';

@@ -141,15 +141,17 @@ function menu_bigfile(){
     var group_list=[
     ['⚪ reg','klmenu_check_b(this.id,true);',false,'span_reg_bigfile'],
     ['⚪ 将bigfile作为第一数据源','first_source_set_bigfile();',false,'span_first_source_bigfile'],
+    ['⚪ 深色主题','dark_mode_set_bigfile();',false,'span_dark_mode_bigfile'],
     ['⚪ 重复播放','klmenu_check_b(this.id,true);',false,'span_repeat_play_bigfile'],
     ];    
     klmenu_config.push(menu_container_b(str_t,group_list,''));
 
-    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'𖧶','20rem','1rem','1rem','30rem')+'<span id="span_menu_htm_bigfile"></span>'+klmenu_b(klmenu_batch,'📦','19rem','1rem','1rem','30rem')+klmenu_b(klmenu_sound,'🔊','15rem','1rem','1rem','30rem')+klmenu_b(klmenu_config,'⚙','19rem','1rem','1rem','30rem'),'','0rem')+' ');
+    document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu1,'𖧶','20rem','1rem','1rem','30rem')+'<span id="span_menu_htm_bigfile"></span>'+klmenu_b(klmenu_batch,'📦','19rem','1rem','1rem','30rem')+klmenu_b(klmenu_sound,'🔊','15rem','1rem','1rem','30rem')+klmenu_b(klmenu_config,'⚙','16rem','1rem','1rem','30rem'),'','0rem')+' ');
     
     klmenu_check_b('span_reg_bigfile',true);
     klmenu_check_b('span_decode_bigfile',true);
     first_source_set_bigfile(false);
+    dark_mode_set_bigfile(false);
 }
 
 function sound_play_bigfile(csname,cstype){
@@ -312,16 +314,11 @@ function file_date_form_bigfile(){
 }
 
 function first_source_set_bigfile(do_change=true){
-    if (do_change){
-        var current_value=(local_storage_get_b('first_source_bigfile')==='0'?'1':'0');
-        localStorage.setItem('first_source_bigfile',current_value);
-    } else {
-        var current_value=(local_storage_get_b('first_source_bigfile')!=='1'?'0':'1');
-    }
-    
-    if (klmenu_check_b('span_first_source_bigfile',false)!==(current_value=='1')){
-        klmenu_check_b('span_first_source_bigfile',true);
-    }
+    check_by_local_storage_b('span_first_source_bigfile','first_source_bigfile',do_change);
+}
+
+function dark_mode_set_bigfile(do_change=true){
+    check_by_local_storage_b('span_dark_mode_bigfile','dark_mode_bigfile',do_change);
 }
 
 function upload_a_bigfile(){

@@ -5343,6 +5343,29 @@ function load_web_py_b(event,input_query_str='',div_id='div_ime_webpy'){
 
 function double_byte_b(){
     var letters='áàǎāéèěēíìǐīóòǒōúùǔū';
-    var others='ʊăəʒΩ〈【】™ˈ†ɔ̃ş';    
+    var others='δ♍ʊăəʒΩ〈【】™ˈ†ɔ̃ş';    
     return [letters,others];
+}
+
+function dom_content_load_wait_b(dom_str='',run_fn=false,old_content='',cstimes=0){
+    if (cstimes>50){
+        console.log('失败，等待次数',cstimes);
+        if (typeof run_fn == 'function'){
+            run_fn(false);
+        }        
+        return;
+    }
+    
+    let new_content=document.querySelector(dom_str).innerText;
+    if (old_content!==new_content){
+        old_content=new_content;
+        cstimes=cstimes+1;
+        setTimeout(function (){dom_content_load_wait_b(dom_str,run_fn,old_content,cstimes);},2000);
+        return;
+    }
+    
+    console.log('成功，等待次数',cstimes);
+    if (typeof run_fn == 'function'){
+        run_fn(true);
+    }
 }

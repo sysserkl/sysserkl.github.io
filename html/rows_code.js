@@ -185,10 +185,15 @@ function menu_klr2(){
     '<span class="span_menu" onclick="'+str_t+'html_to_image_klr_b();">保存为图片</span>',
     '<span class="span_menu" onclick="'+str_t+'setInterval(random_strs_klr2,5000);">每5秒生成随机字符串到剪贴板</span>',
     '<span class="span_menu" onclick="'+str_t+'random_txt_files_klr2('+fsize+');">随机生成'+fsize+'MB文本文件</span>',
-    '<span class="span_menu" onclick="scheme_div_b();">页面主题</span>',
     '<span class="span_menu" onclick="'+str_t+'service_worker_delete_b(\'rows\');">更新版本</span>',
     ]);
 
+    var group_list=[
+    ['页面主题','scheme_div_b();',true],
+    ['近似颜色','similar_color_klr2();',true],
+    ];    
+    klmenu_fn.push(menu_container_b(str_t,group_list,''));
+    
     var group_list=[
     ['md->HTML','markdown2html_klr2();',true],
     ['HTML->md','markdown2html_klr2(true);',true],
@@ -274,6 +279,18 @@ function menu_klr2(){
     var klmenu_config=root_font_size_menu_b(str_t,true,true,false,true,'','span_title');
     
     document.getElementById('span_title').insertAdjacentHTML('beforebegin',klmenu_multi_button_div_b(klmenu_b(klmenu_fn,'','28rem','1rem','1rem','60rem')+klmenu_b(klmenu_ende,'🛡️','17rem','1rem','1rem','60rem')+klmenu_b(klmenu_sort,'↕','12rem','1rem','1rem','60rem')+klmenu_b(klmenu_convert,'↔','20rem','1rem','1rem','60rem')+klmenu_b(klmenu_batch,'🗂','28rem','1rem','1rem','60rem')+klmenu_b(klmenu_links,'L','12rem','1rem','1rem','60rem')+klmenu_b(klmenu_config,'⚙','22rem','1rem','1rem','60rem'),'','0rem','','menus_klr2')+' ');
+}
+
+function similar_color_klr2(){
+    var blstr=(prompt('输入颜色值（如#336644）：') || '').trim();
+    if (blstr==''){return;}
+    let list_t=color_similarity_b(blstr).slice(0,10);
+    for (let blxl=0,lent=list_t.length;blxl<lent;blxl++){
+        list_t[blxl]=list_t[blxl]['key'] +' | '+ list_t[blxl]['value']+' | '+ list_t[blxl]['similarity'];
+    }
+    if (list_t.length>0){
+        alert(list_t.join('\n'));
+    }
 }
 
 function markdown_h_change_klr2(is_revert=false){

@@ -1649,7 +1649,7 @@ function enwords_array_to_html_b(csarray,showstatus=true,isrecent=false,csword='
     }
 
 	var length_t=csarray.length;
-    var jumpstr='';
+    var jumpstr=[];
     
     if (isrecent==false){
         var recent_bookmark='';
@@ -1673,7 +1673,7 @@ function enwords_array_to_html_b(csarray,showstatus=true,isrecent=false,csword='
         
         if (length_t>200 && (blxl+1) % 25 == 0 || length_t<=200 && (blxl+1) % 10 == 0 || blxl==0 || blxl==length_t-1){
             bljg=bljg+'<a name="line_'+line_pref+'_'+(blxl+1)+'"></a>';
-            jumpstr=jumpstr+'<a href="#line_'+line_pref+'_'+(blxl+1)+'" class="a_oblong_box">'+(blxl+1)+'</a> ';
+            jumpstr.push('<a href="#line_'+line_pref+'_'+(blxl+1)+'" class="a_oblong_box">'+(blxl+1)+'</a>');
         }
         
         if (isrecent && blitem_t[0]==recent_bookmark){
@@ -1712,8 +1712,8 @@ function enwords_array_to_html_b(csarray,showstatus=true,isrecent=false,csword='
         top_bottom_arrow_b('div_top_bottom',csarray.length+' ');
     }
     
-    if (jumpstr!==''){
-        return '<p class="p_jump_en_b">▼'+jumpstr+'</p>'+bljg+'<p class="p_jump_en_b">▲'+jumpstr+'</p>';
+    if (jumpstr.length>1){  //只有1个时，即只有1个单词 - 保留注释
+        return '<p class="p_jump_en_b">▼'+jumpstr.join(' ')+'</p>'+bljg+'<p class="p_jump_en_b">▲'+jumpstr.join(' ')+'</p>';
     } else {
 	    return bljg;
     }
@@ -3676,7 +3676,14 @@ function month_day_get_today_words_b(){
     return [month1,day1,month2,day2];
 }
 
-function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sentence'){
+function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sentence',run_fn=false,query_str='#divhtml',is_first_run=true,letter_mode='false'){
+    if (is_first_run){
+        dom_content_load_wait_b(query_str,function (is_ok){
+            if(!is_ok){return;}
+            pure_words_sentences_b(remove_words_without_sentence,cstype,run_fn,query_str,false);
+        });
+    }
+    
     let dom_strings=[
     'div.div_enword_batch',
     'h3.h3_article_ensentence',
@@ -3711,14 +3718,29 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
             one_dom.parentNode.removeChild(one_dom);
         }
     }
-
+    
     var owords=document.querySelectorAll('span.a_word');
     if (!document.querySelector('span.span_word_2_character')){
-        for (let one_word of owords){
-            one_word.insertAdjacentHTML('afterend','<span class="span_word_2_character">. '+one_word.innerText.replace(/[\s\-]/g,'').split('').join('--')+'. <b>'+one_word.innerText+'</b>.</span>');
+        if (letter_mode=='homophone'){
+            var homophone_dict=alphabet_homophones_b();    
+            for (let one_word of owords){
+                let letter_t=one_word.innerText.replace(/[\s\-]/g,'').toUpperCase().split('');
+                for (let blxl=0,lent=letter_t.length;blxl<lent;blxl++){
+                    if (letter_t[blxl] in homophone_dict){
+                        letter_t[blxl]=homophone_dict[letter_t[blxl]][0];
+                    }
+                }
+                let join_str=letter_t.join('-').toUpperCase();
+                one_word.insertAdjacentHTML('afterend','<span class="span_word_2_character">. '+join_str+'. <b>'+one_word.innerText+'</b>.</span>');
+            }
+        } else {
+            for (let one_word of owords){
+                let join_str=one_word.innerText.replace(/[\s\-]/g,'').toUpperCase().split('').join('--');
+                one_word.insertAdjacentHTML('afterend','<span class="span_word_2_character">. '+join_str+'. <b>'+one_word.innerText+'</b>.</span>');
+            }
         }
     }
-    
+        
     switch (cstype){
         case 'sentence':
             if (remove_words_without_sentence=='ASK'){
@@ -3761,4 +3783,12 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
             }
         }
     }
+
+    if (typeof run_fn == 'function'){
+        run_fn();
+    }
+}
+
+function alphabet_homophones_b(){
+    return { A: ["eh", "ay"], B: ["be", "bee"], C: ["sea", "see"], D: ["dee"], E: ["E"], F: ["eff"], G: ["gee"], H: ["aitch"], I: ["eye", "aye"], J: ["jay"], K: ["kay"], L: ["ell"], M: ["em"], N: ["en"], O: ["oh", "owe"], P: ["pea", "pee"], Q: ["cue", "queue"], R: ["are"], S: ["ess"], T: ["tea", "tee"], U: ["you"], V: ["vee"], W: ["double-u"], X: ["ex"], Y: ["why"], Z: ["zee"], }; 
 }

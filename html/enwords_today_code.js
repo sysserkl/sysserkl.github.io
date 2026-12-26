@@ -216,33 +216,23 @@ function menu_today_words(cstype){
     }
 }
 
-function init_today_words(){
-    function sub_init_today_words_wait(){
-        if (bltimes>15){
-            console.log('失败，等待次数',bltimes);
-            return;
-        }
-        let new_content=document.getElementById('divhtml').innerText;
-        if (old_content!==new_content){
-            old_content=new_content;
-            bltimes=bltimes+1;
-            setTimeout(sub_init_today_words_wait,1000);
-            return;
-        }
-        console.log('成功，等待次数',bltimes);
-        sub_init_today_words_save();
+function init_today_words(){   
+    function sub_init_today_words_save(){
+        save_today_words_b(bltype+'_');
     }
     
-    function sub_init_today_words_save(){
+    function sub_init_today_words_reorganize(){
+        let do_type='';
         switch (bltype){
             case 'ws':
-                pure_words_sentences_b(false);
-                save_today_words_b(bltype+'_');
+                do_type='sentence';
                 break;
             case 'wd':
-                pure_words_sentences_b(false,'cnwords');
-                save_today_words_b(bltype+'_');
+                do_type='cnwords';
                 break;
+        }
+        if (do_type!==''){
+            pure_words_sentences_b(false,do_type,sub_init_today_words_save);
         }
     }
     
@@ -255,8 +245,7 @@ function init_today_words(){
         enwords_mini_search_frame_form_b();
         olds_words_batch_today_words(rnd_cn_today_words_global[0],rnd_cn_today_words_global[1],document.getElementById('check_recent_words_today').checked);
         if (bltype!==''){
-            old_content=document.getElementById('divhtml').innerText;
-            setTimeout(sub_init_today_words_wait,1000);
+            sub_init_today_words_reorganize();
         }
     }
     //-----------------------
@@ -266,8 +255,6 @@ function init_today_words(){
     if (blm!=='' && bld!==''){
         bldate=validdate_b(date_2_ymd_b(false,'y')+'-'+blm+'-'+bld);        
     }
-    let bltimes=0;
-    let old_content='';
     
     enwords_mini_search_frame_style_b();
     top_bottom_arrow_b('div_top_bottom','',false,(ismobile_b()?'1.8rem':'1.4rem'),true,false,2);

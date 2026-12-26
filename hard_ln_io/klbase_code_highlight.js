@@ -1,5 +1,8 @@
-function prism_highlight_strings_klh_b(cscontent,filetype){
+function prism_highlight_strings_klh_b(cscontent,filetype,inline=false){
     var code_object=false;
+    
+    //这是一个 映射表（字典）： key：文件扩展名（如 .js）value：对应的代码语言类型（如 javascript）
+    //类似 '.cpp':'cpp', 不能省略 - 保留注释
     var codetype_dict={
     '.asp':'html',
     '.cpp':'cpp',
@@ -22,18 +25,28 @@ function prism_highlight_strings_klh_b(cscontent,filetype){
             codetype=filetype;
         }
     }
-    
+
     if (codetype==''){
-        return 'not found code type';
+        if (codetype_dict['.'+filetype]==undefined){
+            return 'not found code type';
+        } else {
+            codetype=codetype_dict['.'+filetype];
+        }
     }
     
-    var bljg='<pre class="line-numbers language-'+codetype+'">\n';
+    if (inline){
+        var bljg='';
+    } else {
+        var bljg='<pre class="line-numbers language-'+codetype+'">\n';
+    }
     bljg=bljg+'<code class="language-'+codetype+'">';        
     
     bljg=bljg+Prism.highlight(cscontent, Prism.languages[codetype], codetype);
     
     bljg=bljg+'</code>\n';
-    bljg=bljg+'</pre>\n';
+    if (!inline){
+        bljg=bljg+'</pre>\n';
+    }
     return bljg;
 }
 

@@ -79,7 +79,7 @@ function pages_day_enwc_b(jsname,cstype,csyear,csmonth,csday,use_asc=true){
     var list_t=day_range_in_one_month_b(csmonth,csday);
     var bljg='';
     for (let item of list_t){
-        bljg=bljg+'<span class="aclick"'+(item==csday?' style="color:red;"':'');
+        bljg=bljg+'<span class="aclick"'+(item==csday?' style="color:'+scheme_global['a-hover']+';"':'');
         switch (jsname){
             case 'get_day_words_enwc_b':
                 bljg=bljg+' onclick=\''+jsname+'('+item+',0,"'+cstype+'");\'>';
@@ -400,12 +400,13 @@ function days_enwc_b(only_plan=false){
 	var date1_tmp=default_date_b('',true);
 	var year_tmp=date1_tmp.getFullYear();
 	
-    var wordscount=[2026,21710];
-    var year_increment=2195;    //合适的数值可显示结果为万位整数 - 保留注释
+    var wordscount=[2025,20000];
+    var year_increment=1500;    //合适的数值可显示结果为万位整数 - 保留注释
     if (year_tmp>wordscount[0]){
         wordscount[1]=wordscount[1]+year_increment*(year_tmp-wordscount[0]);    //先修改wordscount[1] - 保留注释
         wordscount[0]=wordscount[0]+year_tmp-wordscount[0];
     }
+    console.log(wordscount);    //此行保留 - 保留注释
     
     var not_this_year=false;
     var years_used=(enwords.length - wordscount[1])/year_increment;  //已完成的单词数>计划数 - 保留注释
@@ -447,7 +448,7 @@ function days_enwc_b(only_plan=false){
         let words_sum=wordscount[1]+years_used*year_increment;
         if (scan_times>3){
             console.log(years_used,wordscount[0]+years_used,words_sum,mincount);
-            if (words_sum>=70000 && words_sum>=wordscount[1]+20000){
+            if (words_sum>=wordscount[1]+10000){
                 do_break=true;
             }
             else if ((wordscount[0]+years_used) % 10 !== 0 && words_sum<mincount){
@@ -513,7 +514,7 @@ function days_enwc_b(only_plan=false){
     
     var max_everyday_ceil=Math.max(2,Math.ceil(max_everyday));
 
-    for (let blxl=Math.max(3,Math.min(4,max_everyday_ceil));blxl<=6;blxl++){    //按每日 6 计算，每周须记忆单词 - 保留注释
+    for (let blxl=Math.max(3,Math.min(4,max_everyday_ceil));blxl<=4;blxl++){    //按每日 4 计算，每周须记忆单词 - 保留注释
         if (blxl!==max_everyday){
             blplan=blplan+sub_days_enwc_b_plan(blxl,blint,blvalue);
         }

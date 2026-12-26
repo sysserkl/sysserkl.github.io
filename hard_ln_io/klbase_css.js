@@ -323,8 +323,16 @@ function dark_theme_get_b(cstype){
 }
 
 function scheme_generation_b(color_theme='railcasts2',if_not_qt_empty_theme=false,write2global=true){
-    if (if_not_qt_empty_theme && !is_qt_b()){
-        color_theme='';
+    if (color_theme!==''){
+        if (if_not_qt_empty_theme && !is_qt_b()){
+            color_theme='';
+        }
+    }
+    
+    if (color_theme!==''){
+        if (local_storage_get_b('dark_mode_bigfile')!=='1'){
+            color_theme='';
+        }
     }
     
     if (typeof scheme_global == 'undefined'){
@@ -727,6 +735,19 @@ function klmenu_check_b(span_id,change_value=true){
     return blvalue;
 }
 
+function check_by_local_storage_b(check_id,local_id,do_change=true){
+    if (do_change){
+        var current_value=(local_storage_get_b(local_id)==='0'?'1':'0');
+        localStorage.setItem(local_id,current_value);
+    } else {
+        var current_value=(local_storage_get_b(local_id)!=='1'?'0':'1');
+    }
+    
+    if (klmenu_check_b(check_id,false)!==(current_value=='1')){
+        klmenu_check_b(check_id,true);
+    }
+}
+
 function local_storage_span_get_b(app_name,span_suffix,cstype,csdict=false){
     if (typeof cstype == 'string'){
         cstype=[cstype];
@@ -924,7 +945,7 @@ function popup_b(csid,cscontent='',csfontsize='',cswidth='',cspadding='',csline_
         cspadding='1rem';
     }
     var bljg='<div id="'+csid+'" ';
-    bljg=bljg+'style="position:'+csposition+';display:'+csdisplay+';margin-left:0.05rem;margin-top:0.5rem;padding:'+cspadding+'; border:0.1rem solid #c0c0c0;border-radius: 1rem; box-shadow: 0.3rem 0.3rem 0.3rem #c0c0c0;word-break:normal;word-wrap:normal;background-color:#f0f0f0;font-size:'+csfontsize+';max-width:'+cswidth+';z-index: 1;line-height:'+csline_height+';">'+cscontent+'</div>';
+    bljg=bljg+'style="position:'+csposition+';display:'+csdisplay+';margin-left:0.05rem;margin-top:0.5rem;padding:'+cspadding+'; border:0.1rem solid '+scheme_global["menu_border"]+';border-radius: 1rem; box-shadow: 0.3rem 0.3rem 0.3rem '+scheme_global["menu_border"]+';word-break:normal;word-wrap:normal;background-color:'+scheme_global["menu_active"]+';font-size:'+csfontsize+';max-width:'+cswidth+';z-index: 1;line-height:'+csline_height+';">'+cscontent+'</div>';
     return bljg;
 }
 
@@ -3294,7 +3315,7 @@ function main_container_generate_b(oparent,idname,cstop='50%'){
     var main_container = document.createElement('div');    
     oparent.parentNode.insertBefore(main_container,oparent);
     
-    main_container.style.cssText='position:fixed;float:right;z-index:99999;border: solid 1px black;background:#c0c0c0;opacity: 0.6; top:'+cstop+'; left:0%;';
+    main_container.style.cssText='position:fixed;float:right;z-index:99999;border: solid 1px black;background:'+scheme_global["menu_border"]+';opacity: 0.6; top:'+cstop+'; left:0%;';
     main_container.setAttribute('id',idname);
     main_container.setAttribute('onmouseover','this.style.opacity=1');
     main_container.setAttribute('onmouseout','this.style.opacity=0.6');
@@ -3310,7 +3331,7 @@ function buttons_do_type_generate_b(cscaption,button_name_list,do_type_fn,one_ch
 	var blobj = document.querySelector('body');
 	var parentDiv = blobj.parentNode;
 	parentDiv.insertBefore(sp1, blobj);
-	sp1.style.cssText='position:fixed;float:right;z-index:99999;border: dotted 0.05rem black;border-radius:1rem;padding:0.2rem;cursor:pointer;background:#f0f0f0;opacity: 0.4;margin-top:'+cstop+';';
+	sp1.style.cssText='position:fixed;float:right;z-index:99999;border: dotted 0.05rem black;border-radius:1rem;padding:0.2rem;cursor:pointer;background:'+scheme_global["menu_active"]+';opacity: 0.4;margin-top:'+cstop+';';
     sp1.setAttribute('onmouseover','this.style.opacity=1');
     sp1.setAttribute('onmouseout','this.style.opacity=0.4');
     
@@ -3888,7 +3909,7 @@ function color_similarity_b(color, opt, csdict=false){
     var method = opt.method || 'lab';           // 默认感知色差 CIE76
     var lw = (opt.lightnessWeight!=null) ? opt.lightnessWeight : 0.0;
     var src = hex2rgb_b(color,'dict');
-    if(!src) return {input:color, error:'invalid color', nearest:null, list:[]};
+    if (!src){return [];}
 
     var srcLab = method==='lab' ? rgb2lab_b(src.r,src.g,src.b) : null;
     var list = [];
@@ -3905,7 +3926,7 @@ function color_similarity_b(color, opt, csdict=false){
         if(!c) continue;
 
         var dist;
-        if(method==='lab'){
+        if (method==='lab'){
             var l=rgb2lab_b(c.r,c.g,c.b);
             var dL=srcLab.L-l.L, da=srcLab.a-l.a, db=srcLab.b-l.b;
             dist = Math.sqrt(dL*dL+da*da+db*db);       // CIE76，0~约200
@@ -3927,6 +3948,7 @@ function color_similarity_b(color, opt, csdict=false){
         list.push({key:k, value:csdict[k], rgb:c, distance:Math.round(dist*100)/100, similarity:sim});
     }
 
+    list.sort(function(a,b){return a.key>b.key?-1:1;});
     list.sort(function(a,b){return a.distance<b.distance?-1:1;});
     return list;
 }
