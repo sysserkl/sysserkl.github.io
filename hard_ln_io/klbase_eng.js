@@ -3682,6 +3682,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
             if(!is_ok){return;}
             pure_words_sentences_b(remove_words_without_sentence,cstype,run_fn,query_str,false);
         });
+        return;
     }
     
     let dom_strings=[
