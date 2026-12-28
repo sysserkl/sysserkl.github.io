@@ -2689,6 +2689,18 @@ unbalance
 undaunted
 task-oriented
 dust-coloured
+Krugman
+mountain pass
+night table
+questionee
+self-discovery
+semicolony
+Shannon
+sickbed
+Trotskyite
+junk food
+writing desk
+
 
 
 

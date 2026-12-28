@@ -65,7 +65,13 @@ function convert_2_py_theme_b(cstype){
     
     const ttk_pressed = sub_convert_2_py_theme_b_darken(hover, 0.6);
     const disabled_fg = sub_convert_2_py_theme_b_luminance(bg) < 128 ? '#8a8a8a' : '#b8b8b8';
-
+    //disabled_fg 不是“设计色”，而是“可用性色”
+    //disabled_fg 的作用只有一个：让禁用文字“明显不可交互”，但仍可读
+    //它不是品牌色、不是强调色、不是链接色，而是 系统行为色。
+    //系统级规范里，disabled 通常就是：暗色主题：灰（低对比）、亮色主题：灰（低对比）
+    //所以它的取值空间非常小，基本就这两类（暗背景 → #8a8a8a，亮背景 → #b8b8b8），这是 操作系统 / Tk / Qt / GTK 多年验证过的稳定值
+    //判断阈值 128 是 经典亮度分界
+    
     const out = {
         bg: bg,
         fg: vars['--dk-text-hi'],
@@ -659,7 +665,7 @@ function css_input_text_b(cslen=10,cstype='pc',csexpand=false,csstyle='',font_si
         csexpand=2;
     }
     if (csstyle==''){
-        var csstyle='border:0px;border-bottom:0.1rem solid #939598';
+        var csstyle='border:0px;border-bottom:0.1rem solid '+scheme_global['menu_border'];
     }
     if (cstype!=='mobile' && cslen>10){
         cslen=cslen+cslen/csexpand;
@@ -694,6 +700,7 @@ function checkbox_kl_color_b(csid,setvalue=-1){
     var ocheck=obj.getElementsByTagName('input')[0];
     if (!ocheck){return;}
 
+    console.log(hex2rgb_b(obj.style.color,'str'));
     if (setvalue==-1){
         if (hex2rgb_b(obj.style.color,'str')==hex2rgb_b(scheme_global["memo"],'str')){
             obj.style.color=scheme_global["a"];
@@ -1119,7 +1126,7 @@ function top_bottom_arrow_b(idname,csmemo='',cseng=false,csfsize='1.3rem',show_s
     }
     bljg=bljg+'<span onclick="if (confirm(\'是否关闭？\')){document.getElementById(\''+idname+'\').parentNode.removeChild(document.getElementById(\''+idname+'\'));}" style="cursor:pointer;">'+caption+'</span> ';
     odiv.innerHTML=bljg;
-    odiv.style.cssText='position:fixed; bottom:0%; right:0%; z-index:9999; color:black; font-size:'+csfsize+';padding:0 0.5rem; margin:0; border-radius:0.5rem;background-color:#bbbbbb;opacity:0.5;font-weight:bold;';
+    odiv.style.cssText='position:fixed; bottom:0%; right:0%; z-index:9999; color:'+scheme_global['buttonText']+'; font-size:'+csfsize+';padding:0 0.5rem; margin:0; border-radius:0.5rem;background-color:'+scheme_global['menu_border']+';opacity:0.5;font-weight:bold;';
     odiv.setAttribute('onmouseover','this.style.opacity=0.9;');
     odiv.setAttribute('onmouseout','this.style.opacity=0.5;');
     

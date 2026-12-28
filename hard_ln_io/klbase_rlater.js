@@ -374,7 +374,7 @@ function marked_link_style_rlater_b(cslink,cstitle,is_strong=false){
     if (readlater_marked_rows_global.includes(cslink)){
         return '<span style="background-color:'+scheme_global['shadow']+'; border-radius: 0.5rem;">'+cstitle+'</span>';
     } else if (is_strong){
-        return '<font color=red><strong>'+cstitle+'</strong></font>';
+        return '<font color='+scheme_global['a-hover']+'><strong>'+cstitle+'</strong></font>';
     }
     return cstitle;
 }

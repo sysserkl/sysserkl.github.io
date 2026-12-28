@@ -2429,7 +2429,7 @@ function klsofts_popup_b(event=false,odom=false,csstr='',fontsize=1){
         list_t[blxl]=klsofts_one_b(list_t[blxl],fontsize,false,'','',(blfound?' target=_blank':''));
     }
         
-    var odiv=popup_event_div_b(event,'div_common_softs',list_t.join(' '),'top_right','',1,'',scheme_global['button']);   //依赖klase_css.js - 保留注释
+    var odiv=popup_event_div_b(event,'div_common_softs',list_t.join(' '),'top_right','',1,'',scheme_global['button']);   //依赖klbase_css.js - 保留注释
     if (odiv && blfound){
         var blrect1=ogrand.getBoundingClientRect();
         var blrect2=odiv.getBoundingClientRect();
@@ -2516,7 +2516,7 @@ function klsofts_one_b(csitem,fontsize=2.5,addp=true,cshref='',jsstr='',new_tab=
     if (addp){
         bljg=bljg+(csitem[0].slice(-1)=='/'?'color:'+scheme_global["green"]+';':'color:'+scheme_global["color"]+';')+'" ';
     } else {
-        bljg=bljg+'color:black;" onmouseover="this.style.backgroundColor=\'white\';"  onmouseout="this.style.backgroundColor=\'\';" ';
+        bljg=bljg+'color:'+scheme_global['buttonText']+';" onmouseover="this.style.backgroundColor=\''+scheme_global['background']+'\';"  onmouseout="this.style.backgroundColor=\'\';" ';
     }
 
     if (is_js){
@@ -2539,7 +2539,7 @@ function klsofts_one_b(csitem,fontsize=2.5,addp=true,cshref='',jsstr='',new_tab=
             var blname=csitem[1];
             blname=blname.replace(/([^\s]{4,}) ([^\s]{3,})/g,'$1<br />$2');
             if (csitem[0].slice(-1)=='/'){
-                bljg=bljg+'<p style="color:green;">'+blname+'</p>';
+                bljg=bljg+'<p style="color:'+scheme_global['green']+';">'+blname+'</p>';
             } else {
                 bljg=bljg+'<p>'+blname+'</p>';
             }
@@ -3399,8 +3399,8 @@ function standalone_search_funs_b(cstitle='Search Standalone',cscontent='',diy_f
     
     style_list=[
     'ol#ol_result_standalone li{margin-bottom:0.5rem;}',
-    'ol#ol_result_standalone li:hover {background-color: #E9EEF2;}',
-    'span.span_row_no_standalone{font-size:0.8rem;color:grey;font-style:italic;cursor:pointer;}',
+    'ol#ol_result_standalone li:hover {background-color: '+scheme_global['highlight']+';}',
+    'span.span_row_no_standalone{font-size:0.8rem;color:'+scheme_global['memo']+';font-style:italic;cursor:pointer;}',
     diy_style,
     ];
 
@@ -5343,7 +5343,7 @@ function load_web_py_b(event,input_query_str='',div_id='div_ime_webpy'){
 
 function double_byte_b(){
     var letters='áàǎāéèěēíìǐīóòǒōúùǔū';
-    var others='δ♍ʊăəʒΩ〈【】™ˈ†ɔ̃ş';    
+    var others='…ˌ₂ɑɪʃδ♍ʊăəʒΩ〈【】《》™ˈ†ɔ̃ş';    
     return [letters,others];
 }
 

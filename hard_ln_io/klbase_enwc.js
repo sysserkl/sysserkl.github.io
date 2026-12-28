@@ -586,9 +586,16 @@ function menu_base_enwc_b(){
     var menu1=[
     '<a href="'+sele_path+'/html/enwords_exam.htm?n=100&type=recent" onclick="'+str_t+'" target=_blank>单词填空</a>',
     '<span class="span_menu" onclick="'+str_t+'rnd_cn_search_enwc_b();">随机中文词汇搜索</span>',
-    '<a href="'+sele_path+'/html/enwords_today.htm" onclick="'+str_t+'" target=_blank>Today Words</a>',
+    //'<a href="'+sele_path+'/html/enwords_today.htm" onclick="'+str_t+'" target=_blank>Today Words</a>',
     ];
 
+    let next_day=next_day_b().split('-');
+    var group_list=[
+    ['today words','window.open(\''+sele_path+'/html/enwords_today.htm\');',true],
+    ['tomorrow words','window.open(\''+sele_path+'/html/enwords_today.htm?m='+next_day[1]+'&d='+next_day[2]+'\');',true],
+    ];    
+    menu1.push(menu_container_b(str_t,group_list,''));
+    
     menu1.push(menu_easy_enwc_b(str_t));
     
     var group_list=[

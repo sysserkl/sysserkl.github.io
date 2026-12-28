@@ -1419,7 +1419,7 @@ function en_one_word_b(csword,csno=[-1,0],csrecent_word='',ew=false,def_button=f
 	
     var blword0=csword[0].replace(new RegExp("'",'g'),"\\'");
     if (csword[0].substring(0,4)=='=== ' && csword[0].slice(-4,)==' ==='){
-        return '<span style="padding-left:0.5rem;padding-right:0.5rem;font-weight:bold;background-color:'+scheme_global['skyblue']+';">'+csword[0]+'</span>';
+        return '<span class="span_date_kleng" style="padding-left:0.5rem;padding-right:0.5rem;font-weight:bold;background-color:'+scheme_global['skyblue']+';">'+csword[0]+'</span>';
     } 
 
     var do_change=(csword[1]=='' && csword[2]=='' ? ',this':'');
@@ -3702,6 +3702,7 @@ function pure_words_sentences_b(remove_words_without_sentence='ASK',cstype='sent
     'span.span_pronounce',
     'span.span_sentence_button_clicked',
     'span.span_sentence_button_init',
+    'span.span_date_kleng',
     ];
     
     switch (cstype){
