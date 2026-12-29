@@ -8,230 +8,64 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Mon, 28 Dec 2026 14:29:46 +0800</lastBuildDate>
-<item><title>Accused Pirate Refuses $5,750 FlavaWorks Settlement, Fights Google Subpoena - TorrentFreak</title><link>https://torrentfreak.com/accused-pirate-refuses-5750-flavaworks-settlement-fights-google-subpoena/</link></item>
-<item><title>Claude May Have Discovered 1968 Photo Taken from Space of China&amp;#39;s Nuclear Weapons Test - Slashdot</title><link>https://science.slashdot.org/story/26/12/28/0257225/claude-may-have-discovered-1968-photo-taken-from-space-of-chinas-nuclear-weapons-test</link></item>
-<item><title>After 26 Years, Freenet 1.0 Released - Slashdot</title><link>https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released</link></item>
-<item><title>Khan Academy Retiring Social Features, Deleting Over a Decade of Content - Slashdot</title><link>https://news.slashdot.org/story/26/12/28/0147258/khan-academy-retiring-social-features-deleting-over-a-decade-of-content</link></item>
-<item><title>Google Says It&amp;#39;s Adding Guardrails To Prevent Gemini From Weakening Cryptography - Slashdot</title><link>https://tech.slashdot.org/story/26/12/28/0054211/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</link></item>
-<item><title>Evidence Against Dark Matter Challenged, as Debate Rages On - Slashdot</title><link>https://science.slashdot.org/story/26/12/27/2347241/evidence-against-dark-matter-challenged-as-debate-rages-on</link></item>
-<item><title>Tonga Bets on New Electricity Source: Underwater Volcano Power - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/27/2115238/tonga-bets-on-new-electricity-source-underwater-volcano-power</link></item>
-<item><title>Windows 3.1 Source Code Leaks - Including Strange Comments From the 1990s - Slashdot</title><link>https://tech.slashdot.org/story/26/12/27/2035204/windows-31-source-code-leaks---including-strange-comments-from-the-1990s</link></item>
-<item><title>Marvel&amp;#39;s &amp;#39;Avengers: Doomsday&amp;#39; Earns $118M More, But Drops 68% From Last Weekend - Slashdot</title><link>https://entertainment.slashdot.org/story/26/12/27/191217/marvels-avengers-doomsday-earns-118m-more-but-drops-68-from-last-weekend</link></item>
-<item><title>Will All New Planets Be Discovered With AI? - Slashdot</title><link>https://science.slashdot.org/story/26/12/27/0529242/will-all-new-planets-be-discovered-with-ai</link></item>
-<item><title>Debian Anacron Backdoor Discovered In Recent Security Audit - Slashdot</title><link>https://it.slashdot.org/story/26/12/27/0626242/debian-anacron-backdoor-discovered-in-recent-security-audit</link></item>
-<item><title>How Flock Pushed Its Cameras To 40% of America&amp;#39;s Law Enforcement Agencies - Slashdot</title><link>https://yro.slashdot.org/story/26/12/27/0438205/how-flock-pushed-its-cameras-to-40-of-americas-law-enforcement-agencies</link></item>
-<item><title>Celebrate with a Personal New Years Eve Ball Drop - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/27/celebrate-with-a-personal-new-years-eve-ball-drop/</link></item>
-<item><title>Congratulations, it’s DOOM on a pregnancy… - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/27/congratulations-its-doom-on-a-pregnancy-test/</link></item>
-<item><title>Turning a stock PlutoSDR-style board into a DECT… - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/27/turning-a-stock-plutosdr-style-board-into-a-dect-nr-radio/</link></item>
-<item><title>Shipping Alert: Adafruit Not Shipping Orders on Christmas Day December 25, 2026 - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/22/shipping-alert-adafruit-not-shipping-orders-on-christmas-day-december-25-2026/</link></item>
-<item><title>Adafruit Holiday Shipping 2026 – DEADLINES APPROACHING – UPS 3 Day, 2 Day and Next Day - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/11/adafruit-holiday-shipping-2026-deadlines-approaching-ups-3-day-2-day-and-next-day/</link></item>
-<item><title>New Year&amp;#39;s Eve - Adafruit Industries</title><link>https://blog.adafruit.com/tag/new-years-eve/</link></item>
-<item><title>Aaron Christophel - Adafruit Industries</title><link>https://blog.adafruit.com/tag/aaron-christophel/</link></item>
-<item><title>The History of Boxing Day - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/26/the-history-of-boxing-day/</link></item>
-<item><title>Turning an ESP32 into a software-defined radio - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/26/turning-an-esp32-into-a-software-defined-radio/</link></item>
-<item><title>Seeed Studio - Adafruit Industries</title><link>https://blog.adafruit.com/tag/seeed-studio/</link></item>
-<item><title>Build Some Circuit Playground Christmas Trees - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/</link></item>
-<item><title>NORAD Santa Tracker - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/24/norad-santa-tracker/</link></item>
-<item><title>flight tracker - Adafruit Industries</title><link>https://blog.adafruit.com/tag/flight-tracker/</link></item>
-<item><title>How to Make Your Christmas Stockings Glow - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/23/how-to-make-your-christmas-stockings-glow/</link></item>
-<item><title>NEW Product – w.FL to w.FL RF Jumper Cable – 3 cm Long – wFL / MHF3 / IPEX3 - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/</link></item>
-<item><title>Jumper Cable - Adafruit Industries</title><link>https://blog.adafruit.com/tag/jumper-cable/</link></item>
-<item><title>NEW PRODUCTS – Various USB Plugs to 4-pin XH 2.5mm Cables - Adafruit Industries</title><link>https://blog.adafruit.com/2026/12/23/new-products-various-usb-plugs-to-4-pin-xh-2-5mm-cables/</link></item>
-<item><title>My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/</link></item>
-<item><title>Celebrate nature&amp;#39;s wild and wacky creatures with Animal Oddballs - Ars Technica</title><link>https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/</link></item>
-<item><title>A spacecraft looked back at Earth to see how to spot oceans on exoplanets - Ars Technica</title><link>https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/</link></item>
-<item><title>The best tech of 2026 wasn&amp;#39;t the stuff companies wanted me to buy - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/</link></item>
-<item><title>We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica</title><link>https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/</link></item>
-<item><title>In Memoriam: Our top 12 Clint Eastwood films - Ars Technica</title><link>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/</link></item>
-<item><title>Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine - Ars Technica</title><link>https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/</link></item>
-<item><title>One of the most intricate planetary missions ever stung by its own complexity - Ars Technica</title><link>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/</link></item>
-<item><title>&amp;quot;Avoid Americanisms&amp;quot;: Drowning in AI complaints, UK judge suggests better prompts - Ars Technica</title><link>https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/</link></item>
-<item><title>Hundreds of papers include randomly generated data - Ars Technica</title><link>https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/</link></item>
-<item><title>Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war” - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/</link></item>
-<item><title>Roku&amp;#39;s home screen is recommending Fox apps following acquisition - Ars Technica</title><link>https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/</link></item>
-<item><title>US AI regulations, from principles to (a lack of) actions - Ars Technica</title><link>https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/</link></item>
-<item><title>Starship’s triumph in Texas this week is a victory for NASA, too - Ars Technica</title><link>https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/</link></item>
-<item><title>We found the crypto wallets used to funnel hundreds of millions to Trump and his sons - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/</link></item>
-<item><title>Slate starts truck production, says deliveries will start in 2026 - Ars Technica</title><link>https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/</link></item>
-<item><title>Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit - Ars Technica</title><link>https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/</link></item>
-<item><title>Ars Technica&amp;#39;s top video games of 2026 - Ars Technica</title><link>https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/</link></item>
-<item><title>NASA schedules emergency spacewalks for space station due to thermal issue - Ars Technica</title><link>https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/</link></item>
-<item><title>SpaceX just seized the &amp;quot;holy grail&amp;quot; of rocketry on the mudflats of South Texas - Ars Technica</title><link>https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/</link></item>
-<item><title>Cabinet Report Cards 2026 - The Mail &amp; Guardian</title><link>https://mg.co.za/cabinet-report-cards-2026/</link></item>
-<item><title>Ubuntu for robotics demo part 2: how to manage robot fleets and updates on Ubuntu - Ubuntu blog</title><link>https://ubuntu.com/blog/ubuntu-for-robotics-demo-part-2-how-to-manage-robot-fleets-and-updates-on-ubuntu</link></item>
-<item><title>Introducing Ubuntu images optimized for Google Cloud Accelerator-optimized machine family, powered by NVIDIA GPUs - Ubuntu blog</title><link>https://ubuntu.com/blog/introducing-ubuntu-images-optimized-for-google-cloud-accelerator-optimized-machine-family-powered-by-nvidia-gpus</link></item>
-<item><title>Ubuntu Summit 26.10 is a wrap. Here’s to 27.04! - Ubuntu blog</title><link>https://ubuntu.com/blog/ubuntu-summit-26-10-is-a-wrap-heres-to-27-04</link></item>
-<item><title>向云端｜西南自驾16 - 曲靖 - 运维咖啡吧</title><link>https://blog.ops-coffee.com/r/2026-southwest-road-trip-16-qujing.html</link></item>
-<item><title>EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序 - Solidot</title><link>https://www.solidot.org/story?sid=86266</link></item>
-<item><title>施乐打印机被认为能帮助抵御网络攻击而股价上涨 - Solidot</title><link>https://www.solidot.org/story?sid=86267</link></item>
-<item><title>三省堂年度词是被 AI 超越的 Gyurareru - Solidot</title><link>https://www.solidot.org/story?sid=86269</link></item>
-<item><title>SHA-512 的 37 和 38 轮迭代可实现碰撞攻击 - Solidot</title><link>https://www.solidot.org/story?sid=86270</link></item>
-<item><title>常修泽 杨国明：产权、产业、义利 - 爱思想</title><link>https://www.aisixiang.com/data/197397.html</link></item>
-<item><title>赵青航：共同富裕进程中老年人普惠 - 爱思想</title><link>https://www.aisixiang.com/data/197463.html</link></item>
-<item><title>张静：数智时代社会学教育的前途 - 爱思想</title><link>https://www.aisixiang.com/data/197518.html</link></item>
-<item><title>靳潇飒：淮海战役中的“飞雷筒” - 爱思想</title><link>https://www.aisixiang.com/data/197357.html</link></item>
-<item><title>陆学艺：我做“三农”研究，是从芦 - 爱思想</title><link>https://www.aisixiang.com/data/197407.html</link></item>
-<item><title>王晓东：生命是什么？在人工智能时 - 爱思想</title><link>https://www.aisixiang.com/data/197560.html</link></item>
-<item><title>钟少异等：中国工农红军长征与中华 - 爱思想</title><link>https://www.aisixiang.com/data/197450.html</link></item>
-<item><title>蔼理士：女子的卫生、体育与剧烈运 - 爱思想</title><link>https://www.aisixiang.com/data/197392.html</link></item>
-<item><title>赵燕菁：救市的钱应该怎么花？ - 爱思想</title><link>https://www.aisixiang.com/data/197412.html</link></item>
-<item><title>殷乐：日本《太阳》杂志有关台湾言 - 爱思想</title><link>https://www.aisixiang.com/data/197524.html</link></item>
-<item><title>蔼理士：文学的性的影响 - 爱思想</title><link>https://www.aisixiang.com/data/197395.html</link></item>
-<item><title>邵春堡：以智能与平台重建国有企业 - 爱思想</title><link>https://www.aisixiang.com/data/197510.html</link></item>
-<item><title>周力：霸权成本的账单——从四篇外 - 爱思想</title><link>https://www.aisixiang.com/data/197521.html</link></item>
-<item><title>郭循春：新旧银行团交替与日本攫取 - 爱思想</title><link>https://www.aisixiang.com/data/197525.html</link></item>
-<item><title>雷宇：更好发挥碳市场资源配置作用 - 爱思想</title><link>https://www.aisixiang.com/data/197633.html</link></item>
-<item><title>廖如春：从琉球久米村家谱看中华文 - 爱思想</title><link>https://www.aisixiang.com/data/197561.html</link></item>
-<item><title>齐金江：儒伊文明对话的共识和愿景 - 爱思想</title><link>https://www.aisixiang.com/data/197509.html</link></item>
-<item><title>郭昭：数智时代的科技时尚传播 - 爱思想</title><link>https://www.aisixiang.com/data/197495.html</link></item>
-<item><title>张志强：以“第二个结合”引领新时 - 爱思想</title><link>https://www.aisixiang.com/data/197482.html</link></item>
-<item><title>张志强：锻造中国人日用而不觉的价 - 爱思想</title><link>https://www.aisixiang.com/data/197427.html</link></item>
-<item><title>董耀鹏：提高文化原创能力 构筑起 - 爱思想</title><link>https://www.aisixiang.com/data/197414.html</link></item>
-<item><title>刘文强：让昆仑研究从地望之辩走向 - 爱思想</title><link>https://www.aisixiang.com/data/197379.html</link></item>
-<item><title>谭佳：昆仑承载中华文明拓展自身文 - 爱思想</title><link>https://www.aisixiang.com/data/197377.html</link></item>
-<item><title>吴晓峰：百川朝宗余韵在——镇江文 - 爱思想</title><link>https://www.aisixiang.com/data/197360.html</link></item>
-<item><title>陈连山：日短星昴，以正仲冬 - 爱思想</title><link>https://www.aisixiang.com/data/197344.html</link></item>
-<item><title>葛德平：文化自信培育中的“老字号 - 爱思想</title><link>https://www.aisixiang.com/data/197324.html</link></item>
-<item><title>深入学习实践习近平文化思想 努力 - 爱思想</title><link>https://www.aisixiang.com/data/197265.html</link></item>
-<item><title>汪霏霏：重构当代青年的“文化体力 - 爱思想</title><link>https://www.aisixiang.com/data/197205.html</link></item>
-<item><title>阎静、李宏刚：加快建构人类文明新 - 爱思想</title><link>https://www.aisixiang.com/data/197127.html</link></item>
-<item><title>柳星宇：“两个结合”是彰显文化主 - 爱思想</title><link>https://www.aisixiang.com/data/197123.html</link></item>
-<item><title>张华平：以生态文化厚植美丽中国建 - 爱思想</title><link>https://www.aisixiang.com/data/197084.html</link></item>
-<item><title>陈文玲：中国科技创新的全球领导力 - 爱思想</title><link>https://www.aisixiang.com/data/197648.html</link></item>
-<item><title>胡泳：阿莫代伊代表时代，时代出毛 - 爱思想</title><link>https://www.aisixiang.com/data/197618.html</link></item>
-<item><title>朱嘉明：科学主义的重新审视——培 - 爱思想</title><link>https://www.aisixiang.com/data/197603.html</link></item>
-<item><title>胡定坤：AI时代，学术造假是一场 - 爱思想</title><link>https://www.aisixiang.com/data/197475.html</link></item>
-<item><title>王善英：生成式AI赋能人文社科研 - 爱思想</title><link>https://www.aisixiang.com/data/197336.html</link></item>
-<item><title>万相昱：AI自主行为与人类认知主 - 爱思想</title><link>https://www.aisixiang.com/data/197335.html</link></item>
-<item><title>金凤：把“冷板凳”坐热，需要科研 - 爱思想</title><link>https://www.aisixiang.com/data/197325.html</link></item>
-<item><title>薛其坤：从欧姆定律到高温超导 - 爱思想</title><link>https://www.aisixiang.com/data/197297.html</link></item>
-<item><title>中国科学院院士韩启德讲中国科学发 - 爱思想</title><link>https://www.aisixiang.com/data/197291.html</link></item>
-<item><title>廖成赟 梁中：别让“短期逐利”阻 - 爱思想</title><link>https://www.aisixiang.com/data/197188.html</link></item>
-<item><title>卢志永 李笑梅 周铀：在宇宙最小 - 爱思想</title><link>https://www.aisixiang.com/data/197187.html</link></item>
-<item><title>张强：天文钟：宇宙循环中的秩序与 - 爱思想</title><link>https://www.aisixiang.com/data/197185.html</link></item>
-<item><title>田念平 李哲：以国际大科学计划为 - 爱思想</title><link>https://www.aisixiang.com/data/197165.html</link></item>
-<item><title>姜育刚：物理世界没有“撤回键” - 爱思想</title><link>https://www.aisixiang.com/data/197125.html</link></item>
-<item><title>韩星：天人感应与天人合一——从宗教与哲学视角看董仲舒天人关系思想 - 爱思想</title><link>https://www.aisixiang.com/data/197687.html</link></item>
-<item><title>唐士其：政治学中确定的知识与可能的知识 - 爱思想</title><link>https://www.aisixiang.com/data/197666.html</link></item>
-<item><title>干春松：章太炎国家观的张力——基于1900—1910年章太炎关于“民族”和“国家”的论述 - 爱思想</title><link>https://www.aisixiang.com/data/197664.html</link></item>
-<item><title>李林：“平安中国”概念的法理阐释 - 爱思想</title><link>https://www.aisixiang.com/data/197663.html</link></item>
-<item><title>郑戈：人工智能开源的法律意义 - 爱思想</title><link>https://www.aisixiang.com/data/197671.html</link></item>
-<item><title>朱晓峰：论人工智能生成错误个人信息的侵权责任 - 爱思想</title><link>https://www.aisixiang.com/data/197661.html</link></item>
-<item><title>陈寒非：综治中心规范化建设的政法逻辑及其优化进路 - 爱思想</title><link>https://www.aisixiang.com/data/197644.html</link></item>
-<item><title>骆意中：超越形式与实质之分：作为政治自主性的法治 - 爱思想</title><link>https://www.aisixiang.com/data/197643.html</link></item>
-<item><title>高帆：新时代推进城乡融合发展的理论创新 - 爱思想</title><link>https://www.aisixiang.com/data/197667.html</link></item>
-<item><title>邓曲恒：在高质量发展中扎实推进共同富裕 - 爱思想</title><link>https://www.aisixiang.com/data/197660.html</link></item>
-<item><title>郑新业：把准经济工作正确政治方向 - 爱思想</title><link>https://www.aisixiang.com/data/197656.html</link></item>
-<item><title>面向词元服务的智算基础设施发展展望及建议 - 爱思想</title><link>https://www.aisixiang.com/data/197645.html</link></item>
-<item><title>尹昭娴、丁华东：中华民族共同体视域下档案记忆参与国家认同构建的理路与进路 - 爱思想</title><link>https://www.aisixiang.com/data/197662.html</link></item>
-<item><title>庞金友、张晓冰：当代数字资本主义的算法暴力及对认知自由的影响 - 爱思想</title><link>https://www.aisixiang.com/data/197659.html</link></item>
-<item><title>燕继荣：从政治学发端到自主知识体系构建 - 爱思想</title><link>https://www.aisixiang.com/data/197658.html</link></item>
-<item><title>杨德山：江泽民与党的建设新的伟大工程 - 爱思想</title><link>https://www.aisixiang.com/data/197655.html</link></item>
-<item><title>刘雪莲、赵文聪：数字标准的结构性权力：大国数字竞争中的隐性霸权机制 - 爱思想</title><link>https://www.aisixiang.com/data/197675.html</link></item>
-<item><title>王菁、王耀宗：国际数字治理道义话语权：西方观念批判与中国方案建构 - 爱思想</title><link>https://www.aisixiang.com/data/197674.html</link></item>
-<item><title>张弛：从地缘政治到地缘科技：东北亚格局的演进逻辑及前景 - 爱思想</title><link>https://www.aisixiang.com/data/197654.html</link></item>
-<item><title>卢昊：在变局中加速右转的日本 - 爱思想</title><link>https://www.aisixiang.com/data/197650.html</link></item>
-<item><title>季卫东：三元互动与亚太新秩序涌现 - 爱思想</title><link>https://www.aisixiang.com/data/197616.html</link></item>
-<item><title>费孝通：家庭结构变动中的老年赡养问题(1)——再论中国家庭结构的变动 - 爱思想</title><link>https://www.aisixiang.com/data/197684.html</link></item>
-<item><title>费孝通：论中国家庭结构的变动——1982年3月在日本国际文化会馆的学术讲演 - 爱思想</title><link>https://www.aisixiang.com/data/197683.html</link></item>
-<item><title>吕小宁：景观式社交：智能体介入下的青年交往实践 - 爱思想</title><link>https://www.aisixiang.com/data/197676.html</link></item>
-<item><title>吴晓黎：如何认识印度“种姓社会”——概念、结构与历史过程 - 爱思想</title><link>https://www.aisixiang.com/data/197606.html</link></item>
-<item><title>胡泳：孤独社会里，人们为什么更愿意向AI倾诉？ - 爱思想</title><link>https://www.aisixiang.com/data/197594.html</link></item>
-<item><title>蔡雯：【学思践悟】以系统性变革提升主流媒体的舆论引导力 - 爱思想</title><link>https://www.aisixiang.com/data/197540.html</link></item>
-<item><title>李孟倩 赵瑜：“授权”何以“赋能”：主流媒体系统性变革中的组织内创新驱动机制 - 爱思想</title><link>https://www.aisixiang.com/data/197522.html</link></item>
-<item><title>任孟山 陈文沁：智能体系统的行动界面、技术语境与行动秩序 - 爱思想</title><link>https://www.aisixiang.com/data/197520.html</link></item>
-<item><title>张文杰 王洪喆：数字身份的物质性溯源：中国手机预付卡的基础设施化之路(1994～2024) - 爱思想</title><link>https://www.aisixiang.com/data/197517.html</link></item>
-<item><title>展宁 李梦柯：参照系与二分法：重访媒介效果研究的三段论叙事 - 爱思想</title><link>https://www.aisixiang.com/data/197515.html</link></item>
-<item><title>李永智：人工智能时代有组织科研的思考与实践——从“线性模式”到“体系涌现” - 爱思想</title><link>https://www.aisixiang.com/data/197680.html</link></item>
-<item><title>汪劲松：培养服务新时代国家战略的复合型创新人才 - 爱思想</title><link>https://www.aisixiang.com/data/197647.html</link></item>
-<item><title>郑敏、岳伟：中国式教育现代化：生态化发展的逻辑与路径 - 爱思想</title><link>https://www.aisixiang.com/data/197588.html</link></item>
-<item><title>王玉国：牢牢守住教育公平底线 - 爱思想</title><link>https://www.aisixiang.com/data/197563.html</link></item>
-<item><title>赵敦华：为什么说北大哲学系有传统而无学派，重学风而薄门户？ - 爱思想</title><link>https://www.aisixiang.com/data/197507.html</link></item>
-<item><title>周振甫：谈陶渊明的《饮酒二十首》 - 爱思想</title><link>https://www.aisixiang.com/data/197686.html</link></item>
-<item><title>严家炎：一篇好的报告文学——《小将们在挑战》 - 爱思想</title><link>https://www.aisixiang.com/data/197685.html</link></item>
-<item><title>陈水云：中国词学知识体系的百年探索与内在特质 - 爱思想</title><link>https://www.aisixiang.com/data/197642.html</link></item>
-<item><title>张先飞：五四新文化运动的当代性问题 - 爱思想</title><link>https://www.aisixiang.com/data/197608.html</link></item>
-<item><title>卞毓方：雕龙，端在文心 - 爱思想</title><link>https://www.aisixiang.com/data/197596.html</link></item>
-<item><title>陈恒：谁在叙述谁的全球史：不对等与历史书写的陷阱 - 爱思想</title><link>https://www.aisixiang.com/data/197682.html</link></item>
-<item><title>李学勤：谈经学与文献学的关系 - 爱思想</title><link>https://www.aisixiang.com/data/197679.html</link></item>
-<item><title>江林昌：从物质五要素看中华文明的认定标准 - 爱思想</title><link>https://www.aisixiang.com/data/197672.html</link></item>
-<item><title>李国强：让冷门绝学行稳致远 - 爱思想</title><link>https://www.aisixiang.com/data/197670.html</link></item>
-<item><title>李世佳：中国古典学的研究范畴、路径与方法 - 爱思想</title><link>https://www.aisixiang.com/data/197669.html</link></item>
-<item><title>蒋周伟：论熊十力哲学化儒学的三重步骤 - 爱思想</title><link>https://www.aisixiang.com/data/197681.html</link></item>
-<item><title>肖磊：一溪秋月润经室，满楼春风响木铎——我所经历的楼宇烈先生的道艺春秋 - 爱思想</title><link>https://www.aisixiang.com/data/197677.html</link></item>
-<item><title>贾利军等：文、字与华夏文明断代及其社会治理模式初探 - 爱思想</title><link>https://www.aisixiang.com/data/197673.html</link></item>
-<item><title>景跃进：中国社会科学的追求：从本土化到自主知识生产 - 爱思想</title><link>https://www.aisixiang.com/data/197611.html</link></item>
-<item><title>张帆：缅怀吴宗国先生——课堂教学的若干记忆 - 爱思想</title><link>https://www.aisixiang.com/data/197446.html</link></item>
-<item><title>启功：钟敬文先生的做人和治学 - 爱思想</title><link>https://www.aisixiang.com/data/197445.html</link></item>
-<item><title>赵毅 赵轶峰：李洵教授学术评介 - 爱思想</title><link>https://www.aisixiang.com/data/197444.html</link></item>
-<item><title>李琳琦：傅衣凌先生与徽商研究 - 爱思想</title><link>https://www.aisixiang.com/data/197375.html</link></item>
-<item><title>卞毓方：一粒火星，牵起鸿蒙万线 - 爱思想</title><link>https://www.aisixiang.com/data/197617.html</link></item>
-<item><title>张通：作为一种宗教的历史主义 - 爱思想</title><link>https://www.aisixiang.com/data/197286.html</link></item>
-<item><title>刘海年，中国社会科学院荣誉学部委员，法学研究所研究员、博士生导师，中央马克思主义理论研究建设工..... - 爱思想</title><link>https://www.aisixiang.com/thinktank/LiuHainian.html</link></item>
-<item><title>Python 3.16.0 alpha 3 is now available - Python</title><link>https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available</link></item>
-<item><title>Stable ABI for Free-Threaded Builds - Python</title><link>https://blog.python.org/2026/12/abi3t</link></item>
-<item><title>Python 3.15.3 and 3.14.11 are out - Python</title><link>https://blog.python.org/2026/12/python-3153-31411</link></item>
-<item><title>We Toured 67 Homes in 2026—These Were the 12 Most Popular Paint Colors - domino</title><link>https://www.domino.com/design-inspiration/most-popular-paint-colors-2026/</link></item>
-<item><title>Erin Ash Kelly - domino</title><link>https://www.domino.com/authors/erin-ash-kelly/</link></item>
-<item><title>Danny Mankin - domino</title><link>https://www.domino.com/authors/danny-mankin/</link></item>
-<item><title>Fariha Nasir - domino</title><link>https://www.domino.com/authors/fariha-nasir/</link></item>
-<item><title>Gentl and Hyers - domino</title><link>https://www.domino.com/authors/gentl-and-hyers/</link></item>
-<item><title>Leisure-time exercise linked to lower risk of depression, anxiety and PTSD - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-leisure-linked-depression-anxiety-ptsd.html</link></item>
-<item><title>Ebola death toll in DR Congo tops 7,000 - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-ebola-death-toll-dr-congo.html</link></item>
-<item><title>Your biological age could change by years between breakfast and bedtime - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-biological-age-years-breakfast-bedtime.html</link></item>
-<item><title>How long parents sleep predicts how long their children later sleep, study finds - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-parents-children.html</link></item>
-<item><title>Brighter night lights in the neighborhood linked to faster brain aging - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-brighter-night-neighborhood-linked-faster.html</link></item>
-<item><title>Disrupted TDP-43 protein interactions trigger ALS-like changes in mice - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html</link></item>
-<item><title>CRISPR gene editing delivers years of relief from severe sickle cell crises - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html</link></item>
-<item><title>China shares lab findings on MERS cases: WHO - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-china-lab-mers-cases.html</link></item>
-<item><title>A workout could make breast milk richer in molecules that support newborn metabolism - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-workout-breast-richer-molecules-newborn.html</link></item>
-<item><title>FDA authorizes 2 tests to screen urine for xylazine - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-fda-authorizes-screen-urine-xylazine.html</link></item>
-<item><title>Nerve implant triggers urination in rats with spinal cord injuries - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-nerve-implant-triggers-urination-rats.html</link></item>
-<item><title>AI chatbots abandon safe medical advice when facing patient resistance - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-ai-chatbots-abandon-safe-medical.html</link></item>
-<item><title>How to take care of your mental health - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-mental-health.html</link></item>
-<item><title>A mitochondrial protein prevents rogue RNA from setting off an unwanted immune response - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-mitochondrial-protein-rogue-rna-unwanted.html</link></item>
-<item><title>Synapse map reveals the hidden architecture of the brain&amp;#39;s signaling stations - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-synapse-reveals-hidden-architecture-brain.html</link></item>
-<item><title>Brain cell map points to obesity drugs with fewer nausea-related side effects - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-brain-cell-obesity-drugs-nausea.html</link></item>
-<item><title>Q&amp;A: The challenge of developing oral cancer vaccines - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-qa-oral-cancer-vaccines.html</link></item>
-<item><title>HELLS is hard to miss as it helps cancer cells repair DNA damage - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-hells-hard-cancer-cells-dna.html</link></item>
-<item><title>New window into the human brain could unlock personalized treatments for depression - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-window-human-brain-personalized-treatments.html</link></item>
-<item><title>Mouse model reveals systemic immune-related adverse events of radioimmunotherapy - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-mouse-reveals-immune-adverse-events.html</link></item>
-<item><title>Genetic risk for depression consistently linked to heart and metabolic disease - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-genetic-depression-linked-heart-metabolic.html</link></item>
-<item><title>Using fruit flies to explore how enzymes may regulate sleep - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-fruit-flies-explore-enzymes.html</link></item>
-<item><title>Heard this one before? New app predicts déjà vu - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-heard-app-dj-vu.html</link></item>
-<item><title>Pupil size can help predict listening lapses in older adults - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-pupil-size-lapses-older-adults.html</link></item>
-<item><title>Too many Australians may be avoiding their &amp;#39;poo test&amp;#39;—a new saliva DNA test could change that - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-australians-poo-saliva-dna.html</link></item>
-<item><title>Development of a low-cost, multicomponent workplace program to promote physical activity - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-multicomponent-workplace-physical.html</link></item>
-<item><title>The gift of volunteering goes two ways - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-gift-volunteering-ways.html</link></item>
-<item><title>Building design affects our mood and energy—what architecture can learn from brain science - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-affects-mood-energy-architecture-brain.html</link></item>
-<item><title>Gut bacteria linked to cognitive function in Okinawa&amp;#39;s older adults - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-gut-bacteria-linked-cognitive-function.html</link></item>
-<item><title>Higher triglyceride-glucose index linked to depression, anxiety in patients with lupus - Medical Xpress</title><link>https://medicalxpress.com/news/2026-12-higher-triglyceride-glucose-index-linked.html</link></item>
-<item><title>Russian forces hit road bridge in Kharkov Region — top brass - TASS</title><link>https://tass.com/politics/2241829</link></item>
-<item><title>Energy crisis in Europe - TASS</title><link>https://tass.com/energy-crisis-in-europe</link></item>
-<item><title>1.23 MB 封面图撑爆 230 MB 内存？macOS/iOS ImageIO + SceneKit 3D 纹理降耗 95.45% 实测 - 博客园</title><link>https://www.cnblogs.com/linshen-dev/p/24099454</link></item>
-<item><title>【高阶语法篇16-并发与异步编程】线程池与进程池：`concurrent.futures` 高性能调度实战 - 博客园</title><link>https://www.cnblogs.com/yinjia/p/24046717</link></item>
-<item><title>JasonCode编程 - 博客园</title><link>https://www.cnblogs.com/yinjia</link></item>
-<item><title>CogniviumDB 接入与工具层深度解析：多协议、多语言、Agent 入口，统一到一套失败关闭的治理边界 - 博客园</title><link>https://www.cnblogs.com/doiito/p/24098781</link></item>
-<item><title>CaIJi-Nooboy - 博客园</title><link>https://www.cnblogs.com/caijizhuyunle</link></item>
-<item><title>如何使用three.js/WebGL实现3D轨道交通车站 之 站厅分层与设备定位 - 博客园</title><link>https://www.cnblogs.com/yeyunfei/p/23647051/threejs-webgl-3d-transit-01</link></item>
-<item><title>AI神力，首发Allegro 16.6 无需二次框选确认，可撤销操作的对齐、分布脚本SKILL - 博客园</title><link>https://www.cnblogs.com/risomashley/p/24097904</link></item>
-<item><title>RISOMASHLEY - 博客园</title><link>https://www.cnblogs.com/risomashley</link></item>
-<item><title>MQTT 订阅体系 | Topic 设计反模式与评审 Checklist - 博客园</title><link>https://www.cnblogs.com/hugogoos/p/24021086</link></item>
-<item><title>把 524 条 1-2 星评论按字数排：最长的 20 条里只有 5 条说到设计问题 - 博客园</title><link>https://www.cnblogs.com/choicesages/p/24097733</link></item>
-<item><title>AI 智能体开发从零到企业实战（第 10 篇）：大语言模型的上下文窗口、Token 与长文本处理——为什么 AI 会忘记前面说过的话？ - 博客园</title><link>https://www.cnblogs.com/sun-10387834/p/24070264</link></item>
-<item><title>775KB的截图工具，高效低耗，平替Snipaste，超多命令行集成方式 - 博客园</title><link>https://www.cnblogs.com/liulun/p/24097088</link></item>
-<item><title>模块 0 · 开机就绪：开发环境与 Linux 急救包 - 博客园</title><link>https://www.cnblogs.com/lddzwxy/p/24096660</link></item>
-<item><title>uni-app 鸿蒙端微信授权回跳不回调的定位与治理：消除结果处理器注册竞态（UTS 插件，兼容应用分身与 uni-app x） - 博客园</title><link>https://www.cnblogs.com/xyyt/p/24096656</link></item>
-<item><title>重试正在放大故障：Vane.Rpc 客户端治理的 4 个开关、6 本账与 6 个反模式 - 博客园</title><link>https://www.cnblogs.com/netcasewqs/p/24095642</link></item>
-<item><title>上周热点回顾（12.21-12.27） - 博客园</title><link>https://www.cnblogs.com/cmt/p/24095435</link></item>
-<item><title>从零构建 MAUI 通用 H5 壳 (十五)  打包、签名与商店发布 - 博客园</title><link>https://www.cnblogs.com/densen2014/p/23922083</link></item>
-<item><title>2026 年底实测横评：AI 编程手机审批、Chrome 136 多开与免 Root 控安卓怎么选工具？ - 博客园</title><link>https://www.cnblogs.com/nextschool/p/24095405</link></item>
-<item><title>《HelloGitHub》第 129 期 - 博客园</title><link>https://www.cnblogs.com/xueweihan/p/24091268</link></item>
-<item><title>Conflua 开发历程之三：项目、频道、消息与任务 DAG——用四个核心抽象组起一支 Agent 团队 - 博客园</title><link>https://www.cnblogs.com/leoninew/p/24065428</link></item>
-<item><title>基于 Laravel for Go 和 Vue 3 的 AI 驱动的插件化后台管理框架 - 博客园</title><link>https://www.cnblogs.com/catchadmin/p/24095378</link></item>
-<item><title>6大范式，30篇经典论文，一文看懂后训练如何重塑现代LLM - 博客园</title><link>https://www.cnblogs.com/aifrontiers/p/24060246</link></item>
-<item><title>Why computer science belongs in every classroom: Interview with CSTA’s Jake Baskin - Raspberry Pi</title><link>https://www.raspberrypi.org/blog/why-computer-science-belongs-in-every-classroom-qa-with-cstas-jake-baskin/</link></item>
-<item><title>Teaching computing in low-resource settings: Join the research seminar mini-series - Raspberry Pi</title><link>https://www.raspberrypi.org/blog/teaching-computing-in-low-resource-settings-join-the-research-seminar-mini-series/</link></item>
-<item><title>returned to share this announcement - Slashdot</title><link>https://slashdot.org/submission/17353362/freenet-10-released</link></item>
+<lastBuildDate>Tue, 29 Dec 2026 08:15:30 +0800</lastBuildDate>
+<item><title>Designing AI Recommendations Users Can Own - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link></item>
+<item><title>The Accessibility Debt Of Vibe Coding - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</link></item>
+<item><title>Debugging Mobile Applications On Real Devices - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</link></item>
+<item><title>The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</link></item>
+<item><title>Meet Maturing Design Systems, A Brand-New Smashing Book - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</link></item>
+<item><title>How To Make Your Design System Documentation AI-Ready - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/</link></item>
+<item><title>Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</link></item>
+<item><title>A Little Magic In December’s Hustle (2026 Wallpapers Edition) - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</link></item>
+<item><title>Meet AI 2027 Conference (Dec 1) - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</link></item>
+<item><title>AI Sped Up The Build: How Can Accessibility Testing Keep Up? - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</link></item>
+<item><title>Should You Actually Add AI To That? A Four-Question Audit For Product Teams - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</link></item>
+<item><title>Global Data Center Battle Spills into Courts - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts</link></item>
+<item><title>PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows</link></item>
+<item><title>Why Data Center Curtailment Must Be Built into SLAs - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/why-data-center-curtailment-must-be-built-into-slas</link></item>
+<item><title>5 Data Center Networking Trends to Watch in 2027 - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/networking/5-data-center-networking-trends-to-watch-in-2027</link></item>
+<item><title>US Chip Controls Reshape Southeast Asia’s Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/us-chip-controls-reshape-southeast-asia-s-data-centers</link></item>
+<item><title>If the Government Orders an AI Stop, Who Executes It? - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/if-the-government-orders-an-ai-stop-who-executes-it-</link></item>
+<item><title>Orbital AI Still Depends on Earth Networks - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/edge-data-centers/orbital-ai-still-depends-on-earth-networks</link></item>
+<item><title>Data Center Power Planning: 5 Trends for 2027 - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/data-center-power-planning-5-trends-for-2027</link></item>
+<item><title>Planned EU Data Centers Could Add Belgium-Sized Emissions - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/sustainability/planned-eu-data-centers-could-add-belgium-sized-emissions</link></item>
+<item><title>Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power</link></item>
+<item><title>The One System Your Data Center Didn’t Make Redundant - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant</link></item>
+<item><title>Data Center NDAs Lose Ground as Cities Push Back - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back</link></item>
+<item><title>The Infrastructure That Got You Here May Be Costing You Too Much - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cloud/the-infrastructure-that-got-you-here-may-be-costing-you-too-much</link></item>
+<item><title>Texas Firms Eye Data Center Upside Amid Cost Pressures - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures</link></item>
+<item><title>Why 2026 Became a Turning Point for Data Center Public Opinion - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion</link></item>
+<item><title>The 800 VDC Shift Runs Through Every Connection Point - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point</link></item>
+<item><title>Data Center Expansion Outpaces Monitoring, Survey Finds - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds</link></item>
+<item><title>IDCA Chief Calls for Military-Protected Data Center Hubs - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/idca-chief-calls-for-military-protected-data-center-hubs</link></item>
+<item><title>Latin America’s Data Center Growth Hits Power Limits - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits</link></item>
+<item><title>Hot Bricks Could Unlock Clean Data Center Power - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power</link></item>
+<item><title>Neuromorphic Chips May Reach Data Centers Soon - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon</link></item>
+<item><title>Trump Signs BAAJA, Putting New Power Costs on Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers</link></item>
+<item><title>5 Ways to Verify a Transformer Meets IEEE Standards - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards</link></item>
+<item><title>Stop Shredding: IT Asset Shortages Make Recovery the Smarter Default - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/stop-shredding-it-asset-shortages-make-recovery-the-smarter-default</link></item>
+<item><title>SpaceX Approval Boosts the Push for Orbital Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers</link></item>
+<item><title>Can Spray Cooling Scale for AI Data Center Workloads? - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-</link></item>
+<item><title>Aluminum Generators Could Ease Data Center Backlash - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/aluminum-generators-could-ease-data-center-backlash</link></item>
+<item><title>HPE Bets on Mixed-GPU AI Infrastructure Management - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/servers/hpe-bets-on-mixed-gpu-ai-infrastructure-management</link></item>
+<item><title>Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity</link></item>
+<item><title>Why Data Centers Create More Jobs Than You Think - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think</link></item>
+<item><title>Claude 客户端包含类木马的功能 - Solidot</title><link>https://www.solidot.org/story?sid=86271</link></item>
+<item><title>日本丙午年迷信如何在几十年后产生影响 - Solidot</title><link>https://www.solidot.org/story?sid=86272</link></item>
+<item><title>阻断一种蛋白质能显著增强免疫系统抗癌能力 - Solidot</title><link>https://www.solidot.org/story?sid=86273</link></item>
+<item><title>自然网站因网络攻击下线四天 - Solidot</title><link>https://www.solidot.org/story?sid=86274</link></item>
+<item><title>巴黎如何减少汽车使用量 - Solidot</title><link>https://www.solidot.org/story?sid=86275</link></item>
+<item><title>人工钻石颠覆全球钻石行业 - Solidot</title><link>https://www.solidot.org/story?sid=86276</link></item>
+<item><title>微软将 AI 辅助开发的照片应用称之为 VibePhotos - Solidot</title><link>https://www.solidot.org/story?sid=86278</link></item>
+<item><title>科学家识别蜜蜂食物中缺少的营养 - Solidot</title><link>https://www.solidot.org/story?sid=86279</link></item>
+<item><title>Carl Jung und die Introvertierten: Warum ihre stille Kraft eine kranke Gesellschaft heilen kann - MC Winkels weBlog</title><link>https://www.whudat.de/carl-jung-und-die-introvertierten-warum-ihre-stille-kraft-eine-kranke-gesellschaft-heilen-kann/</link></item>
+<item><title>Gas Lab &amp; Kristoffer Eikrem – Quiet Conversations: Warmer Jazz-Hop für ruhige Nächte - MC Winkels weBlog</title><link>https://www.whudat.de/gas-lab-kristoffer-eikrem-quiet-conversations-warmer-jazz-hop-fuer-ruhige-naechte/</link></item>
+<item><title>12 Minuten Atemübung für Energie und Dankbarkeit: Kraftvoller Atemfluss für den Tag - MC Winkels weBlog</title><link>https://www.whudat.de/12-minuten-atemuebung-fuer-energie-und-dankbarkeit-kraftvoller-atemfluss-fuer-den-tag/</link></item>
+<item><title>SAULT – Untitled (Courage): Cleo Sol liefert ehrlichen Beistand für stürmische Zeiten - MC Winkels weBlog</title><link>https://www.whudat.de/sault-untitled-courage-cleo-sol-liefert-ehrlichen-beistand-fuer-stuermische-zeiten/</link></item>
+<item><title>Harald Lesch bei Lanz &amp; Precht: Warum die Energiewende ihre Gegner nervös macht - MC Winkels weBlog</title><link>https://www.whudat.de/harald-lesch-bei-lanz-precht-warum-die-energiewende-ihre-gegner-nervoes-macht/</link></item>
+<item><title>OMA spielen The Alchemist live in London: 40 Minuten Boom-Bap, Jazz und Lo-Fi-Perfektion - MC Winkels weBlog</title><link>https://www.whudat.de/oma-spielen-the-alchemist-live-in-london-40-minuten-boom-bap-jazz-und-lo-fi-perfektion/</link></item>
+<item><title>Milarepa und Drukpa Kunley: Wie lebt ein erleuchteter Mensch? - MC Winkels weBlog</title><link>https://www.whudat.de/milarepa-und-drukpa-kunley-wie-lebt-ein-erleuchteter-mensch/</link></item>
+<item><title>MIKE – Hang In There, It Gets Worse: Wenn Trauer, Luxus und Live-Band aufeinandertreffen - MC Winkels weBlog</title><link>https://www.whudat.de/mike-hang-in-there-it-gets-worse-wenn-trauer-luxus-und-live-band-aufeinandertreffen/</link></item>
+<item><title>Andrew Huberman Schlaftrick mit Augenbewegungen: Wie du nachts schneller wieder einschläfst - MC Winkels weBlog</title><link>https://www.whudat.de/andrew-huberman-schlaftrick-mit-augenbewegungen-wie-du-nachts-schneller-wieder-einschlaefst/</link></item>
+<item><title>CZARFACE – Feature Presentation: Boom-Bap-Präzision mit Hauptfilm-Charakter - MC Winkels weBlog</title><link>https://www.whudat.de/czarface-feature-presentation-boom-bap-praezision-mit-hauptfilm-charakter/</link></item>
 </channel></rss>

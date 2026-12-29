@@ -2700,8 +2700,22 @@ sickbed
 Trotskyite
 junk food
 writing desk
-
-
+sociopath
+sociopathy
+Doppler
+Downing
+extubation
+houseplant
+innocently
+leaf blower
+permafrost
+shoudler strap
+unpunished
+voiceprint
+Wordsworth
+Christian name
+trivialise
+slow-mo
 
 
 
