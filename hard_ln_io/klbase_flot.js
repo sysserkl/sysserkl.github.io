@@ -403,7 +403,18 @@ function flot_import_js_b(cslist=[],isdefer=false,write_or_dom='write'){
             load_var_b('$.plot.plugins',function (){file_dom_create_b(result_t.slice(1,),true,'js');});
         }
     }
+    if (scheme_global['dark_mode']!==''){
+        flot_dark_css_b();
+    }
     return result_t;
+}
+
+function flot_dark_css_b(){
+    let blstr=`
+div.legend table{color:${scheme_global['color']};background:${scheme_global['background']};}
+div.div_flot_pie_label {color:${scheme_global['color']};background:${scheme_global['highlight']};}
+`;
+    style_generate_b(blstr,true);
 }
 
 function statistics_dir_file_count_b(){

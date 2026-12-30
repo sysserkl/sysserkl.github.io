@@ -8,64 +8,156 @@
 <atom:link href="https://sysserkl.github.io/www_rss.xml" rel="self"/>
 <docs>http://www.rssboard.org/rss-specification</docs>
 <generator>python-feedgen</generator>
-<lastBuildDate>Tue, 29 Dec 2026 08:15:30 +0800</lastBuildDate>
-<item><title>Designing AI Recommendations Users Can Own - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link></item>
-<item><title>The Accessibility Debt Of Vibe Coding - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</link></item>
-<item><title>Debugging Mobile Applications On Real Devices - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/</link></item>
-<item><title>The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</link></item>
-<item><title>Meet Maturing Design Systems, A Brand-New Smashing Book - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</link></item>
-<item><title>How To Make Your Design System Documentation AI-Ready - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/</link></item>
-<item><title>Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes - Smashing Magazine</title><link>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</link></item>
-<item><title>A Little Magic In December’s Hustle (2026 Wallpapers Edition) - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</link></item>
-<item><title>Meet AI 2027 Conference (Dec 1) - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</link></item>
-<item><title>AI Sped Up The Build: How Can Accessibility Testing Keep Up? - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</link></item>
-<item><title>Should You Actually Add AI To That? A Four-Question Audit For Product Teams - Smashing Magazine</title><link>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</link></item>
-<item><title>Global Data Center Battle Spills into Courts - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/business/global-data-center-battle-spills-into-courts</link></item>
-<item><title>PJM Auction Falls 16.3 GW Short of Needed Power as Data Center Demand Grows - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows</link></item>
-<item><title>Why Data Center Curtailment Must Be Built into SLAs - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/why-data-center-curtailment-must-be-built-into-slas</link></item>
-<item><title>5 Data Center Networking Trends to Watch in 2027 - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/networking/5-data-center-networking-trends-to-watch-in-2027</link></item>
-<item><title>US Chip Controls Reshape Southeast Asia’s Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/us-chip-controls-reshape-southeast-asia-s-data-centers</link></item>
-<item><title>If the Government Orders an AI Stop, Who Executes It? - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/if-the-government-orders-an-ai-stop-who-executes-it-</link></item>
-<item><title>Orbital AI Still Depends on Earth Networks - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/edge-data-centers/orbital-ai-still-depends-on-earth-networks</link></item>
-<item><title>Data Center Power Planning: 5 Trends for 2027 - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/data-center-power-planning-5-trends-for-2027</link></item>
-<item><title>Planned EU Data Centers Could Add Belgium-Sized Emissions - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/sustainability/planned-eu-data-centers-could-add-belgium-sized-emissions</link></item>
-<item><title>Europe’s Six-Year Grid Wait Pushes Data Centers Toward On-Site Power - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/europe-s-six-year-grid-wait-pushes-data-centers-toward-on-site-power</link></item>
-<item><title>The One System Your Data Center Didn’t Make Redundant - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/colocation/the-one-system-your-data-center-didn-t-make-redundant</link></item>
-<item><title>Data Center NDAs Lose Ground as Cities Push Back - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/data-center-ndas-lose-ground-as-cities-push-back</link></item>
-<item><title>The Infrastructure That Got You Here May Be Costing You Too Much - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cloud/the-infrastructure-that-got-you-here-may-be-costing-you-too-much</link></item>
-<item><title>Texas Firms Eye Data Center Upside Amid Cost Pressures - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/texas-firms-eye-data-center-upside-amid-cost-pressures</link></item>
-<item><title>Why 2026 Became a Turning Point for Data Center Public Opinion - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/why-2026-became-a-turning-point-for-data-center-public-opinion</link></item>
-<item><title>The 800 VDC Shift Runs Through Every Connection Point - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point</link></item>
-<item><title>Data Center Expansion Outpaces Monitoring, Survey Finds - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds</link></item>
-<item><title>IDCA Chief Calls for Military-Protected Data Center Hubs - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-construction/idca-chief-calls-for-military-protected-data-center-hubs</link></item>
-<item><title>Latin America’s Data Center Growth Hits Power Limits - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-site-selection/latin-america-s-data-center-growth-hits-power-limits</link></item>
-<item><title>Hot Bricks Could Unlock Clean Data Center Power - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/hot-bricks-could-unlock-clean-data-center-power</link></item>
-<item><title>Neuromorphic Chips May Reach Data Centers Soon - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-chips/neuromorphic-chips-may-reach-data-centers-soon</link></item>
-<item><title>Trump Signs BAAJA, Putting New Power Costs on Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/regulations/trump-signs-baaja-putting-new-power-costs-on-data-centers</link></item>
-<item><title>5 Ways to Verify a Transformer Meets IEEE Standards - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/5-ways-to-verify-a-transformer-meets-ieee-standards</link></item>
-<item><title>Stop Shredding: IT Asset Shortages Make Recovery the Smarter Default - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/ai-data-centers/stop-shredding-it-asset-shortages-make-recovery-the-smarter-default</link></item>
-<item><title>SpaceX Approval Boosts the Push for Orbital Data Centers - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/edge-data-centers/spacex-approval-boosts-the-push-for-orbital-data-centers</link></item>
-<item><title>Can Spray Cooling Scale for AI Data Center Workloads? - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/cooling/can-spray-cooling-scale-for-ai-data-center-workloads-</link></item>
-<item><title>Aluminum Generators Could Ease Data Center Backlash - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/energy-power-supply/aluminum-generators-could-ease-data-center-backlash</link></item>
-<item><title>HPE Bets on Mixed-GPU AI Infrastructure Management - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/servers/hpe-bets-on-mixed-gpu-ai-infrastructure-management</link></item>
-<item><title>Data Center World Canada 2026: AI Ambitions Hinge on Data Center Capacity - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/build-design/data-center-world-canada-2026-ai-ambitions-hinge-on-who-gets-data-center-capacity</link></item>
-<item><title>Why Data Centers Create More Jobs Than You Think - Data Center Knowledge</title><link>https://www.datacenterknowledge.com/data-center-career-development/why-data-centers-create-more-jobs-than-you-think</link></item>
-<item><title>Claude 客户端包含类木马的功能 - Solidot</title><link>https://www.solidot.org/story?sid=86271</link></item>
-<item><title>日本丙午年迷信如何在几十年后产生影响 - Solidot</title><link>https://www.solidot.org/story?sid=86272</link></item>
-<item><title>阻断一种蛋白质能显著增强免疫系统抗癌能力 - Solidot</title><link>https://www.solidot.org/story?sid=86273</link></item>
-<item><title>自然网站因网络攻击下线四天 - Solidot</title><link>https://www.solidot.org/story?sid=86274</link></item>
-<item><title>巴黎如何减少汽车使用量 - Solidot</title><link>https://www.solidot.org/story?sid=86275</link></item>
-<item><title>人工钻石颠覆全球钻石行业 - Solidot</title><link>https://www.solidot.org/story?sid=86276</link></item>
-<item><title>微软将 AI 辅助开发的照片应用称之为 VibePhotos - Solidot</title><link>https://www.solidot.org/story?sid=86278</link></item>
-<item><title>科学家识别蜜蜂食物中缺少的营养 - Solidot</title><link>https://www.solidot.org/story?sid=86279</link></item>
-<item><title>Carl Jung und die Introvertierten: Warum ihre stille Kraft eine kranke Gesellschaft heilen kann - MC Winkels weBlog</title><link>https://www.whudat.de/carl-jung-und-die-introvertierten-warum-ihre-stille-kraft-eine-kranke-gesellschaft-heilen-kann/</link></item>
-<item><title>Gas Lab &amp; Kristoffer Eikrem – Quiet Conversations: Warmer Jazz-Hop für ruhige Nächte - MC Winkels weBlog</title><link>https://www.whudat.de/gas-lab-kristoffer-eikrem-quiet-conversations-warmer-jazz-hop-fuer-ruhige-naechte/</link></item>
-<item><title>12 Minuten Atemübung für Energie und Dankbarkeit: Kraftvoller Atemfluss für den Tag - MC Winkels weBlog</title><link>https://www.whudat.de/12-minuten-atemuebung-fuer-energie-und-dankbarkeit-kraftvoller-atemfluss-fuer-den-tag/</link></item>
-<item><title>SAULT – Untitled (Courage): Cleo Sol liefert ehrlichen Beistand für stürmische Zeiten - MC Winkels weBlog</title><link>https://www.whudat.de/sault-untitled-courage-cleo-sol-liefert-ehrlichen-beistand-fuer-stuermische-zeiten/</link></item>
-<item><title>Harald Lesch bei Lanz &amp; Precht: Warum die Energiewende ihre Gegner nervös macht - MC Winkels weBlog</title><link>https://www.whudat.de/harald-lesch-bei-lanz-precht-warum-die-energiewende-ihre-gegner-nervoes-macht/</link></item>
-<item><title>OMA spielen The Alchemist live in London: 40 Minuten Boom-Bap, Jazz und Lo-Fi-Perfektion - MC Winkels weBlog</title><link>https://www.whudat.de/oma-spielen-the-alchemist-live-in-london-40-minuten-boom-bap-jazz-und-lo-fi-perfektion/</link></item>
-<item><title>Milarepa und Drukpa Kunley: Wie lebt ein erleuchteter Mensch? - MC Winkels weBlog</title><link>https://www.whudat.de/milarepa-und-drukpa-kunley-wie-lebt-ein-erleuchteter-mensch/</link></item>
-<item><title>MIKE – Hang In There, It Gets Worse: Wenn Trauer, Luxus und Live-Band aufeinandertreffen - MC Winkels weBlog</title><link>https://www.whudat.de/mike-hang-in-there-it-gets-worse-wenn-trauer-luxus-und-live-band-aufeinandertreffen/</link></item>
-<item><title>Andrew Huberman Schlaftrick mit Augenbewegungen: Wie du nachts schneller wieder einschläfst - MC Winkels weBlog</title><link>https://www.whudat.de/andrew-huberman-schlaftrick-mit-augenbewegungen-wie-du-nachts-schneller-wieder-einschlaefst/</link></item>
-<item><title>CZARFACE – Feature Presentation: Boom-Bap-Präzision mit Hauptfilm-Charakter - MC Winkels weBlog</title><link>https://www.whudat.de/czarface-feature-presentation-boom-bap-praezision-mit-hauptfilm-charakter/</link></item>
+<lastBuildDate>Wed, 30 Dec 2026 08:39:11 +0800</lastBuildDate>
+<item><title>Hotel of Babel, a generative riff on the Borges short story - FlowingData</title><link>https://flowingdata.com/2026/12/29/hotel-of-babel-a-generative-riff-on-the-borges-short-story/</link></item>
+<item><title>Workers priced out by retirees - FlowingData</title><link>https://flowingdata.com/2026/12/29/workers-priced-out-by-retirees/</link></item>
+<item><title>Wikipedia reimagined as a dark fantasy library you can walk through - FlowingData</title><link>https://flowingdata.com/2026/12/28/wikipedia-reimagined-as-a-dark-fantasy-library-you-can-walk-through/</link></item>
+<item><title>Kenta Osborn - FlowingData</title><link>https://flowingdata.com/tag/kenta-osborn/</link></item>
+<item><title>世界最大光学望远镜完成首次圆顶半圈转动 - Solidot</title><link>https://www.solidot.org/story?sid=86292</link></item>
+<item><title>Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗 - Solidot</title><link>https://www.solidot.org/story?sid=86291</link></item>
+<item><title>主流媒体的评论版面出现越来越多的 AI 生成内容 - Solidot</title><link>https://www.solidot.org/story?sid=86289</link></item>
+<item><title>拒绝退休的 NetBSD - Solidot</title><link>https://www.solidot.org/story?sid=86288</link></item>
+<item><title>LinkedIn 变成约会平台 - Solidot</title><link>https://www.solidot.org/story?sid=86287</link></item>
+<item><title>《城市之光》将进入公有领域 - Solidot</title><link>https://www.solidot.org/story?sid=86285</link></item>
+<item><title>时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长 - Solidot</title><link>https://www.solidot.org/story?sid=86284</link></item>
+<item><title>MIT 工程师将塑料垃圾变成食品原料 - Solidot</title><link>https://www.solidot.org/story?sid=86283</link></item>
+<item><title>Linux Man pages 再次因缺乏资金停止维护 - Solidot</title><link>https://www.solidot.org/story?sid=86282</link></item>
+<item><title>Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息 - Solidot</title><link>https://www.solidot.org/story?sid=86281</link></item>
+<item><title>18 Things You Can Do at 18 Around the World - The Fact Site</title><link>https://www.thefactsite.com/turning-eighteen-around-world/</link></item>
+<item><title>Why Do We Kiss Under the Mistletoe at Christmas? - The Fact Site</title><link>https://www.thefactsite.com/why-kiss-under-mistletoe/</link></item>
+<item><title>20 Unknown Facts About Ebenezer Scrooge - The Fact Site</title><link>https://www.thefactsite.com/ebenezer-scrooge-facts/</link></item>
+<item><title>烽火日常｜青年医者刘宗歆的“南京来信” - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_33955458</link></item>
+<item><title>一个历史读书博主的2026年度书单 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34808243</link></item>
+<item><title>王世贞诞辰500年，重读这位搅动一个时代的文人 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34812011</link></item>
+<item><title>12月译著联合书单｜人类从“裸猿”到“购物狂”的史诗之旅 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34811246</link></item>
+<item><title>献诗：文人的“敲门砖” - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34802895</link></item>
+<item><title>天道的“建造”与王道之行——读《董子意旨：天道王道》有感 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34791839</link></item>
+<item><title>裘陈江｜跨越晚清七十年的家族游宦史：以钱塘吴氏日记为中心的考察 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34797844</link></item>
+<item><title>澎湃评论年终策划︱在答案过剩的年代，保留思考的耐心 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34801875</link></item>
+<item><title>从图书IP到文创IP，“可悦”登场，上海书城开启2027新年阅读之旅 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34810547</link></item>
+<item><title>算法介入非遗创作，AI时代工艺美术领域“新方向” - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34810133</link></item>
+<item><title>【社论】以旧换新，撬动内需增长的持续动能 - 澎湃</title><link>https://www.thepaper.cn/newsDetail_forward_34809161</link></item>
+<item><title>Firefox, the Little Browser That Could, Now Drives an $800 Million Business - Slashdot</title><link>https://news.slashdot.org/story/26/12/29/2136254/firefox-the-little-browser-that-could-now-drives-an-800-million-business</link></item>
+<item><title>Wyoming Governor Declares State of Emergency, Deploys National Guard After Cyberattacks - Slashdot</title><link>https://yro.slashdot.org/story/26/12/29/2113231/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-cyberattacks</link></item>
+<item><title>Congress Summons Five Tech CEOs To Testify on AI Safety - Slashdot</title><link>https://yro.slashdot.org/story/26/12/29/2058230/congress-summons-five-tech-ceos-to-testify-on-ai-safety</link></item>
+<item><title>Open-Source Linux Project Nearly Triples Battery Life On M4 Max MacBook Pro - Slashdot</title><link>https://news.slashdot.org/story/26/12/29/1758206/open-source-linux-project-nearly-triples-battery-life-on-m4-max-macbook-pro</link></item>
+<item><title>Get Ready For AI In Your Brain - Slashdot</title><link>https://tech.slashdot.org/story/26/12/29/1651236/get-ready-for-ai-in-your-brain</link></item>
+<item><title>Anthropic Removes Claude Feature That Silently Scanned Your Devices - Slashdot</title><link>https://slashdot.org/story/26/12/29/1636241/anthropic-removes-claude-feature-that-silently-scanned-your-devices</link></item>
+<item><title>Google Confirms Hacker Stole Code From Two Gemini 4 AI Models - Slashdot</title><link>https://tech.slashdot.org/story/26/12/29/1624237/google-confirms-hacker-stole-code-from-two-gemini-4-ai-models</link></item>
+<item><title>Chinese Banks To Raise Cybersecurity Spending In 2027 As AI Hacking Fears Mount - Slashdot</title><link>https://yro.slashdot.org/story/26/12/29/0052204/chinese-banks-to-raise-cybersecurity-spending-in-2027-as-ai-hacking-fears-mount</link></item>
+<item><title>PlayStation&amp;#39;s Updated Privacy Policy Allows AI Training With No Apparent Opt-Out - Slashdot</title><link>https://yro.slashdot.org/story/26/12/29/0033236/playstations-updated-privacy-policy-allows-ai-training-with-no-apparent-opt-out</link></item>
+<item><title>Scientists Discover Cosmic &amp;#39;Giant Ring&amp;#39; That May Be Too Big To Exist - Slashdot</title><link>https://science.slashdot.org/story/26/12/29/012207/scientists-discover-cosmic-giant-ring-that-may-be-too-big-to-exist</link></item>
+<item><title>Big Scientific Publisher Down For Five Days Due To Cybersecurity Incident - Slashdot</title><link>https://it.slashdot.org/story/26/12/28/2230244/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident</link></item>
+<item><title>Claude Desktop Quietly Ran Hidden System Checks On Users&amp;#39; PCs - Slashdot</title><link>https://yro.slashdot.org/story/26/12/28/2224211/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs</link></item>
+<item><title>Codex Cloud Lets You Preview iPhone Apps Without a Mac - Slashdot</title><link>https://apple.slashdot.org/story/26/12/28/2037241/codex-cloud-lets-you-preview-iphone-apps-without-a-mac</link></item>
+<item><title>Microsoft CEO Admits He&amp;#39;s Not Convinced AI Is Improving People&amp;#39;s Lives - Slashdot</title><link>https://slashdot.org/story/26/12/28/1941217/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives</link></item>
+<item><title>Seagate Apologizes For Destroying YouTuber&amp;#39;s Rare Cyberpunk SSD - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/28/1933208/seagate-apologizes-for-destroying-youtubers-rare-cyberpunk-ssd</link></item>
+<item><title>The (Ir)relevance of John Quincy Adams - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/the-irrelevance-of-john-quincy-adams/</link></item>
+<item><title>The Quest for Justice - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/the-quest-for-justice/</link></item>
+<item><title>Opting Out of Life - Law &amp; Liberty</title><link>https://lawliberty.org/book-review/opting-out-of-life/</link></item>
+<item><title>Zelda Movie Trailer - GameSpot</title><link>https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/</link></item>
+<item><title>Best Steam Winter Sale Deals - GameSpot</title><link>https://www.gamespot.com/articles/the-best-steam-winter-sale-games-to-buy-right-now/</link></item>
+<item><title>2026’s 10 Best Games - GameSpot</title><link>https://www.gamespot.com/articles/gamespots-10-best-games-of-2026/</link></item>
+<item><title>GTA 6 Lucia Outfits - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-10-of-the-best-lucia-outfits-and-where-to-find-them/</link></item>
+<item><title>8GreatThief: The Dark Project Remastered Faithfully Restores One Of The Stealth Genre’s Progenitors3 WKS AGORichard Wakeling - GameSpot</title><link>https://www.gamespot.com/reviews/thief-the-dark-project-remastered-faithfully-restores-one-of-the-stealth-genres-progenitors/</link></item>
+<item><title>Petit Planet Has A Universe Of Potential, If It Can Get Out Of Its Own Way4 WKS AGOCheri Faulkner8Great - GameSpot</title><link>https://www.gamespot.com/reviews/petit-planet-has-a-universe-of-potential-if-it-can-get-out-of-its-own-way/</link></item>
+<item><title>The Biggest New Game Releases Of December 2026 - GameSpot</title><link>https://www.gamespot.com/articles/the-biggest-new-game-releases-of-december-2026/</link></item>
+<item><title>November Had Great Games Outside Of GTA 6 And Ocarina Of Time - GameSpot</title><link>https://www.gamespot.com/articles/november-had-great-games-outside-of-gta-6-and-ocarina-of-time/</link></item>
+<item><title>GTA 6 Guides Hub – How To Do Everything In Grand Theft Auto 6 - GameSpot</title><link>https://www.gamespot.com/articles/gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6/</link></item>
+<item><title>Titanfall 2’s VR Mod Is The Best VR Game I’ve Ever Played3 DAYS AGOClaire Lewis - GameSpot</title><link>https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/</link></item>
+<item><title>A WoW: Forever Snowstorm Reminded Me What Makes Blizzard’s MMO Special4 DAYS AGOCameron Koch - GameSpot</title><link>https://www.gamespot.com/articles/a-wow-forever-snowstorm-reminded-me-what-makes-blizzards-mmo-special/</link></item>
+<item><title>Here Are The Games We’re Looking Forward To In 202716 HRS AGOMultiple authors - GameSpot</title><link>https://www.gamespot.com/articles/most-anticipated-games-2027/</link></item>
+<item><title>Link’s Return To Kokiri Forest Is Even More Haunting In The Ocarina Of Time Remake4 DAYS AGOKevin Knezevic - GameSpot</title><link>https://www.gamespot.com/articles/links-return-to-kokiri-forest-is-even-more-haunting-in-the-ocarina-of-time-remake/</link></item>
+<item><title>Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update5 DAYS AGOCallum Self - GameSpot</title><link>https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/</link></item>
+<item><title>The Best Games You Missed In 20267 DAYS AGOMultiple authors - GameSpot</title><link>https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/</link></item>
+<item><title>Our Favorite Games Of 2026 (That Didn’t Make The Top 10)5 DAYS AGOMultiple authors - GameSpot</title><link>https://www.gamespot.com/articles/our-favorite-games-of-2026-that-didnt-make-the-top-10/</link></item>
+<item><title>The Scariest Part Of Control Resonant Is A Man2 DAYS AGOMoises Taveras - GameSpot</title><link>https://www.gamespot.com/articles/the-scariest-part-of-control-resonant-is-a-man/</link></item>
+<item><title>AI Hype Index - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/</link></item>
+<item><title>The Impossible issue - MIT Technology Review</title><link>https://www.technologyreview.com/magazines/the-impossible-issue/</link></item>
+<item><title>Four predictions for cybersecurity in 2027 - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/</link></item>
+<item><title>How will we know when we’ve found life beyond Earth? - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/</link></item>
+<item><title>This invisible light could make indoor air safer - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/</link></item>
+<item><title>The six worst technologies of 2026 - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/</link></item>
+<item><title>Uncategorized - MIT Technology Review</title><link>https://www.technologyreview.com/topic/uncategorized/</link></item>
+<item><title>What’s next in space for 2027 - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/</link></item>
+<item><title>Tiny trackers are unlocking the lives of insects - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/</link></item>
+<item><title>Year in Review - MIT Technology Review</title><link>https://www.technologyreview.com/tag/2026-year-in-review/</link></item>
+<item><title>These 10 charts show what changed in AI in 2026 - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/</link></item>
+<item><title>The agentic web is here - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/02/1147846/the-agentic-web-is-here/</link></item>
+<item><title>I watched a humanoid robot clean my apartment. It felt like a taste of the future. - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/06/1148090/i-watched-a-humanoid-robot-clean-my-apartment-it-felt-like-a-taste-of-the-future/</link></item>
+<item><title>A landmark report forecast AI doom by 2030. We checked if it’s on track - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/</link></item>
+<item><title>AI is straining America’s open records systems - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/</link></item>
+<item><title>Here’s what you need to know about AI’s potential threat to encryption - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/</link></item>
+<item><title>How “reverse game theory” could keep AI agents in check - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/03/1147934/reverse-game-theory-mechanism-design-ai-alignment/</link></item>
+<item><title>OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/</link></item>
+<item><title>Doctors are getting paid $500 an hour to create AI clones of themselves - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/</link></item>
+<item><title>Anthropic’s bombshell cryptography breakthrough is kind of fine, actually - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link></item>
+<item><title>Silicon Valley claims to know the future. So why did it get the midterms so wrong? - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/13/1148498/silicon-valley-claims-to-know-the-future-so-why-did-it-get-the-midterms-so-wrong/</link></item>
+<item><title>Inside the quest to combat Arctic fires and save the planet’s frozen carbon - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/19/1146832/inside-the-quest-to-combat-arctic-fires-and-save-the-planets-frozen-carbon/</link></item>
+<item><title>A legendary philosopher isn’t buying Anthropic’s consciousness argument - MIT Technology Review</title><link>https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/</link></item>
+<item><title>The creator of Pokémon Go has built an AI model that mirrors the real world - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/</link></item>
+<item><title>The shocking methane math of the data center boom - MIT Technology Review</title><link>https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/</link></item>
+<item><title>Are we there yet? - MIT Technology Review</title><link>https://www.technologyreview.com/supertopic/are-we-there-yet-impossible-issue/</link></item>
+<item><title>What it would take to build a city on the moon - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/12/1145760/imagining-building-cities-on-the-moon/</link></item>
+<item><title>The US military’s race to make fake blood - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/14/1145807/us-military-race-to-make-fake-blood/</link></item>
+<item><title>These startups hope “blended” food will cut our appetite for red meat - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145927/blended-meat-food-startups-building-bridge-to-ditch-red-meat/</link></item>
+<item><title>Six wild ideas for perpetuating your mind - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/15/1145819/six-wild-ideas-perpetuating-your-mind-cognitive-immortality/</link></item>
+<item><title>America’s coming war over AI regulation - MIT Technology Review</title><link>https://www.technologyreview.com/2026/01/23/1131559/americas-coming-war-over-ai-regulation/</link></item>
+<item><title>What’s next for Chinese open-source AI - MIT Technology Review</title><link>https://www.technologyreview.com/2026/02/12/1132811/whats-next-for-chinese-open-source-ai/</link></item>
+<item><title>A congressional representative just proposed killing America’s border tower program - MIT Technology Review</title><link>https://www.technologyreview.com/2026/09/23/1145002/a-congressional-representative-just-proposed-killing-americas-border-tower-program/</link></item>
+<item><title>Roundtables: The Deadly Failures of The Virtual Border Wall - MIT Technology Review</title><link>https://www.technologyreview.com/2026/09/28/1144890/roundtables-the-deadly-failures-of-the-virtual-border-wall/</link></item>
+<item><title>Microsoft says AI can create “zero day” threats in biology - MIT Technology Review</title><link>https://www.technologyreview.com/2025/10/02/1124767/microsoft-says-ai-can-create-zero-day-threats-in-biology/</link></item>
+<item><title>NPCs take center stage - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145396/npcs-take-center-stage/</link></item>
+<item><title>Pants fit for a trip to Mars - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145474/pants-fit-for-a-trip-to-mars/</link></item>
+<item><title>A penny for your thoughts - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145402/a-penny-for-your-thoughts/</link></item>
+<item><title>Around the world with an MIT alumni scarf - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145409/around-the-world-with-an-mit-alumni-scarf/</link></item>
+<item><title>It’s a bird, it’s a plane … it’s a robo-puffin? - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145205/its-a-bird-its-a-plane-its-a-robo-puffin/</link></item>
+<item><title>Here’s the tea - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145274/heres-the-tea/</link></item>
+<item><title>Meet the author - MIT Technology Review</title><link>https://www.technologyreview.com/mit-alumni-news-topics/meet-the-author/</link></item>
+<item><title>Exploring the geopolitics of the Age of Sail - MIT Technology Review</title><link>https://www.technologyreview.com/2026/10/20/1145466/exploring-the-geopolitics-of-the-age-of-sail/</link></item>
+<item><title>DoD wants swarms of X-ray drones to detect nuclear bombs - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/</link></item>
+<item><title>Trump says Cuban drones ‘had a lot of bite.’ Experts are divided. - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided/</link></item>
+<item><title>Bangladesh turns to China for fighter jets to modernize its Air Force - Defense News</title><link>https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/</link></item>
+<item><title>The South China Sea cauldron threatens to boil over - Defense News</title><link>https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/</link></item>
+<item><title>US prepared for retaliation by Cuba that never came - Defense News</title><link>https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/</link></item>
+<item><title>Polymarket bets placed before US strikes on Cuba, report says - Defense News</title><link>https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/</link></item>
+<item><title>Pentagon offers $300K prize for interceptors to destroy jet-powered drones - Defense News</title><link>https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/</link></item>
+<item><title>US used refueling, intelligence, fighter aircraft in Cuba strikes - Defense News</title><link>https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/</link></item>
+<item><title>Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba - Defense News</title><link>https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/</link></item>
+<item><title>Trump, officials outline Cuba strikes - Defense News</title><link>https://www.defensenews.com/video/2026/12/28/trump-officials-outline-cuba-strikes/</link></item>
+<item><title>‘I’m a Pirate!’ Unredacted Filing Details Meta’s Torrenting of Millions of Books - TorrentFreak</title><link>https://torrentfreak.com/im-a-pirate-unredacted-filing-details-metas-torrenting-of-millions-of-books/</link></item>
+<item><title>‘House of the Dragon’ Is The Most Pirated TV Show of 2026 - TorrentFreak</title><link>https://torrentfreak.com/house-of-the-dragon-is-the-most-pirated-tv-show-of-2026/</link></item>
+<item><title>Malware Torrents From EZTV Hack Spread to The Pirate Bay - TorrentFreak</title><link>https://torrentfreak.com/malware-torrents-from-eztv-hack-spread-to-the-pirate-bay/</link></item>
+<item><title>Anything But Ghosts: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127811/anything-but-ghosts/trailer</link></item>
+<item><title>Not Alone: Trailer 3 - Trailer Addict</title><link>https://traileraddict.com/watch/127810/not-alone/trailer-3</link></item>
+<item><title>The Exorcist: Martyrs: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127809/the-exorcist-martyrs/trailer-2</link></item>
+<item><title>Spaceballs: The New One: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127808/spaceballs-the-new-one/trailer-2</link></item>
+<item><title>Play House: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127807/play-house-2027/trailer-2</link></item>
+<item><title>Play House: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127806/play-house-2027/trailer</link></item>
+<item><title>Karoshi: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127805/karoshi/trailer-2</link></item>
+<item><title>How To Train Your Dragon 2: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127804/how-to-train-your-dragon-2/trailer-2</link></item>
+<item><title>How To Train Your Dragon 2: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127803/how-to-train-your-dragon-2/trailer</link></item>
+<item><title>Spaceballs: The New One: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127802/spaceballs-the-new-one/trailer</link></item>
+<item><title>Not Alone: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127801/not-alone/trailer-2</link></item>
+<item><title>Not Alone: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127800/not-alone/trailer</link></item>
+<item><title>Sonic the Hedgehog 4: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127799/sonic-the-hedgehog-4/trailer-2</link></item>
+<item><title>Sonic the Hedgehog 4: Teaser Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127798/sonic-the-hedgehog-4/teaser-trailer</link></item>
+<item><title>Godzilla X Kong : Supernova: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127797/godzilla-x-kong-supernova/trailer</link></item>
+<item><title>River: Trailer 2 - Trailer Addict</title><link>https://traileraddict.com/watch/127796/river-2027/trailer-2</link></item>
+<item><title>River: Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127795/river-2027/trailer</link></item>
+<item><title>Road House 2: Teaser Trailer - Trailer Addict</title><link>https://traileraddict.com/watch/127794/road-house-2/teaser-trailer</link></item>
+<item><title>Trump says US hit military targets in Cuba - Defense News</title><link>https://defensenews.com/global/the-americas/2026/12/28/trump-says-us-hit-military-targets-in-cuba/</link></item>
+<item><title>Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech - Defense News</title><link>https://defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/</link></item>
+<item><title>Trump, Hegseth post about Cuba strikes - Defense News</title><link>https://www.defensenews.com/video/2026/12/28/trump-hegseth-post-about-cuba-strikes/</link></item>
+<item><title>Blasts heard in Havana as US strikes Cuba - Defense News</title><link>https://www.defensenews.com/video/2026/12/28/blasts-heard-in-havana-as-us-strikes-cuba/</link></item>
+<item><title>choice screens - Slashdot</title><link>https://tech.slashdot.org/story/24/04/10/1925223/eus-new-tech-laws-are-working-small-browsers-gain-market-share</link></item>
+<item><title>Digital Markets Act - Slashdot</title><link>https://yro.slashdot.org/story/22/03/25/0010225/eu-takes-aim-at-big-techs-power-with-landmark-digital-act</link></item>
+<item><title>dark pattern&amp;#39; designs - Slashdot</title><link>https://slashdot.org/story/22/07/16/2023259/companies-are-subtly-tricking-users-online-with-dark-patterns</link></item>
+<item><title>being pushed into - Slashdot</title><link>https://tech.slashdot.org/story/22/09/22/1841231/mozilla-urges-action-to-unpick-platform-browser-lock-ins</link></item>
+<item><title>move a computer cursor - Slashdot</title><link>https://science.slashdot.org/story/24/02/20/1615216/neuralinks-first-human-patient-able-to-control-mouse-through-thinking-musk-says</link></item>
+<item><title>enhance the quality of life - Slashdot</title><link>https://science.slashdot.org/story/25/08/05/0040239/man-controls-ipad-with-his-mind-using-synchron-brain-implant</link></item>
+<item><title>current focus of Neuralink - Slashdot</title><link>https://science.slashdot.org/story/23/09/20/2027233/neuralink-is-recruiting-subjects-for-the-first-human-trial-of-its-brain-computer-interface</link></item>
+<item><title>Slashdot Asks: What Everyday Task Has Been Needlessly Complicated by Technology? - Slashdot</title><link>https://ask.slashdot.org/story/26/12/28/1852215/slashdot-asks-what-everyday-task-has-been-needlessly-complicated-by-technology?sbsrc=md</link></item>
+<item><title>Trump Will Not Sign China AI Chip Bill But Will Let It Become Law - Slashdot</title><link>https://hardware.slashdot.org/story/26/12/28/1546259/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law?sbsrc=md</link></item>
+<item><title>Meta Ordered to Halt Sales of Its Smart Glasses in the Netherlands - Slashdot</title><link>https://yro.slashdot.org/story/26/12/28/038253/meta-ordered-to-halt-sales-of-its-smart-glasses-in-the-netherlands?sbsrc=md</link></item>
 </channel></rss>

@@ -257,12 +257,30 @@ function show_paper_pray(q, opt) {
     PRAY.qpNo.innerHTML = "<span style='cursor:pointer;' onclick='copy_text_pray("+q.no+");'>第" + (q.tags.includes('temp')?asc_sum_b(q.poem+q.jie).toString().slice(0,5):q.no) + "签</span>";
     PRAY.qpLevel.textContent = q.level + "签";
     PRAY.qpPoem.textContent = "";
-    for (let i = 0; i < q.poem.length; i++) {
+    
+    let list_t=[].concat(q.poem);
+    if (double_lines_pray_global){
+        let lent=list_t.length;
+        
+        let result_t=[];
+        for (let blxl=0;blxl<lent/2;blxl++){
+            result_t.push(list_t[blxl]);
+        }
+
+        for (let blxl=lent/2;blxl<lent;blxl++){
+            result_t[blxl-lent/2]=result_t[blxl-lent/2]+' '+list_t[blxl];
+        }
+        
+        list_t=result_t;   
+    }
+    
+    for (let i = 0; i < list_t.length; i++) {
         let line = document.createElement("span");
         line.className = "pline";
-        line.textContent = q.poem[i];   /* 首句在右，四句由右向左 */
+        line.textContent = list_t[i];   /* 首句在右，四句由右向左 */
         PRAY.qpPoem.appendChild(line);
     }
+    
     PRAY.qpStory.textContent = "所 问 · " + q.theme;
     PRAY.qpJie.textContent = q.jie;
     if (opt.dateLabel) {
@@ -359,9 +377,6 @@ function find_by_tag_pray(tag) {
 /* ================= 初始化 DOM refs ================= */
 function init_dom_pray() {
     PRAY.themeBtn = document.getElementById("themeBtn");
-    PRAY.allBtn = document.getElementById("allBtn");    
-    PRAY.miniBtn = document.getElementById("miniBtn");    
-    PRAY.tempBtn = document.getElementById("tempBtn");    
     PRAY.tabDraw = document.getElementById("tabDraw");
     PRAY.tabCal = document.getElementById("tabCal");
     PRAY.viewDraw = document.getElementById("viewDraw");
@@ -386,6 +401,36 @@ function init_dom_pray() {
     PRAY.qpWish = document.getElementById("qpWish");
     PRAY.closeBtn = document.getElementById("closeBtn");
     PRAY.hlist = document.getElementById("hlist");
+    
+    double_lines_pray_global=false;
+    list_2_option_b(['全部','迷你','临时','手机','截图','黑白','并行'],'select_tools_pray',true);
+}
+
+function run_tools_pray(){
+    let bltype=document.getElementById('select_tools_pray').value;
+    switch (bltype){
+        case '全部':
+            show_qian_range_pray(1, -1);
+            break;
+        case '迷你':
+            mini_qian_pray();
+            break;
+        case '临时':
+            temp_qian_pray();
+            break;
+        case '手机':
+            mobile_style_qian_pray();
+            break;
+        case '截图':
+            screen_style_qian_pray();
+            break;
+        case '黑白':
+            style_generate_b('.pline, #qpJie, .qp-title {color:black;}',true);
+            break;
+        case '并行':
+            double_lines_pray_global=!double_lines_pray_global;
+            break;
+    }
 }
 
 /* ================= 构建签支 ================= */
@@ -413,19 +458,7 @@ function bind_events_pray() {
         for (let i = 0; i < PRAY.THEMES.length; i++) if (PRAY.THEMES[i].id === cur) idx = i;
         apply_theme_pray(PRAY.THEMES[(idx + 1) % PRAY.THEMES.length].id);
     });
-    
-    PRAY.allBtn.addEventListener("click", function () {
-        show_qian_range_pray(1, -1);
-    });
-    
-    PRAY.miniBtn.addEventListener("click", function () {
-        mini_qian_pray();
-    });
-    
-    PRAY.tempBtn.addEventListener("click", function () {
-        temp_qian_pray();
-    });
-    
+                
     PRAY.tabDraw.addEventListener("click", function () { set_mode_pray("draw"); });
     PRAY.tabCal.addEventListener("click", function () { set_mode_pray("cal"); });
     PRAY.calPrev.addEventListener("click", function () {
@@ -1008,6 +1041,41 @@ function draw_line_pray(parent, x1, y1, x2, y2, cscolor = 'red') {
     parent.appendChild(line);
 }
 
+function mobile_style_qian_pray(){
+    let blstr=`
+/* 强制签纸：诗句在上、解曰在下，不再左右并排 */
+#qpaper .qp-main {
+    flex-direction: column;
+}
+#qpaper .qp-poem-col {
+    border-right: none;
+    border-bottom: 1px solid var(--paper-ink);
+    padding: 0 0 10px;
+}
+#qpaper .qp-jie-col {
+    padding: 10px 0 0;
+}
+`;
+    style_generate_b(blstr,true);
+}
+
+function screen_style_qian_pray(){
+    blstr=`/* 截图前临时添加，截图后移除 */
+.overlay {
+    position: absolute;
+    inset: auto;
+    overflow: visible;
+    padding: 0;
+    background: transparent;
+}
+
+#qpaper {
+    margin: 0 auto;
+}
+`;
+    style_generate_b(blstr,true);
+}
+
 function random_god_pray(){
     let deityNames = {
         '关帝':[
@@ -1050,7 +1118,8 @@ function random_god_pray(){
         '圣经':['亞伯拉罕','以實瑪利','施洗約翰',],
         '希腊罗马':['普羅米修斯','拉達曼迪斯','阿喀琉斯','奧德修斯','阿伽門農','西西弗斯'],
         '日漫':['妮可羅賓','旗木卡卡西','宇智波鼬','自來也','宇智波斑','波風水門','魔人布歐','藍染惣右介','京樂春水','兩面宿儺','竈門炭治郎','煉獄杏壽郎','鬼舞辻無慘','樞木朱雀','葛城美裏','草薙素子','格裏菲斯','野比大雄','娜烏西卡',],
-        '影视':['希區柯克','庫布裏克','小津安二郎','黑澤明','溝口健二','查理·卓別林','馬丁·斯科塞斯','伍迪·艾倫','斯皮爾伯格','雷德利·斯科特','大衛·芬奇','昆汀·塔倫蒂諾','科恩兄弟','伊斯特伍德','扎克·施奈德','彼得·傑克遜','奧利弗·斯通','斯派克·李','喬治·盧卡斯','宮崎駿','是枝裕和','北野武','今敏','大島渚','李安','侯孝賢','楊德昌','趙婷','溫子仁','奉俊昊','樸贊鬱','金基德'],
+        '影视导演':['希區柯克','庫布裏克','小津安二郎','黑澤明','溝口健二','查理·卓別林','馬丁·斯科塞斯','伍迪·艾倫','斯皮爾伯格','雷德利·斯科特','大衛·芬奇','昆汀·塔倫蒂諾','科恩兄弟','伊斯特伍德','扎克·施奈德','彼得·傑克遜','奧利弗·斯通','斯派克·李','喬治·盧卡斯','宮崎駿','是枝裕和','北野武','今敏','大島渚','李安','侯孝賢','楊德昌','趙婷','溫子仁','奉俊昊','樸贊鬱','金基德'],
+        '剧中人物':['Frankie Dunn'],
     };
     
     let wish=PRAY.wishInput.value.trim();
@@ -1067,5 +1136,3 @@ function random_god_pray(){
         one_dom.innerHTML=blname+'靈簽';        
     }   
 }
-
-

@@ -2518,13 +2518,20 @@ function select_option_numbers_b(cslen,batch_open_num){
     return bljg;
 }
 
-function list_2_option_b(cslist,select_id=''){
+function list_2_option_b(cslist,select_id='',do_insert=false){
     var option_t=[];
     for (let item of cslist){
         option_t.push('<option>'+item+'</option>');
     }
     if (select_id!==''){
-        return '<select id="'+select_id+'">'+option_t.join('\n')+'</select>';
+        if (do_insert){
+            let odom=document.getElementById(select_id);
+            if (odom){
+                odom.insertAdjacentHTML('beforeend',option_t.join('\n'));
+            }
+        } else {
+            return '<select id="'+select_id+'">'+option_t.join('\n')+'</select>';
+        }
     } else {
         return option_t;
     }

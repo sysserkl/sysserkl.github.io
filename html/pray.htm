@@ -227,7 +227,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
 .overlay.show { align-items: flex-start; display: flex; }
 .qpaper { margin: auto; }
 .qpaper {
-    width: min(820px, 96vw);
+    width: 96vw;
     background: var(--paper-bg);
     color: var(--paper-ink);
     border: 2px solid var(--paper-edge);
@@ -243,7 +243,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     to   { opacity: 1; transform: none; }
 }
 .qp-head { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--paper-ink); padding-bottom: 8px; }
-.qp-title { font-size: 19px; letter-spacing: .24em; font-weight: 700; }
+.qp-title { font-size: 19px; letter-spacing: .24em; font-weight: 700; cursor:pointer;}
 .qp-no { font-size: 15px; letter-spacing: .1em; }
 .qp-date { text-align: center; font-size: 13px; letter-spacing: .18em; color: var(--paper-accent); margin-top: 10px; }
 .qp-levelrow { text-align: center; }
@@ -255,7 +255,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
 }
 .qp-poem {
     margin: 8px auto 6px; padding: 12px 2px;
-    border-top: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line);
+    /*border-top: 1px solid var(--paper-line); border-bottom: 1px solid var(--paper-line);*/
     display: flex; flex-direction: row-reverse; align-items: flex-start; justify-content: center;
     gap: .38em;
     font-size: clamp(17px, 4.4vw, 27px);
@@ -354,9 +354,8 @@ button.primary:disabled { opacity: .55; cursor: wait; }
         <button class="tab" id="tabCal" role="tab">日 历</button>
     </div>
     <button class="theme-btn" id="themeBtn">古典</button>
-    <button class="theme-btn" id="allBtn">A</button>
-    <button class="theme-btn" id="miniBtn">M</button>
-    <button class="theme-btn" id="tempBtn">T</button>
+    <select id="select_tools_pray"></select>
+    <button class="theme-btn" id="toolsBtn" onclick="run_tools_pray();">执行</button>
 </div>
 
 <!-- SECTION: header -->
@@ -416,7 +415,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
 <div class="overlay" id="overlay">
     <div class="qpaper" id="qpaper">
         <div class="qp-head">
-            <span class="qp-title">關聖帝君靈簽</span>
+            <span class="qp-title" ondblclick="overlay_show_hide(true);">關聖帝君靈簽</span>
             <span class="qp-no" id="qpNo"></span>
         </div>
         <div class="qp-date" id="qpDate" hidden></div>
@@ -453,6 +452,7 @@ let PRAY = {
         {id:'sakura',name: '樱花粉',},
         {id:'graphite',name: '冷夜',},
         {id:'lavender_light',name: '浅紫'},
+        { id: "mono_black", name: "黑白" },        
     ],
 
     // 主题种子数据源，id与PRAY.THEMES一一对应
@@ -467,6 +467,7 @@ let PRAY = {
         'sakura': { base: '#f7ecee', fg: '#4b2c32', accent: '#d46478', gold: '#c8949c', paper: '#fff4f6' },
         'graphite': { base: '#181a1f', fg: '#c5c8d1', accent: '#526078', gold: '#7c8699', paper: '#2a2d36' },
         'lavender_light': { base: '#efedf6', fg: '#38304c', accent: '#8468b3', gold: '#a894c2', paper: '#f7f5fc' },        
+        'mono_black': { base: '#f5f5f5', fg: '#000000', accent: '#000000', gold: '#737373', paper: '#ffffff' },        
     },    
 
     //字段	色值	中文含义	用途说明
@@ -481,9 +482,6 @@ let PRAY = {
     HKEY: "guandi-qian-history",
     /* DOM refs */
     themeBtn: null,
-    allBtn: null,
-    miniBtn: null,
-    tempBtn: null,
     tabDraw: null,
     tabCal: null,
     viewDraw: null,
