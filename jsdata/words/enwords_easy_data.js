@@ -2709,7 +2709,7 @@ houseplant
 innocently
 leaf blower
 permafrost
-shoudler strap
+shoulder strap
 unpunished
 voiceprint
 Wordsworth
@@ -2739,7 +2739,20 @@ nightstand
 centuries-old
 alternative education
 nonlethal
-
+prenuptial agreement
+semi-solid
+thought police
+Wigner
+shoulder-fired
+Ecuador
+gramophone
+photodiode
+atomically
+minifigure
+marginal utility
+wonderland
+lunarscape
+charmingly
 
 
 
