@@ -238,6 +238,9 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     animation: paperIn .45s ease-out;
     transform-origin: center;
 }
+
+span.span_double_pray{color: var(--paper-ink);}
+
 @keyframes paperIn {
     from { opacity: 0; transform: translateY(30px) scale(.96); }
     to   { opacity: 1; transform: none; }
@@ -319,12 +322,12 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     gap:12px;margin:-24px -24px 16px;padding:10px 16px;
     background:var(--paper-bg);border-bottom:1px solid var(--line);
 }
-.qian-wall-bar b{font-size:15px;}
+.qian-wall-bar b{font-size:15px;color:var(--fg);background: var(--bg);}
 .qian-wall-bar .sp{flex:1;}
-.qian-wall-bar span.col{opacity:.7;font-size:13px;}
+/*.qian-wall-bar span.col{opacity:.7;font-size:13px;}*/
 .qian-wall-bar button{
     cursor:pointer;padding:4px 12px;border-radius:6px;
-    border:1px solid var(--line);background:transparent;color:var(--fg);
+    border:1px solid var(--line);background: var(--bg);color:var(--fg);
 }
 
 /* grid + stretch：列数自动，同行等高 */
@@ -343,6 +346,7 @@ button.primary:disabled { opacity: .55; cursor: wait; }
     transition:transform .15s;
 }
 .qian-wall .qpaper:hover{transform:translateY(-4px);}
+#select_tools_pray {background: var(--bg); color:var(--fg);}
 </style>
 </head>
 <body data-theme="classic">

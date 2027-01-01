@@ -247,8 +247,15 @@ function do_draw_pray() {
     }, 2100);
 }
 
-function copy_text_pray(csno){
-    copy_2_clipboard_b('诗句：\n'+QIANS[csno-1]['poem'].join('，')+'。\n\n意思：'+QIANS[csno-1]['jie']+'\n\n要求：首先查看诗句是否押韵（第三句无须押韵）、通顺、平仄、与意思是否相符。没有问题就不用修改。如须修改，在意思不变的情况下，修改诗句使得诗句押韵、通顺，可以直接复制名人诗句，也可以自己编写。');
+function copy_text_pray(csno,return_ai=true,do_copy=true){
+    let blstr='诗句：'+QIANS[csno-1]['poem'].join('，')+'。\n意思：'+QIANS[csno-1]['jie'];
+    if (return_ai){
+        blstr=blstr+'\n要求：首先查看诗句是否押韵（第三句无须押韵）、通顺、平仄、与意思是否相符。没有问题就不用修改。如须修改，在意思不变的情况下，修改诗句使得诗句押韵、通顺，可以直接复制名人诗句，也可以自己编写。'
+    }
+    if (do_copy){
+        copy_2_clipboard_b(blstr);
+    }
+    return blstr;
 }
 
 /* ================= 展示签纸 ================= */
@@ -268,7 +275,7 @@ function show_paper_pray(q, opt) {
         }
 
         for (let blxl=lent/2;blxl<lent;blxl++){
-            result_t[blxl-lent/2]=result_t[blxl-lent/2]+' '+list_t[blxl];
+            result_t[blxl-lent/2]=result_t[blxl-lent/2]+' <span class="span_double_pray">'+list_t[blxl]+'</span>';
         }
         
         list_t=result_t;   
@@ -277,7 +284,8 @@ function show_paper_pray(q, opt) {
     for (let i = 0; i < list_t.length; i++) {
         let line = document.createElement("span");
         line.className = "pline";
-        line.textContent = list_t[i];   /* 首句在右，四句由右向左 */
+        line.style.fontFamily=font_family_pray_global;
+        line.innerHTML = list_t[i];   /* 首句在右，四句由右向左 */
         PRAY.qpPoem.appendChild(line);
     }
     
@@ -403,7 +411,8 @@ function init_dom_pray() {
     PRAY.hlist = document.getElementById("hlist");
     
     double_lines_pray_global=false;
-    list_2_option_b(['全部','迷你','临时','手机','截图','黑白','并行'],'select_tools_pray',true);
+    font_family_pray_global='';
+    list_2_option_b(['全部','迷你','临时','手机','截图','黑白','并行','字体'],'select_tools_pray',true);
 }
 
 function run_tools_pray(){
@@ -430,7 +439,18 @@ function run_tools_pray(){
         case '并行':
             double_lines_pray_global=!double_lines_pray_global;
             break;
+        case '字体':
+            font_pray();
+            break;
     }
+}
+
+function font_pray(){
+    let blstr=prompt('输入字体名称');
+    if (blstr==null){return;}
+    console.log(blstr);
+    blstr=blstr.trim();
+    font_family_pray_global=blstr;
 }
 
 /* ================= 构建签支 ================= */
@@ -647,10 +667,10 @@ function show_qian_range_pray(startNo, endNo=-1, col=false, opt={},wish=false) {
     var title = document.createElement("b");
     title.textContent = "第 " + lo + " ~ " + (hi > 90000 ? "末" : hi) +" 签 · 共 " + picked.length + " 支";
     var sp = document.createElement("span");
-    sp.className = "sp";
-    var colLabel = document.createElement("span");
-    colLabel.className = "col";
-    colLabel.textContent = " 每行 " + (col && col > 0 ? col : "自动") + " 列 · 宽 " + minW + "px ";
+    sp.className = "sp";    //用于撑开按钮到右侧 - 保留注释
+    //var colLabel = document.createElement("span");
+    //colLabel.className = "col";
+    //colLabel.textContent = " 每行 " + (col && col > 0 ? col : "自动") + " 列 · 宽 " + minW + "px ";
 
     var mini = document.createElement("button");
     mini.type = "button";
@@ -658,6 +678,11 @@ function show_qian_range_pray(startNo, endNo=-1, col=false, opt={},wish=false) {
     mini.onclick = function () {
         mini_qian_pray('#qianWallMask div.qp-level, #qianWallMask div.qp-story')
     };
+
+    var copy = document.createElement("button");
+    copy.type = "button";
+    copy.textContent = "COPY";
+    copy.onclick = function () { copy_curren_all_pray(); };
     
     var quit = document.createElement("button");
     quit.type = "button";
@@ -671,8 +696,9 @@ function show_qian_range_pray(startNo, endNo=-1, col=false, opt={},wish=false) {
     
     bar.appendChild(title); 
     bar.appendChild(sp); 
-    bar.appendChild(colLabel); 
+    //bar.appendChild(colLabel); 
     bar.appendChild(mini);
+    bar.appendChild(copy);
     bar.appendChild(close);
     bar.appendChild(quit);
     mask.appendChild(bar);
@@ -724,6 +750,7 @@ function build_qian_paper_pray(q) {
         var s = document.createElement("span");
         s.className = "pline";
         s.textContent = lines[i];
+        s.style.fontFamily=font_family_pray_global;
         poem.appendChild(s);
     }
 
@@ -1049,10 +1076,11 @@ function mobile_style_qian_pray(){
 }
 #qpaper .qp-poem-col {
     border-right: none;
-    border-bottom: 1px solid var(--paper-ink);
     padding: 0 0 10px;
 }
 #qpaper .qp-jie-col {
+    border-top: 1px solid var(--paper-ink);
+
     padding: 10px 0 0;
 }
 `;
@@ -1074,6 +1102,17 @@ function screen_style_qian_pray(){
 }
 `;
     style_generate_b(blstr,true);
+}
+
+function copy_curren_all_pray(){
+    let result_t=[];
+    let odoms=document.querySelectorAll('#qianWallMask div.qp-no');
+    for (let one_dom of odoms){
+        let blno=parseInt((one_dom.innerText.match(/^第(\d+)签$/) || ['', '0'])[1])-1;
+        if (blno<1){continue;}
+        result_t.push(copy_text_pray(blno,false,false));
+    }
+    copy_2_clipboard_b(result_t.join('\n\n'));
 }
 
 function random_god_pray(){
