@@ -14,6 +14,7 @@ function prism_highlight_strings_klh_b(cscontent,filetype,inline=false){
     '.py':'python',
     '.sh':'bash',
     '.txt':'text',
+    '.diff':'diff',    
     };
     
     var codetype='';

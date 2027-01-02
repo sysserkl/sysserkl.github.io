@@ -5343,7 +5343,7 @@ function load_web_py_b(event,input_query_str='',div_id='div_ime_webpy'){
 
 function double_byte_b(){
     var letters='áàǎāéèěēíìǐīóòǒōúùǔū';
-    var others='…ˌ₂ɑɪʃδ♍ʊăəʒΩ〈【】《》™ˈ†ɔ̃ş';    
+    var others='…ˌ₂ɑɪʃδɛ♍ːⁿʊăəʒΩ〈【】《》™ˈ†ɔ̃ş';    
     return [letters,others];
 }
 

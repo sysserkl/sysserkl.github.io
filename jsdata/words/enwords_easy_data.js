@@ -2769,6 +2769,19 @@ dreaminess
 anglophone
 hatemonger
 dark-skinned
+seabird
+Lyndon
+Luther
+disastrously
+industrialize
+Senegal
+self-actualize
+Lebanon
+Lassa fever
+genderless
+expressionism
+Bentham
+
 
 
 
